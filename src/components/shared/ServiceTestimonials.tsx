@@ -102,7 +102,7 @@ export function ServiceTestimonials({ service, seed }: { service: string; seed?:
             rel="noopener noreferrer"
             className="text-accent hover:underline"
           >
-            Read all 70+ reviews on Google
+            Read all 80+ reviews on Google
           </a>
         </p>
       </div>

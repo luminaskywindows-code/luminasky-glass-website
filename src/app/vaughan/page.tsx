@@ -121,7 +121,7 @@ const PROCESS_STEPS = [
 ];
 
 const TRUST_SIGNALS = [
-  { icon: Star, text: "70+ 5-Star Google Reviews" },
+  { icon: Star, text: "80+ 5-Star Google Reviews" },
   { icon: ShieldCheck, text: "Licensed & Insured in Ontario" },
   { icon: Clock, text: "Available 24/7" },
   { icon: FileText, text: "Written Quote on the Spot" },

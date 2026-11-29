@@ -4724,7 +4724,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
 <p>If you are not sure what type of glass your windows have, or which type you need for a replacement, we can help. LuminaSky Glass Services handles all types of residential glass across Toronto, Vaughan, Richmond Hill, Markham, Mississauga, and the wider GTA. Glass is measured first, custom-made to your exact specifications, then installed. Every sealed unit we install carries 2 years parts and labour, then up to 5 years on the glass.</p>
 
-<p>Call <a href="tel:+14373448490">437-344-8490</a> or visit our <a href="/contact">contact page</a> to get a written quote on the spot. We are available 24/7. Family-Owned Since 2024. 76 5-Star Google Reviews.</p>
+<p>Call <a href="tel:+14373448490">437-344-8490</a> or visit our <a href="/contact">contact page</a> to get a written quote on the spot. We are available 24/7. Family-Owned Since 2024. 80+ 5-Star Google Reviews.</p>
 `,
   },
   {
@@ -5028,7 +5028,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
 <p>If your windows are not broken but are foggy, hazy, or showing condensation between the panes, that is a seal failure, not an insurance matter. Visit our <a href="/foggy-windows">foggy window repair page</a> or our guide to <a href="/blog/exterior-window-condensation-normal">exterior window condensation</a> to learn what is happening and how we fix it.</p>
 
-<p>Call <a href="tel:+14373448490">437-344-8490</a> or email <a href="mailto:service@luminasky.com">service@luminasky.com</a>. LuminaSky Glass Services handles residential and <a href="/commercial-glass-repair">commercial glass repairs</a> across Toronto, Vaughan, Richmond Hill, Markham, Mississauga, and the wider GTA. Available 24/7. Family-Owned Since 2024. 76 5-Star Google Reviews.</p>
+<p>Call <a href="tel:+14373448490">437-344-8490</a> or email <a href="mailto:service@luminasky.com">service@luminasky.com</a>. LuminaSky Glass Services handles residential and <a href="/commercial-glass-repair">commercial glass repairs</a> across Toronto, Vaughan, Richmond Hill, Markham, Mississauga, and the wider GTA. Available 24/7. Family-Owned Since 2024. 80+ 5-Star Google Reviews.</p>
 `,
   },
   {
@@ -5343,7 +5343,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
 <p>Our warranties: 2 years parts and labour on sealed glass units, then up to 5 years on the glass, and 1-year warranty on hardware repairs. All warranties exclude vandalism, impact damage, and physical breakage.</p>
 
-<p>Call <a href="tel:+14373448490">437-344-8490</a> or email <a href="mailto:service@luminasky.com">service@luminasky.com</a> to get a written quote on the spot. You can also reach us through our <a href="/contact">contact page</a>. LuminaSky Glass Services is available 24/7, serving Toronto, Vaughan, Richmond Hill, Markham, Mississauga, and the wider GTA. 76 5-Star Google Reviews. Family-Owned Since 2024.</p>
+<p>Call <a href="tel:+14373448490">437-344-8490</a> or email <a href="mailto:service@luminasky.com">service@luminasky.com</a> to get a written quote on the spot. You can also reach us through our <a href="/contact">contact page</a>. LuminaSky Glass Services is available 24/7, serving Toronto, Vaughan, Richmond Hill, Markham, Mississauga, and the wider GTA. 80+ 5-Star Google Reviews. Family-Owned Since 2024.</p>
 `,
   },
   {
@@ -5617,7 +5617,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
 <p>Not sure which type of condensation you are dealing with? Send us a photo or call <a href="tel:+14373448490">437-344-8490</a>. You can also reach us at <a href="mailto:service@luminasky.com">service@luminasky.com</a>. We are available 24/7 and can usually tell from a photo whether you need service or just reassurance.</p>
 
-<p>LuminaSky Glass Services. Family-Owned Since 2024. 76 5-Star Google Reviews. <a href="/contact">Get a Written Quote on the Spot</a>.</p>
+<p>LuminaSky Glass Services. Family-Owned Since 2024. 80+ 5-Star Google Reviews. <a href="/contact">Get a Written Quote on the Spot</a>.</p>
 `,
   },
   {
@@ -5745,7 +5745,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
 <p>For a full overview of our screen services, including window screens, patio door screens, and storm door screens, visit our <a href="/window-screens">Window Screens</a> page. If your patio door screen tracks are part of a larger sliding door issue, our <a href="/blog/sliding-patio-door-wont-slide" class="text-accent hover:underline font-medium">patio door troubleshooting guide</a> covers the full range of roller and track problems.</p>
 
-<p>LuminaSky Glass Services. Family-Owned Since 2024. 76 5-Star Google Reviews. <a href="/contact">Get a Written Quote on the Spot</a>.</p>
+<p>LuminaSky Glass Services. Family-Owned Since 2024. 80+ 5-Star Google Reviews. <a href="/contact">Get a Written Quote on the Spot</a>.</p>
 `,
   },
   {
@@ -5842,7 +5842,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
 <p>Related reading: <a href="/blog/when-to-replace-patio-door-rollers" class="text-accent hover:underline font-medium">When to Replace Patio Door Rollers</a> and <a href="/blog/safety-glass-ontario-building-code" class="text-accent hover:underline font-medium">Safety Glass and the Ontario Building Code</a>.</p>
 
-<p>LuminaSky Glass Services. Family-Owned Since 2024. 76 5-Star Google Reviews. <a href="/contact">Get a Written Quote on the Spot</a>.</p>
+<p>LuminaSky Glass Services. Family-Owned Since 2024. 80+ 5-Star Google Reviews. <a href="/contact">Get a Written Quote on the Spot</a>.</p>
 `,
   },
   {
@@ -5935,7 +5935,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
 <p>Related reading: <a href="/blog/window-screen-repair-vs-replacement" class="text-accent hover:underline font-medium">Window Screen Repair vs Replacement</a> covers the same repair-or-replace decision for window screens, and our <a href="/blog/front-door-glass-styles-guide" class="text-accent hover:underline font-medium">front door glass styles guide</a> explores options if your entry door glass also needs attention.</p>
 
-<p>LuminaSky Glass Services. Family-Owned Since 2024. 76 5-Star Google Reviews. <a href="/contact">Get a Written Quote on the Spot</a>.</p>
+<p>LuminaSky Glass Services. Family-Owned Since 2024. 80+ 5-Star Google Reviews. <a href="/contact">Get a Written Quote on the Spot</a>.</p>
 `,
   },
   {
@@ -7640,7 +7640,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
 <p>If you're not sure whether something is a DIY job, send us a photo. We'll tell you honestly whether it's something you can fix yourself or whether it needs a visit. If it does need a visit, our $30 assessment fee covers the inspection and you get a written quote on the spot. The fee is credited toward the repair if you go ahead.</p>
 
-<p>We'd rather help you fix something small yourself than charge for a visit you didn't need. That's how we've earned <a href="/about">70+ five-star Google reviews</a>.</p>
+<p>We'd rather help you fix something small yourself than charge for a visit you didn't need. That's how we've earned <a href="/about">80+ five-star Google reviews</a>.</p>
 
 <h2 id="faq">Common Questions</h2>
 
