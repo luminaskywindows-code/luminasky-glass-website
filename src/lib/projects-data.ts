@@ -28,6 +28,26 @@ export interface Project {
 
 export const PROJECTS: Project[] = [
   {
+    id: "emergency-storefront-glass-richmond-hill",
+    title: "Emergency Storefront Glass Replacement",
+    category: "windows",
+    mediaType: "before-after-slider",
+    beforeImage: {
+      src: "/images/services/storefront-emergency-richmond-hill-before.webp",
+      alt: "Shattered storefront glass on a ground-floor office in Richmond Hill, with cracks spreading across the whole pane",
+    },
+    afterImage: {
+      src: "/images/services/storefront-emergency-richmond-hill-after.webp",
+      alt: "Same Richmond Hill office storefront with a new clear glass pane installed in the existing frame",
+    },
+    description:
+      "The front glass of this ground-floor office in Richmond Hill was shattered and left the waiting room open to the street. We cleared the broken glass, measured the opening and installed a new pane in the existing frame. The office was sealed, secure and ready to open again.",
+    location: "Richmond Hill",
+    serviceType: "Glass Replacement",
+    emergency: true,
+    tags: ["Emergency Service"],
+  },
+  {
     id: "foggy-patio-door-glass-woodbridge",
     title: "Foggy Patio Door Glass Replacement",
     category: "doors",
