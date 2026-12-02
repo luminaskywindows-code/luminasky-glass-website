@@ -148,6 +148,7 @@ export const SERVICES = [
     description:
       "24/7 emergency glass repair and board-up for homes and businesses. No after-hours surcharge.",
     href: "/emergency-glass-repair",
+    imageSrc: "/images/services/emergency-storefront-card.webp",
   },
   {
     slug: "patio-door-repair",
