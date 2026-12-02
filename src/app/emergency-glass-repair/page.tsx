@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import { CheckCircle2, Phone, ChevronRight, Wrench, MapPin, MessageCircle } from "lucide-react";
 import { ServiceTestimonials } from "@/components/shared/ServiceTestimonials";
 import { EMERGENCY_GLASS_CITY_PAGES } from "@/lib/emergency-glass-city-data";
@@ -170,6 +171,7 @@ export default function EmergencyGlassRepairPage() {
             </ol>
           </nav>
 
+          <div className="grid lg:grid-cols-[minmax(0,1fr)_400px] gap-10 items-center">
           <div className="max-w-3xl">
             <h1 className="text-[1.75rem] md:text-5xl font-bold text-white mb-3 md:mb-6 leading-[1.2] md:leading-tight">
               24/7 Emergency Glass Repair and Board-Up in Toronto &amp; the GTA
@@ -199,6 +201,17 @@ export default function EmergencyGlassRepairPage() {
               <svg className="w-4 h-4 shrink-0" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fillRule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clipRule="evenodd" /></svg>
               2-Year Parts & Labour Warranty on Glass
             </Link>
+          </div>
+          <div className="relative w-full aspect-[4/3] lg:aspect-[3/4] rounded-2xl overflow-hidden shadow-2xl ring-1 ring-white/20">
+            <Image
+              src="/images/services/storefront-emergency-richmond-hill-before.webp"
+              alt="Shattered storefront glass on an office in Richmond Hill before LuminaSky's emergency glass replacement"
+              fill
+              sizes="(min-width: 1024px) 400px, 100vw"
+              className="object-cover"
+              priority
+            />
+          </div>
           </div>
         </div>
       </section>
