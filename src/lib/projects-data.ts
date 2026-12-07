@@ -105,6 +105,43 @@ export const PROJECTS: Project[] = [
     tags: ["Same-Day Service"],
   },
   {
+    id: "rusted-casement-hinge-richmond-hill-1",
+    title: "Rusted Casement Hinge Replacement",
+    category: "hardware",
+    mediaType: "before-after-slider",
+    beforeImage: {
+      src: "/images/services/hinge-richmond-hill-1-before.webp",
+      alt: "Casement window in a Richmond Hill home with a rusted, crumbling hinge arm and rust stains running across the frame",
+    },
+    afterImage: {
+      src: "/images/services/hinge-richmond-hill-1-after.webp",
+      alt: "Same Richmond Hill casement window with a new stainless steel hinge and arm installed on the sill",
+    },
+    description:
+      "The hinges on this casement window had rusted through. The arm was falling apart, rust was running onto the frame and the sash no longer closed tight. We took out the old hardware and installed a new stainless steel hinge and arm. The sash opens smoothly again and closes flush against the seal.",
+    location: "Richmond Hill",
+    serviceType: "Hardware",
+    tags: [],
+  },
+  {
+    id: "rusted-casement-hinge-richmond-hill-2",
+    title: "Casement Hinge Replacement, Second Window",
+    category: "hardware",
+    beforeImage: {
+      src: "/images/services/hinge-richmond-hill-2-before.webp",
+      alt: "Second casement window in the same Richmond Hill home with a rusted hinge track and debris under the sash",
+    },
+    afterImage: {
+      src: "/images/services/hinge-richmond-hill-2-after.webp",
+      alt: "Second Richmond Hill casement window with new stainless steel hinges installed along the frame",
+    },
+    description:
+      "A second window in the same home had the same problem, with rusted hinges and dirt packed into the track. We replaced them with new stainless steel hardware in the same visit, so both windows now open and close the way they should.",
+    location: "Richmond Hill",
+    serviceType: "Hardware",
+    tags: [],
+  },
+  {
     id: "glass-replacement-toronto-casement",
     title: "Casement Window Glass Replacement",
     category: "windows",
