@@ -171,7 +171,7 @@ export default function WindowReplacementPage() {
               "name": "Full Window Replacement in Toronto",
               "description": "Watch LuminaSky remove an old window and install a brand new one in a Toronto home. See the complete replacement process from start to finish.",
               "thumbnailUrl": "https://img.youtube.com/vi/3d920rntHYw/maxresdefault.jpg",
-              "uploadDate": "2024-06-01",
+              "uploadDate": "2024-06-01T12:00:00-04:00",
               "contentUrl": "https://youtube.com/shorts/3d920rntHYw",
               "embedUrl": "https://www.youtube.com/embed/3d920rntHYw",
               "publisher": {

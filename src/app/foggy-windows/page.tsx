@@ -235,7 +235,7 @@ export default function FoggyWindowsPage() {
               "name": "Foggy Window? You Don't Need a New One, Just New Glass",
               "description": "See why replacing just the sealed glass unit is the smarter fix for foggy or failed double-pane windows.",
               "thumbnailUrl": "https://i.ytimg.com/vi/zMMlR-2ln8c/maxresdefault.jpg",
-              "uploadDate": "2024-12-01",
+              "uploadDate": "2024-12-01T12:00:00-05:00",
               "contentUrl": "https://www.youtube.com/watch?v=zMMlR-2ln8c",
               "embedUrl": "https://www.youtube.com/embed/zMMlR-2ln8c",
               "publisher": {

@@ -205,7 +205,7 @@ export default function FrontDoorGlassPage() {
               "name": "Front Door Glass Replacement in Toronto",
               "description": "Watch LuminaSky replace a front door glass insert in a Toronto home. See the full process from removal to finished installation.",
               "thumbnailUrl": "https://img.youtube.com/vi/zjcjoSpsz3A/maxresdefault.jpg",
-              "uploadDate": "2024-06-01",
+              "uploadDate": "2024-06-01T12:00:00-04:00",
               "contentUrl": "https://youtube.com/shorts/zjcjoSpsz3A",
               "embedUrl": "https://www.youtube.com/embed/zjcjoSpsz3A",
               "publisher": {
