@@ -180,8 +180,8 @@ export function tagWhatsAppHref(href: string): string {
 export function trackingPhone(): string | null {
   const sd = getSourceData();
   const s = (sd.source || "").toLowerCase();
-  const ads = process.env.NEXT_PUBLIC_PHONE_ADS || "";
-  const web = process.env.NEXT_PUBLIC_PHONE_WEB || "";
+  const ads = process.env.NEXT_PUBLIC_PHONE_ADS || "647-478-2538";
+  const web = process.env.NEXT_PUBLIC_PHONE_WEB || "647-478-2261";
   if (sd.gclid || s.startsWith("google ads")) return ads || null;
   if (s.includes("google organic") || s.includes("bing organic")) return web || null;
   return null;
