@@ -29,6 +29,9 @@ function deriveSource(data: Omit<SourceData, "source">): string {
   if (data.gclid) return data.utm_campaign ? `Google Ads / ${data.utm_campaign}` : "Google Ads";
   if (data.fbclid) return "Meta Paid";
 
+  // Google Business Profile "Website" link carries ?utm_source=gbp, so those visitors see the main number
+  if (/^(gbp|gmb|google[_-]?business([_-]?profile)?)$/i.test(data.utm_source)) return "Google Business Profile";
+
   if (data.utm_source) {
     const parts = [data.utm_source];
     if (data.utm_medium) parts.push(data.utm_medium);
@@ -175,7 +178,7 @@ export function tagWhatsAppHref(href: string): string {
  * Which phone number this visitor should see (hardcoded Dec 13 2026, Vercel env vars no longer used):
  *   647-478-2538  visitors who came from a Google ad
  *   647-478-2261  visitors from Google or Bing search
- * Google Maps, Facebook and direct visitors keep the main number. Empty = main number.
+ * Google Maps / Business Profile (?utm_source=gbp), Facebook and direct visitors keep the main number. Empty = main number.
  */
 export function trackingPhone(): string | null {
   const sd = getSourceData();
