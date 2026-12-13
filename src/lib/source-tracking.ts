@@ -172,16 +172,16 @@ export function tagWhatsAppHref(href: string): string {
 }
 
 /**
- * Which phone number this visitor should see. Set in Vercel:
- *   NEXT_PUBLIC_PHONE_ADS  shown to visitors who came from a Google ad
- *   NEXT_PUBLIC_PHONE_WEB  shown to visitors from Google search and other sites
+ * Which phone number this visitor should see (hardcoded Dec 13 2026, Vercel env vars no longer used):
+ *   647-478-2538  visitors who came from a Google ad
+ *   647-478-2261  visitors from Google or Bing search
  * Google Maps, Facebook and direct visitors keep the main number. Empty = main number.
  */
 export function trackingPhone(): string | null {
   const sd = getSourceData();
   const s = (sd.source || "").toLowerCase();
-  const ads = process.env.NEXT_PUBLIC_PHONE_ADS || "647-478-2538";
-  const web = process.env.NEXT_PUBLIC_PHONE_WEB || "647-478-2261";
+  const ads = "647-478-2538"; // Google Ads visitors (voip.ms, forwards to 437-344-8490)
+  const web = "647-478-2261"; // Google/Bing organic visitors (voip.ms, forwards to 437-344-8490)
   if (sd.gclid || s.startsWith("google ads")) return ads || null;
   if (s.includes("google organic") || s.includes("bing organic")) return web || null;
   return null;
