@@ -28,6 +28,24 @@ export interface Project {
 
 export const PROJECTS: Project[] = [
   {
+    id: "office-window-glass-thornhill",
+    title: "Cracked Office Window Glass Replacement",
+    category: "windows",
+    mediaType: "before-after-slider",
+    beforeImage: {
+      src: "/images/services/office-window-glass-thornhill-before.webp",
+      alt: "Large ground-floor office window in Thornhill with long cracks running across the glass",
+    },
+    afterImage: {
+      src: "/images/services/office-window-glass-thornhill-after.webp",
+      alt: "Same Thornhill office window with a new glass pane installed in the existing opening",
+    },
+    description:
+      "This tall office window in Thornhill had cracks running through the whole pane. We measured the opening, ordered a new glass panel and installed it in the existing frame, so the office kept its window without any construction work.",
+    location: "Thornhill",
+    serviceType: "Glass Replacement",
+  },
+  {
     id: "emergency-storefront-glass-richmond-hill",
     title: "Emergency Storefront Glass Replacement",
     category: "windows",
