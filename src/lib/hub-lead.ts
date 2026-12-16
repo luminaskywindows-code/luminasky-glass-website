@@ -1,5 +1,6 @@
 import { getSourceData } from "@/lib/source-tracking";
 import { getJourney } from "@/lib/visit-journey";
+import { sessionMark } from "@/lib/site-session";
 
 export interface HubLead {
   name: string;
@@ -12,6 +13,7 @@ export interface HubLead {
 /** Sends a website lead to the LuminaSky Hub with where the visitor came from. Never blocks the form. */
 export function sendLeadToHub(lead: HubLead): void {
   if (typeof window === "undefined") return;
+  sessionMark("form_sent", true);
   try {
     const sd = getSourceData();
     const body = JSON.stringify({

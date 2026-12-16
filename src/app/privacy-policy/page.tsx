@@ -217,6 +217,7 @@ export default function PrivacyPolicyPage() {
               <li><strong>Advertising:</strong> Facebook Pixel and Google Ads tags to measure ad effectiveness and enable retargeting (when we run ads)</li>
               <li><strong>Attribution:</strong> UTM parameters and the page that sent you to us, kept in your browser for up to 90 days, so we know which marketing source you came from. Depending on that source, the website may show a different LuminaSky phone number, and a code may be added to WhatsApp messages you start from our site.</li>
               <li><strong>Pages read before contacting us:</strong> the list of our pages you opened and how long you spent on each, kept in your browser for up to 90 days. It is sent to us only if you fill in one of our forms, together with your request, so we can answer your question better when we call you back.</li>
+              <li><strong>Visit statistics:</strong> an anonymous record of each visit (pages opened, time on each, and whether the contact form was started or sent, or a call or WhatsApp link was clicked), with no name, contact details or form contents, so we can see where our website can be clearer.</li>
               <li><strong>Session recordings:</strong> Microsoft Clarity records how visitors scroll and click, to help us improve the site. What you type into our forms is masked and not recorded.</li>
             </ul>
             <p>
