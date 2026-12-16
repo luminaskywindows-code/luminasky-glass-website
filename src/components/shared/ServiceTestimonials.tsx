@@ -45,7 +45,7 @@ export const REVIEWS: Review[] = [
 const SERVICE_REVIEW_MAP: Record<string, number[]> = {
   "foggy-windows": [1, 3],
   "front-door-glass": [1, 3],
-  cranks: [0, 2, 5],
+  cranks: [0, 2, 4],
   skylights: [1, 3],
   "emergency-glass-repair": [1, 3],
   "glass-replacement": [1, 3],
