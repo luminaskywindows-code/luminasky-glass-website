@@ -34,12 +34,12 @@ import {
 export const metadata: Metadata = {
   title: "Window Crank & Hinge Repair Toronto",
   description:
-    "Crank spinning, handle slipping or window won't close? We repair casement and awning cranks and hinges across the GTA. Most cranks $150 to $300. 1-year warranty.",
+    "Crank spinning, handle slipping or window won't close? We repair casement and awning cranks and hinges across the GTA. Crank repairs start at $150. 1-year warranty.",
   alternates: { canonical: "/cranks" },
   openGraph: {
     title: "Window Crank & Hinge Repair Toronto | LuminaSky",
     description:
-      "Crank spinning, handle slipping or window won't close? We repair casement and awning cranks and hinges across the GTA. Most cranks $150 to $300. 1-year warranty.",
+      "Crank spinning, handle slipping or window won't close? We repair casement and awning cranks and hinges across the GTA. Crank repairs start at $150. 1-year warranty.",
     url: "/cranks",
     images: [
       {
@@ -169,7 +169,7 @@ const REPAIR_ITEMS = [
 const PRICE_FACTORS = [
   {
     title: "What actually failed",
-    desc: "A new handle is at the low end. A full operator with new gears is in the middle. An operator plus a pair of hinges on the same window is at the high end.",
+    desc: "A new handle is the simplest repair. A full operator with new gears costs more, and an operator plus a pair of hinges on the same window more again.",
   },
   {
     title: "The brand and the age of the window",
@@ -206,7 +206,7 @@ const WINDOW_TYPES = [
 const FAQS = [
   {
     q: "How much does window crank repair cost?",
-    a: "Most window crank repairs run between $150 and $300 per window, including the part and installation, before tax. A new handle is at the low end. A full operator, or an operator plus hinges, is at the higher end. When we fix several windows on the same visit, the price per window comes down. The technician confirms the exact price in a written quote before any work starts.",
+    a: "Window crank repairs start at $150 per window, including the part and installation, before tax. A new handle is the simplest repair. A full operator, an operator plus hinges, or hardware for an older or discontinued window costs more, because there is more to replace. When we fix several windows on the same visit, the price per window comes down. The technician gives you the exact price in a written quote before any work starts.",
   },
   {
     q: "Can I fix a window crank myself?",
@@ -304,7 +304,7 @@ export default function WindowCranksPage() {
               "Window Crank & Hinge Repair",
               "/cranks",
               "Repair and replacement of casement and awning window cranks, operators, handles and hinges across the GTA.",
-              { minPrice: 150, maxPrice: 300, priceDescription: "Per window, part and installation, before tax." }
+              { minPrice: 150, priceDescription: "Starting price per window, part and installation, before tax." }
             ),
             generateFAQSchema(FAQS),
             generateHowToSchema({
@@ -589,7 +589,7 @@ export default function WindowCranksPage() {
           </div>
 
           <div className="bg-primary/5 border border-primary/15 rounded-2xl p-8 text-center mb-10">
-            <p className="text-4xl font-bold text-primary mb-2">$150 to $300</p>
+            <p className="text-4xl font-bold text-primary mb-2">Starting at $150</p>
             <p className="text-gray-700 font-medium">per window, part and installation included, before tax</p>
             <p className="text-gray-500 text-sm mt-4 max-w-xl mx-auto leading-relaxed">
               The technician gives you a written quote on the spot after looking at
@@ -597,7 +597,7 @@ export default function WindowCranksPage() {
             </p>
           </div>
 
-          <h3 className="text-xl font-bold text-gray-900 mb-5">What moves the price within that range</h3>
+          <h3 className="text-xl font-bold text-gray-900 mb-5">What changes the price</h3>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
             {PRICE_FACTORS.map(({ title, desc }) => (
               <div key={title} className="rounded-xl border border-gray-200 p-5">

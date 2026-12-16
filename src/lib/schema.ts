@@ -199,7 +199,7 @@ export function generateServiceSchema(
   description: string,
   pricing?: {
     minPrice: number;
-    maxPrice: number;
+    maxPrice?: number; // leave out to publish only a starting price
     priceDescription: string;
   }
 ) {
@@ -218,7 +218,7 @@ export function generateServiceSchema(
       "@type": "AggregateOffer",
       priceCurrency: "CAD",
       lowPrice: pricing.minPrice,
-      highPrice: pricing.maxPrice,
+      ...(pricing.maxPrice ? { highPrice: pricing.maxPrice } : {}),
       description: `${pricing.priceDescription} ${PRICE_DISCLAIMER}`,
     };
     base.hoursAvailable = ALL_WEEK_24_7;

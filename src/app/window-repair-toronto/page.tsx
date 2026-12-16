@@ -110,8 +110,8 @@ const PROBLEMS = [
 ];
 
 const PRICES = [
-  { item: "Window crank or hinge repair", price: "$150 to $300 per window", href: "/cranks" },
-  { item: "Foggy or broken double-pane glass", price: "$330 to $1,300 per unit, by size", href: "/foggy-windows" },
+  { item: "Window crank or hinge repair", price: "From $150 per window", href: "/cranks" },
+  { item: "Foggy or broken double-pane glass", price: "From $300 per unit, depending on size", href: "/foggy-windows" },
   { item: "Single-pane glass", price: "From $250", href: "/glass-replacement" },
   { item: "Front door glass insert", price: "From $450", href: "/front-door-glass" },
   { item: "Patio doors, screens, skylights, storm doors", price: "Quoted in writing at the visit", href: "/patio-door-repair" },
@@ -189,7 +189,7 @@ const JOBS = [
 const FAQS = [
   {
     q: "How much does window repair cost in Toronto?",
-    a: "It depends on what failed. Window crank and hinge repairs run $150 to $300 per window. Foggy or broken double-pane glass runs about $330 to $1,300 per unit depending on size, before tax. Patio doors, skylights and screens are quoted at the visit. Every job starts with a $30 visit, which is credited back if you go ahead, and you get a written quote before any work begins.",
+    a: "It depends on what failed. Window crank and hinge repairs start at $150 per window. Foggy or broken double-pane glass starts at $300 per unit and depends on the size, before tax. Patio doors, skylights and screens are quoted at the visit. Every job starts with a $30 visit, which is credited back if you go ahead, and you get a written quote before any work begins.",
   },
   {
     q: "Should I repair my window or replace it?",
@@ -248,7 +248,7 @@ export default function WindowRepairTorontoPage() {
               "Window Repair",
               "/window-repair-toronto",
               "Window repair across Toronto and the GTA: foggy and broken glass, cranks and hinges, patio doors, front door glass, screens, skylights and commercial glass.",
-              { minPrice: 150, maxPrice: 1300, priceDescription: "Per window or per glass unit, before tax." }
+              { minPrice: 150, priceDescription: "Starting price per window or per glass unit, before tax." }
             ),
             generateFAQSchema(FAQS),
             generateHowToSchema({
@@ -612,7 +612,7 @@ export default function WindowRepairTorontoPage() {
               What Window Repair Costs
             </h2>
             <p className="text-gray-500 mt-3 max-w-2xl mx-auto leading-relaxed">
-              Typical ranges before tax, parts and installation included. The exact
+              Starting prices before tax, parts and installation included. The exact
               price is in the written quote you get at the visit.
             </p>
           </div>
