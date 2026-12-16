@@ -93,7 +93,15 @@ const BEFORE_AFTER = {
 const FAQS = [
   {
     q: "How much does front door glass replacement cost in Toronto?",
-    a: "It depends on the size, the type of glass, and how many panels you're replacing. Send us a photo and we'll give you a quote, usually the same day.",
+    a: "Front door glass starts at $450 per insert, supply and installation included, before tax. Size, the glass design and how many panels you replace set the final price. Blinds between the glass add $200. You get the exact price in writing at the visit.",
+  },
+  {
+    q: "Can you put blinds between the glass?",
+    a: "Yes. We can make the new insert with blinds built in between the panes, so there is nothing to dust and nothing hanging on the door. It adds $200 to the insert.",
+  },
+  {
+    q: "What is the warranty on door glass?",
+    a: "A sealed door glass insert carries up to 5 years: years 1 and 2 cover the glass and the labour, years 3 to 5 cover the glass. Locks, handles and other door repairs carry 1 year on parts and labour.",
   },
   {
     q: "Can you match my existing decorative glass pattern?",
@@ -132,25 +140,6 @@ const SIGNS = [
   },
 ];
 
-const AREA_CITIES = [
-  { name: "Toronto", slug: "toronto" },
-  { name: "North York", slug: "north-york" },
-  { name: "Scarborough", slug: "scarborough" },
-  { name: "Etobicoke", slug: "etobicoke" },
-  { name: "Vaughan", slug: "vaughan" },
-  { name: "Woodbridge", slug: "woodbridge" },
-  { name: "Maple", slug: "maple" },
-  { name: "Thornhill", slug: "thornhill" },
-  { name: "Richmond Hill", slug: "richmond-hill" },
-  { name: "Markham", slug: "markham" },
-  { name: "Aurora", slug: "aurora" },
-  { name: "Newmarket", slug: "newmarket" },
-  { name: "Mississauga", slug: "mississauga" },
-  { name: "Brampton", slug: "brampton" },
-  { name: "Oakville", slug: "oakville" },
-  { name: "Burlington", slug: "burlington" },
-];
-
 const RELATED_SLUGS = ["foggy-windows", "window-cranks", "screen-storm-doors"];
 
 const BREADCRUMBS = [
@@ -160,12 +149,12 @@ const BREADCRUMBS = [
 ];
 
 export const metadata: Metadata = {
-  title: "Front Door Glass Replacement Toronto",
+  title: "Front Door Glass Replacement Toronto: Inserts & Sidelites",
   description:
     "Replace cracked or foggy front door glass inserts across the GTA. Decorative, frosted and clear glass. 2-year parts and labour warranty.",
   alternates: { canonical: "/front-door-glass" },
   openGraph: {
-    title: "Front Door Glass Replacement Toronto | LuminaSky",
+    title: "Front Door Glass Replacement Toronto: Inserts & Sidelites | LuminaSky",
     description:
       "Replace cracked or foggy front door glass inserts across the GTA. Decorative, frosted and clear glass. 2-year parts and labour warranty.",
     url: "/front-door-glass",
@@ -197,7 +186,7 @@ export default function FrontDoorGlassPage() {
               "Front Door Glass Replacement",
               "/front-door-glass",
               "LuminaSky Glass Services replaces front door glass inserts in entry doors across Toronto and the GTA.",
-              { minPrice: 450, maxPrice: 1200, priceDescription: "Front door glass insert replacement, decorative or clear." }
+              { minPrice: 450, priceDescription: "Starting price for a front door glass insert, supply and installation, before tax." }
             ),
             generateFAQSchema(FAQS),
             {
@@ -821,9 +810,12 @@ export default function FrontDoorGlassPage() {
           >
             How Much Does Front Door Glass Replacement Cost?
           </h2>
+          <div className="bg-primary/5 border border-primary/15 rounded-2xl p-6 text-center mb-6">
+            <p className="text-4xl font-bold text-primary mb-1">From $450</p>
+            <p className="text-gray-700 font-medium">per door glass insert, supply and installation, before tax</p>
+          </div>
           <p className="text-gray-600 leading-relaxed mb-4">
-            Every door is different, so we quote each job individually. The
-            price depends on:
+            The final price depends on:
           </p>
           <ul className="space-y-2 mb-6">
             <li className="flex items-start gap-3">
@@ -868,47 +860,10 @@ export default function FrontDoorGlassPage() {
             <span>Send a photo for a price</span>
           </div>
           <p className="text-gray-600 leading-relaxed">
-            Send us a photo of your door and we&apos;ll give you a quote,
-            usually the same day. If you prefer an in-person visit, the visit is
-            $30 and it&apos;s credited toward your job.
+            Send us a photo of the door and we can give you a price range. The
+            exact price comes at the visit. The visit is $30 and it&apos;s
+            credited toward your job if you go ahead.
           </p>
-          <p className="text-sm italic text-gray-500 mt-4">
-            Pricing shown is a general estimate based on typical jobs across the GTA. Final pricing depends on size, access, frame condition, and other site-specific factors. For an exact written quote, call{" "}
-            <a href="tel:+14373448490" className="text-primary hover:underline">(437) 344-8490</a>.
-          </p>
-        </div>
-      </section>
-
-      {/* Areas We Serve */}
-      <section
-        className="py-16 px-4 md:px-8 bg-gray-50"
-        aria-labelledby="areas-heading"
-      >
-        <div className="max-w-7xl mx-auto">
-          <h2
-            id="areas-heading"
-            className="text-2xl md:text-3xl font-bold text-gray-900 mb-4"
-          >
-            Areas We Serve
-          </h2>
-          <p className="text-gray-500 mb-6 max-w-3xl">
-            We replace front door glass across Toronto and the GTA, including:
-          </p>
-          <div className="flex flex-wrap gap-2">
-            {AREA_CITIES.map((city) => (
-              <Link
-                key={city.slug}
-                href={`/window-repair-${city.slug}`}
-                className="inline-flex items-center gap-1.5 bg-white text-gray-700 text-sm font-medium px-4 py-2 rounded-full border border-gray-200 hover:border-primary hover:text-primary transition-colors"
-              >
-                <MapPin
-                  className="w-3.5 h-3.5 text-primary"
-                  aria-hidden="true"
-                />
-                {city.name}
-              </Link>
-            ))}
-          </div>
         </div>
       </section>
 
