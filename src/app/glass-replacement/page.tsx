@@ -58,7 +58,7 @@ const PROCESS_STEPS = [
   {
     step: "1",
     title: "Send a photo",
-    desc: "Text or WhatsApp a photo of the damage and the window, and most glass jobs can be quoted from the photo at no charge. If we need to see it in person, a site visit is $30, credited to your repair if you go ahead.",
+    desc: "Text or WhatsApp a photo of the damage and the whole window. For most glass we can give you a price range from the photo. The exact price comes after a $30 visit, which is credited to the job if you go ahead.",
   },
   {
     step: "2",
@@ -90,6 +90,22 @@ const TRUST_POINTS = [
 ];
 
 const FAQS = [
+  {
+    q: "How much does it cost to replace broken window glass?",
+    a: "Single-pane glass starts at $250 and a double-pane sealed unit starts at $300, supply and installation included, before tax. Size is the biggest factor. Low-E and argon, tempered glass, frosted glass, triple pane and grilles between the glass each add to the price. You get the exact number in writing at the visit, before anything is ordered.",
+  },
+  {
+    q: "Can you replace just one pane of a double-pane window?",
+    a: "No, and nobody should. The two panes are sealed together as one unit. If one pane cracks, the seal is broken, so we replace the whole sealed unit. It still goes into your existing frame.",
+  },
+  {
+    q: "Do I need tempered glass?",
+    a: "The Ontario Building Code requires safety glass in doors, sidelites, glass near the floor and glass next to a tub or shower. If the broken glass was in one of those spots, the new glass will be tempered. We check this at the visit.",
+  },
+  {
+    q: "Do you replace glass in condos and high-rises?",
+    a: "Yes, for windows we can reach and work on from inside the unit, at any floor. Glass that has to be reached from the outside of a tower needs a swing stage, and we will tell you that at the visit.",
+  },
   {
     q: "Can you replace just the glass in a window?",
     a: "Yes. In most windows we replace only the glass, either a single pane or the sealed double/triple-pane unit, and keep the existing frame, sash and hardware. It’s faster and costs far less than a new window. We recommend full replacement only when the frame itself is damaged.",
@@ -144,14 +160,14 @@ const GLASS_PROBLEMS = [
 ];
 
 export const metadata: Metadata = {
-  title: "Window Glass Repair & Replacement Toronto",
+  title: "Window Glass Replacement Toronto: Broken & Cracked Glass",
   description:
-    "Cracked, broken or foggy glass? We replace the sealed glass unit and keep your frame. Written price on the spot. 2 years parts and labour on glass.",
+    "Cracked or broken window glass? We replace only the glass and keep your frame. Double-pane from $300, single-pane from $250. Up to 5-year warranty.",
   alternates: { canonical: "/glass-replacement" },
   openGraph: {
-    title: "Window Glass Repair & Replacement Toronto | LuminaSky",
+    title: "Window Glass Replacement Toronto: Broken & Cracked Glass | LuminaSky",
     description:
-      "Cracked, broken or foggy glass? We replace the sealed glass unit and keep your frame. Written price on the spot. 2 years parts and labour on glass.",
+      "Cracked or broken window glass? We replace only the glass and keep your frame. Double-pane from $300, single-pane from $250. Up to 5-year warranty.",
     url: "/glass-replacement",
     images: [
       {
@@ -176,7 +192,7 @@ export default function GlassReplacementPage() {
               "Window Glass Replacement",
               "/glass-replacement",
               "LuminaSky Glass Services replaces broken and cracked window glass across Toronto and the GTA, keeping your existing frame.",
-              { minPrice: 300, maxPrice: 1400, priceDescription: "Glass replacement per sealed unit, varies by size and location." }
+              { minPrice: 250, priceDescription: "Starting price: single-pane from $250, double-pane sealed unit from $300, before tax." }
             ),
             generateFAQSchema(FAQS),
             generateHowToSchema({
@@ -218,7 +234,7 @@ export default function GlassReplacementPage() {
                 Broken or Cracked Window Glass Replacement in Toronto
               </h1>
               <p className="text-xl text-blue-100 leading-relaxed mb-8">
-                <strong>Glass replacement at LuminaSky costs a fraction of full window replacement because we keep your existing frame.</strong> We handle sealed units, decorative door glass, tempered and Low-E options, and specialty sizes. Standard turnaround is 5 to 15 days from measurement, glass comes with 2 years parts and labour, then up to 5 years on the glass. Hardware repairs come with 1 year on parts and labour. We service residential and commercial properties across the GTA. See our <Link href="/glass-replacement-cost-report-2026" className="text-accent-light font-semibold hover:text-white underline underline-offset-2">2026 GTA Cost Report</Link> for market pricing.
+                <strong>We replace only the broken glass and keep your frame,</strong> so you pay for glass, not a new window. Double-pane sealed units start at $300, single-pane glass at $250. New glass is made to size in 5 to 15 business days, and sealed units carry up to a 5-year warranty.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link
@@ -393,8 +409,36 @@ export default function GlassReplacementPage() {
           <h2 id="cost-heading" className="text-3xl font-bold text-gray-900 mb-6">
             What Does Glass Replacement Cost?
           </h2>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
+            {[
+              ["Double-pane sealed unit", "From $300 per unit"],
+              ["Single-pane glass", "From $250"],
+            ].map(([t, v]) => (
+              <div key={t} className="bg-primary/5 border border-primary/15 rounded-xl p-5">
+                <p className="text-gray-600 text-sm">{t}</p>
+                <p className="text-2xl font-bold text-primary mt-1">{v}</p>
+              </div>
+            ))}
+          </div>
           <p className="text-gray-600 leading-relaxed mb-4">
-            Every window is different, so we quote per job. The price depends on the size of the pane, the glass type (single, double or triple-pane, Low-E, tempered) and how easy the window is to reach. What doesn&apos;t change: replacing the glass is a fraction of the cost of a full window replacement, because your frame, trim and interior finish stay in place.
+            Starting prices include the glass and the installation, before tax. The final price depends mostly on the size of the glass. These options add to it:
+          </p>
+          <ul className="space-y-2 text-gray-600 mb-4">
+            {[
+              "Low-E coating and argon gas, for better insulation",
+              "Tempered safety glass, required in doors and some low windows",
+              "Frosted or patterned glass, for bathrooms and entrances",
+              "Grilles between the glass, matched to your other windows",
+              "Triple pane, where the frame is deep enough",
+            ].map((x) => (
+              <li key={x} className="flex items-start gap-2">
+                <CheckCircle2 className="w-5 h-5 text-accent shrink-0 mt-0.5" aria-hidden="true" />
+                <span>{x}</span>
+              </li>
+            ))}
+          </ul>
+          <p className="text-gray-600 leading-relaxed mb-4">
+            When several windows are done in one order, the price per unit comes down. Either way, replacing the glass costs a fraction of a new window, because the frame, trim and drywall stay as they are.
           </p>
           <div className="inline-flex items-center gap-2 bg-[#dcfce7] text-[#166534] font-semibold px-4 py-2.5 rounded-lg mb-4">
             <Camera className="w-4 h-4" aria-hidden="true" />
@@ -429,25 +473,65 @@ export default function GlassReplacementPage() {
         </div>
       </section>
 
-      {/* GTA coverage */}
-      <section className="py-16 px-4 md:px-8 bg-white" aria-labelledby="areas-heading">
-        <div className="max-w-3xl mx-auto">
-          <h2 id="areas-heading" className="text-3xl font-bold text-gray-900 mb-6">
-            Cracked Window Glass Replacement Across the GTA
-          </h2>
-          <p className="text-gray-600 leading-relaxed">
-            We replace window glass across{" "}
-            <Link href="/window-repair-toronto" className="text-primary font-semibold hover:underline">Toronto</Link>,{" "}
-            North York, Scarborough, Etobicoke,{" "}
-            <Link href="/window-repair-vaughan" className="text-primary font-semibold hover:underline">Vaughan</Link>,{" "}
-            <Link href="/window-repair-thornhill" className="text-primary font-semibold hover:underline">Thornhill</Link>,{" "}
-            <Link href="/window-repair-richmond-hill" className="text-primary font-semibold hover:underline">Richmond Hill</Link>,{" "}
-            <Link href="/window-repair-markham" className="text-primary font-semibold hover:underline">Markham</Link>,{" "}
-            <Link href="/window-repair-mississauga" className="text-primary font-semibold hover:underline">Mississauga</Link>,{" "}
-            Brampton, Oakville and the rest of the GTA.{" "}
-            <Link href="/areas-we-serve" className="text-primary font-semibold hover:underline">
-              See all areas we serve &rarr;
-            </Link>
+      {/* Real jobs */}
+      <section className="py-16 px-4 md:px-8 bg-white" aria-labelledby="jobs-heading">
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center mb-10">
+            <span className="inline-block text-sm font-semibold uppercase tracking-widest text-accent mb-3">
+              Real Jobs
+            </span>
+            <h2 id="jobs-heading" className="text-3xl font-bold text-gray-900">
+              Broken Glass We Replaced
+            </h2>
+            <p className="text-gray-500 mt-3 leading-relaxed max-w-2xl mx-auto">
+              Photos from our own jobs. Same frame before and after, new glass only.
+            </p>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            {[
+              {
+                title: "Cracked window with grilles, Brampton",
+                text: "A crack ran across the top of a double-pane unit with grilles inside the glass. The new unit has the same grille pattern as the rest of the house.",
+                before: "/images/services/cracked-glass-brampton-before.webp",
+                after: "/images/services/cracked-glass-brampton-after.webp",
+              },
+              {
+                title: "Office window, Thornhill",
+                text: "A large pane in an office was cracked corner to corner. We made the area safe, measured, and installed new glass in the same frame.",
+                before: "/images/services/office-window-glass-thornhill-before.webp",
+                after: "/images/services/office-window-glass-thornhill-after.webp",
+              },
+              {
+                title: "Condo window, Toronto",
+                text: "A cracked unit on a high floor, replaced from inside the suite. No swing stage, no exterior work.",
+                before: "/images/services/window-cleaning-before.webp",
+                after: "/images/services/window-cleaning-after.webp",
+              },
+            ].map((j) => (
+              <div key={j.title} className="bg-white rounded-2xl overflow-hidden shadow-md border border-gray-100">
+                <div className="grid grid-cols-2">
+                  {[
+                    { src: j.before, label: "Before", color: "bg-red-600", alt: `${j.title}, cracked glass before replacement` },
+                    { src: j.after, label: "After", color: "bg-green-600", alt: `${j.title}, new glass after replacement` },
+                  ].map((img) => (
+                    <div key={img.label} className="relative aspect-[3/4] overflow-hidden">
+                      <Image src={img.src} alt={img.alt} fill className="object-cover" sizes="(max-width: 768px) 50vw, 17vw" />
+                      <span className={`absolute top-2 left-2 ${img.color} text-white text-xs font-bold uppercase tracking-wide px-2 py-0.5 rounded-full shadow`}>
+                        {img.label}
+                      </span>
+                    </div>
+                  ))}
+                </div>
+                <div className="p-5">
+                  <h3 className="font-bold text-gray-900 mb-1">{j.title}</h3>
+                  <p className="text-gray-500 text-sm leading-relaxed">{j.text}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+          <p className="text-gray-600 leading-relaxed mt-10 max-w-3xl mx-auto text-center">
+            We replace window glass across the Greater Toronto Area. For other window problems, see{" "}
+            <Link href="/window-repair-toronto" className="text-primary font-semibold hover:underline">window repair in Toronto</Link>.
           </p>
         </div>
       </section>
@@ -479,23 +563,6 @@ export default function GlassReplacementPage() {
               </details>
             ))}
           </div>
-        </div>
-      </section>
-
-      {/* Service Areas */}
-      <section className="py-12 px-4 md:px-8 bg-gray-50">
-        <div className="max-w-3xl mx-auto">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">Glass Replacement Across the GTA</h2>
-          <p className="text-gray-600 leading-relaxed">
-            We replace sealed glass units, single-pane glass and tempered safety glass in{" "}
-            <Link href="/window-repair-vaughan" className="text-primary font-semibold hover:underline">Vaughan</Link>,{" "}
-            <Link href="/window-repair-thornhill" className="text-primary font-semibold hover:underline">Thornhill</Link>,{" "}
-            <Link href="/window-repair-richmond-hill" className="text-primary font-semibold hover:underline">Richmond Hill</Link>,{" "}
-            <Link href="/window-repair-toronto" className="text-primary font-semibold hover:underline">Toronto</Link> and across the Greater Toronto Area.{" "}
-            <Link href="/areas-we-serve" className="text-primary font-semibold hover:underline">
-              See all areas we serve &rarr;
-            </Link>
-          </p>
         </div>
       </section>
 
