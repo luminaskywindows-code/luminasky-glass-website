@@ -390,7 +390,7 @@ export default function WindowCranksPage() {
             <div className="hidden lg:block">
               <div className="relative rounded-2xl overflow-hidden shadow-2xl aspect-[4/3]">
                 <Image
-                  src="/images/services/window-cranks-hardware.webp"
+                  src="/images/services/window-crank-door.webp"
                   alt="Old worn casement window crank operator next to the new replacement crank on a window sill"
                   fill
                   className="object-cover"
