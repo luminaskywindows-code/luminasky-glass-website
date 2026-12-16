@@ -16,6 +16,9 @@ import {
   FileText,
   MapPin,
   Camera,
+  Building2,
+  Palette,
+  Droplets,
 } from "lucide-react";
 import { CTABanner } from "@/components/shared/CTABanner";
 import { RelatedArticles } from "@/components/shared/RelatedArticles";
@@ -29,21 +32,21 @@ import {
 } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Window Crank Repair Toronto | Casement & Awning",
+  title: "Window Crank & Hinge Repair Toronto",
   description:
-    "Broken window crank? We repair and replace casement cranks, operators and handles across the GTA. Most repairs same day. 1-year warranty.",
+    "Crank spinning, handle slipping or window won't close? We repair casement and awning cranks and hinges across the GTA. Most cranks $150 to $300. 1-year warranty.",
   alternates: { canonical: "/cranks" },
   openGraph: {
-    title: "Window Crank Repair Toronto | Casement & Awning | LuminaSky",
+    title: "Window Crank & Hinge Repair Toronto | LuminaSky",
     description:
-      "Broken window crank? We repair and replace casement cranks, operators and handles across the GTA. Most repairs same day. 1-year warranty.",
+      "Crank spinning, handle slipping or window won't close? We repair casement and awning cranks and hinges across the GTA. Most cranks $150 to $300. 1-year warranty.",
     url: "/cranks",
     images: [
       {
-        url: "/api/og?title=Window%20Crank%20Repair%20Toronto&subtitle=Casement%20and%20Awning%20Hardware",
+        url: "/api/og?title=Window%20Crank%20%26%20Hinge%20Repair%20Toronto&subtitle=Casement%20and%20Awning%20Hardware",
         width: 1200,
         height: 630,
-        alt: "LuminaSky Glass Services - Window Crank Repair",
+        alt: "LuminaSky Glass Services - Window Crank and Hinge Repair",
       },
     ],
   },
@@ -59,48 +62,49 @@ const TRUST_BADGES = [
   { icon: FileText, label: "Written Quote on the Spot" },
 ];
 
-const CRANK_PROBLEMS = [
+/* What the homeowner sees, in their own words, and what usually causes it */
+const SYMPTOMS = [
   {
-    title: "Crank won't turn",
-    desc: "Internal gears are stripped or seized. We replace the operator with authentic hardware and restore smooth operation.",
+    title: "The handle spins but nothing happens",
+    desc: "You turn and turn, and the window doesn't move. Either the teeth inside the handle are worn smooth, or the gears inside the operator are stripped. If only the handle is gone, a new handle fixes it. If the gears are gone, the whole operator gets replaced.",
   },
   {
-    title: "Crank spins but window won't move",
-    desc: "The operator spline is worn or the arm is disconnected. We replace the mechanism so the crank drives the sash again.",
+    title: "The handle slips",
+    desc: "One customer put it perfectly: the windows close fine, but the handles slip. That is almost always a worn handle or a worn spline (the small toothed post the handle sits on). It is one of the cheapest crank repairs there is.",
   },
   {
-    title: "Handle broken off",
-    desc: "Snapped or cracked handle. We match the spline pattern and install a compatible replacement handle.",
+    title: "It closes almost all the way, then stops",
+    desc: "The window gets to about a quarter inch from the frame and won't pull in the last bit, so the lock won't catch. Worn gears can cause it, but so can a sash that is rubbing or hinges that have stiffened. We check both before we replace anything.",
   },
   {
-    title: "Window won't close or seal",
-    desc: "Worn hinges or a bent operator arm prevent a tight seal. We repair or replace the hardware so the window closes flush.",
+    title: "It's stiff, grinds or needs two hands",
+    desc: "A crank should turn with two fingers. If you have to force it, something is fighting it: dirt and old grease in the hinge track, a bent arm, or hinges that are seizing. Forcing it is how gears get stripped, so it is worth fixing before it fails completely.",
   },
   {
-    title: "Casement operator failure",
-    desc: "The gearbox that drives casement windows wears out over time. We carry AmesburyTruth and Roto operators for same-day replacement.",
+    title: "The window sags or drags when it opens",
+    desc: "When the sash drops at the corner or scrapes the frame, the hinges are worn, not the crank. Replacing only the crank here would not last. New hinges bring the sash back up so it opens and closes square.",
   },
   {
-    title: "Awning window hardware",
-    desc: "Awning operators work differently from casements. We stock both types and know the difference, so the repair is done right.",
+    title: "The arm popped off the track",
+    desc: "On some windows the crank arm slides in a track under the sash. If it jumps out, the window swings loose or won't close. Sometimes it just needs to be reseated and the track cleaned. Sometimes the arm or the track is bent and needs a part.",
   },
 ];
 
 const HOW_IT_WORKS = [
   {
     step: "1",
-    title: "Call or send a photo on WhatsApp",
-    desc: "Snap a picture of the broken crank and send it over. We will identify the part and let you know what to expect.",
+    title: "Send a photo on WhatsApp",
+    desc: "Open the window, take a close-up of the crank and the arm, and tell us how many windows. We will tell you what it likely is and give you a price range.",
   },
   {
     step: "2",
     title: "$30 visit with a written quote",
-    desc: "Our technician visits, assesses the hardware on the spot, and gives you a written quote before starting any work.",
+    desc: "The technician checks the crank, the hinges and how the sash sits, then gives you a written quote on the spot before any work starts.",
   },
   {
     step: "3",
     title: "$30 credited back when you proceed",
-    desc: "The visit fee is applied directly to the cost of your repair. If you go ahead, the visit is free.",
+    desc: "If you go ahead, the visit fee comes off your invoice. Most crank repairs are finished on that same visit.",
   },
 ];
 
@@ -130,7 +134,7 @@ const BRANDS = [
 const REPAIR_ITEMS = [
   {
     title: "Window Operators (Cranks)",
-    desc: "The gear mechanism that opens/closes casement and awning windows",
+    desc: "The gear mechanism that opens and closes casement and awning windows",
   },
   {
     title: "Folding Handles",
@@ -138,19 +142,19 @@ const REPAIR_ITEMS = [
   },
   {
     title: "Hinges",
-    desc: "The metal arms that allow the window to swing open",
+    desc: "The metal arms that let the window swing open and hold it square",
   },
   {
     title: "Multi-Point Locks",
-    desc: "Security locks that engage at multiple points on the frame",
+    desc: "Security locks that engage at more than one point on the frame",
   },
   {
     title: "Keepers & Strike Plates",
-    desc: "The receiving hardware that locks engage with",
+    desc: "The receiving hardware the locks catch on",
   },
   {
     title: "Tilt Latches",
-    desc: "Allow double-hung windows to tilt inward for cleaning",
+    desc: "Let double-hung windows tilt inward for cleaning",
   },
   {
     title: "Balances",
@@ -162,46 +166,87 @@ const REPAIR_ITEMS = [
   },
 ];
 
+const PRICE_FACTORS = [
+  {
+    title: "What actually failed",
+    desc: "A new handle is at the low end. A full operator with new gears is in the middle. An operator plus a pair of hinges on the same window is at the high end.",
+  },
+  {
+    title: "The brand and the age of the window",
+    desc: "Common AmesburyTruth hardware is easy to match. Hardware from a manufacturer that closed years ago can take more time to source, and sometimes needs an adapter plate.",
+  },
+  {
+    title: "How many windows",
+    desc: "When we do several windows on the same visit, the price per window comes down. Homes from the same era often need three, five or nine cranks, not one.",
+  },
+  {
+    title: "Colour",
+    desc: "White and beige are standard. Black, bronze or a matching colour on every window is possible, it just has to be ordered.",
+  },
+];
+
+const WINDOW_TYPES = [
+  {
+    icon: Wrench,
+    title: "Casement windows",
+    desc: "Hinged on the side and swing out like a door. The crank sits on the sill and pushes the sash out on an arm. This is the most common crank we fix, and the one where hinges matter most: a casement sash hangs on its hinges, so worn hinges show up as a crank that suddenly feels heavy.",
+  },
+  {
+    icon: Wrench,
+    title: "Awning windows",
+    desc: "Hinged at the top and open outward from the bottom, often under a larger fixed window or in a basement. Awning operators often use a scissor-style arm. They look similar to a casement crank but are not interchangeable, so we confirm the type before ordering.",
+  },
+  {
+    icon: Building2,
+    title: "Condo and aluminum-frame windows",
+    desc: "Many condo towers use slim cranks on aluminum frames, and the handles crack from sun and cold. We do this work from inside the unit, which is where the crank is anyway. If your building has rules about contractors, we can send insurance documents to management ahead of time.",
+  },
+];
+
 const FAQS = [
   {
-    q: "What if you can't fix my crank during the first visit?",
-    a: "In most cases, we complete the repair on the spot. If a part needs to be ordered (common with 20+ year old windows from brands no longer in business), we tell you during the assessment and schedule a return visit. The $30 service visit covers the diagnosis either way.",
+    q: "How much does window crank repair cost?",
+    a: "Most window crank repairs run between $150 and $300 per window, including the part and installation, before tax. A new handle is at the low end. A full operator, or an operator plus hinges, is at the higher end. When we fix several windows on the same visit, the price per window comes down. The technician confirms the exact price in a written quote before any work starts.",
+  },
+  {
+    q: "Can I fix a window crank myself?",
+    a: "Sometimes, yes. If only the handle is worn and you can find the exact match, it is a small job with a screwdriver. The trouble starts when the operator has to come out: the screws are often stripped, the trim is clipped or nailed, and the replacement has to match the arm style, the spline and the hand (left or right). If a new crank also goes on a window whose hinges are seizing, it will strip again. If you are not sure, send us a photo first.",
+  },
+  {
+    q: "Why does my new crank keep breaking?",
+    a: "Usually because the crank was never the real problem. If the sash is rubbing, the hinges are stiff, or the track is full of dirt, the crank works harder every time you turn it until the gears give out. This is why our technicians check the whole window, not just the handle, before replacing anything.",
+  },
+  {
+    q: "Do you fix hinges too, or only cranks?",
+    a: "Both. On casement windows the hinges carry the weight of the sash, and on windows over 15 or 20 years old they are often rusted or loose. A window that drops at the corner, scrapes the frame or won't close square usually needs hinges, and we replace them on the same visit as the crank.",
+  },
+  {
+    q: "How long does the repair take?",
+    a: "Most crank and handle repairs take about 30 minutes per window. A full operator plus hinges takes longer. If a part has to be ordered, for example for an older or discontinued brand, we tell you during the visit and book a second appointment to install it.",
   },
   {
     q: "How does the $30 service visit work?",
-    a: "The $30 covers the technician's travel, inspection, and professional assessment. If you proceed with the repair, the full $30 is credited back toward your invoice. If you decide not to proceed, the $30 covers the assessment and there are no other charges.",
+    a: "The $30 covers the technician's travel and the inspection. If you go ahead with the repair, the full $30 is credited back on your invoice. If you decide not to, the $30 covers the assessment and there are no other charges.",
   },
   {
-    q: "Will you try to replace my whole window instead of just fixing the crank?",
-    a: "No. Most cranks can be repaired or replaced for a fraction of what a new window costs. Full replacement is only recommended when the window frame itself is compromised. We are specialists in hardware repair, not replacement sales.",
+    q: "Will you try to replace my whole window instead of fixing the crank?",
+    a: "No. A crank or a pair of hinges costs a small fraction of a new window, and most windows with a broken crank are otherwise fine. We only bring up replacement if the frame itself is rotted or cracked, and even then we tell you what the repair would cost so you can compare.",
   },
   {
-    q: "How do I know the price won't change once the technician is on-site?",
-    a: "You receive a written quote on the spot after the assessment, before any work begins. The price listed is the final price for that scope of work. If additional issues are found that you want addressed, you decide whether to add them and approve the updated quote first.",
+    q: "Can you change my cranks to black or another colour?",
+    a: "Yes. We have done full sets of black cranks and matching locks for homeowners updating their interiors. The technician checks the exact models on your windows first, so the new hardware fits without new holes, and we order the set in the colour you pick.",
   },
   {
     q: "Can you fix cranks on 20+ year old windows?",
-    a: "Yes. A significant portion of our work involves older windows, including hardware from brands no longer manufacturing (Caradco, Kolbe, Pella from the 90s, and others). We maintain supplier relationships for both current and discontinued hardware lines.",
+    a: "Yes. A big part of our crank work is on older windows, including hardware from brands that are no longer made. We work with suppliers that carry both current and discontinued lines, and we can often adapt a current operator to fit an older window.",
   },
   {
-    q: "What exactly is covered under the 1-year warranty?",
-    a: "The 1-year warranty covers the parts we install and the labour on the specific repair performed. It does not cover new damage from vandalism, impact, forced operation, or wear on hardware we did not service. If the same hardware we repaired fails within 12 months, we return at no charge to resolve it.",
+    q: "What does the 1-year warranty cover?",
+    a: "Crank, hinge and other hardware repairs are covered for one year on both the parts and the labour. If the hardware we installed fails within 12 months, we come back and fix it at no charge. It does not cover new damage from impact, forced operation, or hardware we did not work on.",
   },
   {
-    q: "Do you serve condos and high-rise buildings?",
-    a: "Yes. We service residential condominiums and apartment buildings throughout the GTA. Our technicians carry the required safety equipment and liability insurance for high-rise work. For property managers coordinating multi-unit repairs, we offer scheduled visits and consolidated invoicing.",
-  },
-  {
-    q: "Will the technician clean up after the repair?",
-    a: "Yes. Every job ends with the work area cleaner than we found it. Old parts, packaging, and any debris from the repair are removed before the technician leaves. If any detail is missed, let us know and we return to address it.",
-  },
-  {
-    q: "Will you recommend extra repairs I didn't ask about?",
-    a: "The technician notes any additional issues observed during the assessment and mentions them with pricing, so you have the information. There is no pressure and no upselling. You decide which repairs to approve, if any.",
-  },
-  {
-    q: "What areas do you service?",
-    a: "We service the Greater Toronto Area and surrounding regions. For properties outside our standard service radius, contact the office to confirm scheduling and any additional travel considerations.",
+    q: "Do you work in condos?",
+    a: "Yes. Crank and hinge repairs in condos are done from inside the unit. For property managers with several units, we can schedule the visits together and send one invoice.",
   },
 ];
 
@@ -209,6 +254,41 @@ const crumbs = [
   { name: "Home", url: "/" },
   { name: "Services", url: "/services" },
   { name: "Window Crank Repair", url: "/cranks" },
+];
+
+const beforeAfter = [
+  {
+    before: "/images/services/crank-before.webp",
+    after: "/images/services/crank-after.webp",
+    title: "Stripped casement operator",
+    text: "The gears inside this operator were worn out and the housing was corroded, so the window would not open or lock. We replaced the operator and lined up the arm, and the window opens and locks with one hand again.",
+    beforeAlt: "Broken casement window crank operator with exposed worn gears",
+    afterAlt: "New casement window crank operator installed and working",
+  },
+  {
+    before: "/images/services/crank-handle-before.webp",
+    after: "/images/services/crank-handle-after.webp",
+    title: "Cracked crank housing in a condo",
+    text: "A high-floor condo window with a broken crank housing, a common problem when sun and cold make the plastic brittle. Done from inside the unit, with a new crank that matches the frame.",
+    beforeAlt: "Broken crank housing on a condo window in a high-rise",
+    afterAlt: "New crank installed on the same condo window",
+  },
+  {
+    before: "/images/services/hinge-richmond-hill-1-before.webp",
+    after: "/images/services/hinge-richmond-hill-1-after.webp",
+    title: "Rusted hinge track",
+    text: "The hinge on this casement was rusted into a track full of dirt, so the crank was fighting it every time it turned. New hinges and a clean track took the load off the crank.",
+    beforeAlt: "Rusted casement window hinge in a dirty track",
+    afterAlt: "New casement window hinge installed in a clean track",
+  },
+  {
+    before: "/images/services/hinge-richmond-hill-2-before.webp",
+    after: "/images/services/hinge-richmond-hill-2-after.webp",
+    title: "Worn hinge, sagging sash",
+    text: "This sash was dropping at the corner and dragging on the frame. The fix was a pair of new hinges, not a new crank, and the window now closes square.",
+    beforeAlt: "Worn casement window hinge before replacement",
+    afterAlt: "New casement window hinge after replacement",
+  },
 ];
 
 export default function WindowCranksPage() {
@@ -221,10 +301,10 @@ export default function WindowCranksPage() {
           __html: JSON.stringify([
             generateBreadcrumbSchema(crumbs),
             generateServiceSchema(
-              "Window Crank & Operator Repair",
+              "Window Crank & Hinge Repair",
               "/cranks",
-              "Mobile repair service for casement and awning window cranks, operators, hinges, and locks across the GTA.",
-              { minPrice: 150, maxPrice: 450, priceDescription: "Window crank, operator, and hardware repair or replacement." }
+              "Repair and replacement of casement and awning window cranks, operators, handles and hinges across the GTA.",
+              { minPrice: 150, maxPrice: 300, priceDescription: "Per window, part and installation, before tax." }
             ),
             generateFAQSchema(FAQS),
             generateHowToSchema({
@@ -268,17 +348,17 @@ export default function WindowCranksPage() {
 
               <div className="inline-flex items-center gap-2 bg-[#dcfce7] text-[#166534] font-semibold px-4 py-2.5 rounded-lg mb-3">
                 <Camera className="w-4 h-4" aria-hidden="true" />
-                <span>Send a photo for a price</span>
+                <span>Send a photo for a price range</span>
               </div>
 
               <h1 className="text-[1.75rem] md:text-5xl font-bold text-white mb-3 md:mb-6 leading-[1.2] md:leading-tight">
-                Window Crank Repair in the GTA, Done Right
+                Window Crank &amp; Hinge Repair in Toronto
               </h1>
               <p className="text-xl text-blue-100 leading-relaxed mb-8">
-                Window specialists, not a handyman side gig. We carry authentic
-                parts, fix most cranks in 30 minutes on the first visit, and
-                back every repair with a{" "}
-                <strong className="text-white">1-year repair warranty</strong>.
+                When a crank spins, slips or won&apos;t pull the window shut, the
+                window is almost never the problem. We fix the crank, check the
+                hinges that wore it out, and back the repair with a{" "}
+                <strong className="text-white">1-year warranty on parts and labour</strong>.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <a
@@ -302,7 +382,7 @@ export default function WindowCranksPage() {
                 className="mt-3 inline-flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#1da851] text-white font-semibold px-8 py-4 rounded-md shadow-lg hover:shadow-xl transition-all w-full sm:w-auto focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-primary active:scale-95"
               >
                 <MessageCircle className="w-5 h-5" aria-hidden="true" />
-                WhatsApp: Send a Photo for a Quote
+                WhatsApp: Send a Photo
               </a>
             </div>
 
@@ -310,8 +390,8 @@ export default function WindowCranksPage() {
             <div className="hidden lg:block">
               <div className="relative rounded-2xl overflow-hidden shadow-2xl aspect-[4/3]">
                 <Image
-                  src="/images/services/window-crank-door.webp"
-                  alt="Old worn casement window crank operator and new replacement parts laid out side by side"
+                  src="/images/services/window-cranks-hardware.webp"
+                  alt="Old worn casement window crank operator next to the new replacement crank on a window sill"
                   fill
                   className="object-cover"
                   sizes="50vw"
@@ -336,83 +416,56 @@ export default function WindowCranksPage() {
         </div>
       </section>
 
-      {/* ── Why Choose a Window Specialist ── */}
-      <section className="py-16 px-4 md:px-8 bg-white" aria-labelledby="compare-heading">
-        <div className="max-w-5xl mx-auto">
-          <div className="text-center mb-12">
-            <span className="inline-block text-sm font-semibold uppercase tracking-widest text-accent mb-3">
-              Know the Difference
-            </span>
-            <h2 id="compare-heading" className="text-3xl font-bold text-gray-900">
-              Why Choose a Window Specialist
-            </h2>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            {/* Generic handyman */}
-            <div className="bg-gray-50 rounded-2xl p-8 border border-gray-200">
-              <h3 className="text-lg font-bold text-gray-500 mb-6">The Handyman Option</h3>
-              <ul className="space-y-4">
-                {[
-                  "No written warranty or unclear terms",
-                  "Jack-of-all-trades, not a window specialist",
-                  "Generic trust claims, no verified reviews",
-                  "May not carry your exact hardware brand",
-                  "Limited experience with casement operators",
-                ].map((item) => (
-                  <li key={item} className="flex items-start gap-3">
-                    <XCircle className="w-5 h-5 text-gray-500 shrink-0 mt-0.5" aria-hidden="true" />
-                    <span className="text-gray-500">{item}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            {/* LuminaSky */}
-            <div className="bg-primary/5 rounded-2xl p-8 border-2 border-primary/20 relative">
-              <div className="absolute -top-3 left-6">
-                <span className="bg-accent text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
-                  Recommended
-                </span>
-              </div>
-              <h3 className="text-lg font-bold text-primary mb-6">LuminaSky Glass Services</h3>
-              <ul className="space-y-4">
-                {[
-                  "1-year full warranty on every repair",
-                  "Window and glass specialists only",
-                  "5-star Google reviews from real GTA homeowners",
-                  "AmesburyTruth, Roto, and major brands in stock",
-                  "Most repairs done in 30 minutes, first visit",
-                ].map((item) => (
-                  <li key={item} className="flex items-start gap-3">
-                    <CheckCircle2 className="w-5 h-5 text-accent shrink-0 mt-0.5" aria-hidden="true" />
-                    <span className="text-gray-700 font-medium">{item}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
+      {/* ── Intro ── */}
+      <section className="py-14 px-4 md:px-8 bg-white" aria-labelledby="intro-heading">
+        <div className="max-w-3xl mx-auto">
+          <h2 id="intro-heading" className="text-3xl font-bold text-gray-900 mb-5">
+            A Broken Crank Doesn&apos;t Mean a Bad Window
+          </h2>
+          <div className="space-y-4 text-gray-600 leading-relaxed text-lg">
+            <p>
+              Casement and awning windows open with a small gearbox on the sill,
+              called an operator, and a folding handle on top of it. After 15 or 20
+              years of Toronto winters, the gears wear, the handle teeth round off,
+              and the hinges that carry the sash start to rust. None of that means
+              the window has to go. The glass, the frame and the seals are usually
+              fine.
+            </p>
+            <p>
+              Most of the crank calls we get are the same few problems: a handle
+              that spins, a window that won&apos;t close the last quarter inch, or a
+              crank that has become so stiff it takes two hands. Each one has a
+              specific cause, and each one has a repair that costs a small part of
+              what a new window would.
+            </p>
+            <p>
+              What makes a crank repair last is finding out why it failed. A crank
+              that broke because the hinges were seizing will break again if only
+              the crank is replaced. That is why our technicians look at the whole
+              window first, and why we do hinges on the same visit when they need it.
+            </p>
           </div>
         </div>
       </section>
 
-      {/* ── Common Crank Problems ── */}
+      {/* ── Symptoms ── */}
       <section className="py-16 px-4 md:px-8 bg-gray-50" aria-labelledby="problems-heading">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-12">
             <span className="inline-block text-sm font-semibold uppercase tracking-widest text-accent mb-3">
-              We Fix These
+              What You&apos;re Seeing
             </span>
             <h2 id="problems-heading" className="text-3xl font-bold text-gray-900">
-              Common Crank Problems We Fix
+              What&apos;s Wrong With Your Window Crank?
             </h2>
             <p className="text-gray-500 mt-3 max-w-2xl mx-auto leading-relaxed">
-              Every problem below is one we see regularly. Most are a quick fix
-              with the right replacement part.
+              Find the one that sounds like your window. These are the problems we
+              see every week, and what is usually behind each one.
             </p>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            {CRANK_PROBLEMS.map(({ title, desc }) => (
+            {SYMPTOMS.map(({ title, desc }) => (
               <div
                 key={title}
                 className="bg-white rounded-xl p-6 border border-gray-100 hover:border-accent/30 hover:shadow-sm transition-all"
@@ -428,8 +481,227 @@ export default function WindowCranksPage() {
         </div>
       </section>
 
+      {/* ── Why cranks break ── */}
+      <section className="py-16 px-4 md:px-8 bg-white" aria-labelledby="why-heading">
+        <div className="max-w-3xl mx-auto">
+          <h2 id="why-heading" className="text-3xl font-bold text-gray-900 mb-5">
+            Why Window Cranks Break, and Why We Check the Hinges First
+          </h2>
+          <div className="space-y-4 text-gray-600 leading-relaxed">
+            <p>
+              A crank operator doesn&apos;t usually fail on its own. It fails because
+              something is making it work too hard. The most common reasons we find:
+            </p>
+            <ul className="space-y-3">
+              {[
+                ["Stiff or rusted hinges.", "The sash hangs on its hinges. When they seize, every turn of the handle pushes against them until the gears strip."],
+                ["Dirt and old grease in the track.", "Grit packs into the hinge track and the arm slide. The window still opens, but it drags, and the crank takes the strain."],
+                ["Forcing a frozen window.", "In winter a sash can freeze to the weatherstrip. Cranking hard against ice is one of the fastest ways to break an operator."],
+                ["A sash that has shifted.", "If the window has dropped or the frame has moved, the sash rubs at one corner and never closes square."],
+                ["Plain age.", "Plastic handles and housings get brittle from sun and cold, especially on south-facing windows and in condo towers."],
+              ].map(([b, t]) => (
+                <li key={b} className="flex items-start gap-3">
+                  <CheckCircle2 className="w-5 h-5 text-accent shrink-0 mt-1" aria-hidden="true" />
+                  <span>
+                    <strong className="text-gray-900">{b}</strong> {t}
+                  </span>
+                </li>
+              ))}
+            </ul>
+            <p>
+              So the visit starts with the window, not the part. The technician
+              opens and closes it, checks how the sash sits, looks at the hinges and
+              the track, and only then decides what needs replacing. Sometimes the
+              answer is just a handle. Sometimes it is a crank and two hinges. You see
+              the written quote before anything is touched.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* ── Before / After ── */}
+      <section className="py-16 px-4 md:px-8 bg-gray-50" aria-labelledby="before-after-heading">
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center mb-12">
+            <span className="inline-block text-sm font-semibold uppercase tracking-widest text-accent mb-3">
+              Our Work
+            </span>
+            <h2 id="before-after-heading" className="text-3xl font-bold text-gray-900">
+              Before &amp; After: Real Crank and Hinge Repairs
+            </h2>
+            <p className="text-gray-500 mt-3 leading-relaxed max-w-2xl mx-auto">
+              Photos from our own jobs in the GTA. Same windows, same day.
+            </p>
+          </div>
+
+          <div className="space-y-10">
+            {beforeAfter.map((job) => (
+              <div key={job.title} className="bg-white rounded-2xl overflow-hidden shadow-md border border-gray-100">
+                <div className="grid grid-cols-2">
+                  {[
+                    { src: job.before, alt: job.beforeAlt, label: "Before", color: "bg-red-600" },
+                    { src: job.after, alt: job.afterAlt, label: "After", color: "bg-green-600" },
+                  ].map((img) => (
+                    <div key={img.label} className="relative aspect-[3/4] md:aspect-[4/3] overflow-hidden">
+                      <Image
+                        src={img.src}
+                        alt={img.alt}
+                        fill
+                        className="object-cover"
+                        sizes="(max-width: 768px) 50vw, 33vw"
+                      />
+                      <div className="absolute top-3 left-3">
+                        <span className={`inline-flex items-center ${img.color} text-white text-xs font-bold px-3 py-1.5 rounded-full uppercase tracking-widest`}>
+                          {img.label}
+                        </span>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+                <div className="p-6">
+                  <h3 className="font-bold text-gray-900 mb-2">{job.title}</h3>
+                  <p className="text-gray-500 text-sm leading-relaxed">{job.text}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          <p className="text-center mt-8 text-gray-500 text-sm">
+            More finished jobs on our{" "}
+            <Link href="/projects" className="text-primary font-semibold hover:underline">
+              projects page
+            </Link>
+            .
+          </p>
+        </div>
+      </section>
+
+      {/* ── Price ── */}
+      <section className="py-16 px-4 md:px-8 bg-white" aria-labelledby="price-heading">
+        <div className="max-w-4xl mx-auto">
+          <div className="text-center mb-10">
+            <span className="inline-block text-sm font-semibold uppercase tracking-widest text-accent mb-3">
+              Straight Answer
+            </span>
+            <h2 id="price-heading" className="text-3xl font-bold text-gray-900">
+              How Much Does Window Crank Repair Cost?
+            </h2>
+          </div>
+
+          <div className="bg-primary/5 border border-primary/15 rounded-2xl p-8 text-center mb-10">
+            <p className="text-4xl font-bold text-primary mb-2">$150 to $300</p>
+            <p className="text-gray-700 font-medium">per window, part and installation included, before tax</p>
+            <p className="text-gray-500 text-sm mt-4 max-w-xl mx-auto leading-relaxed">
+              The technician gives you a written quote on the spot after looking at
+              the window. The $30 visit is credited back if you go ahead.
+            </p>
+          </div>
+
+          <h3 className="text-xl font-bold text-gray-900 mb-5">What moves the price within that range</h3>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+            {PRICE_FACTORS.map(({ title, desc }) => (
+              <div key={title} className="rounded-xl border border-gray-200 p-5">
+                <p className="font-semibold text-gray-900 mb-1">{title}</p>
+                <p className="text-gray-500 text-sm leading-relaxed">{desc}</p>
+              </div>
+            ))}
+          </div>
+
+          <p className="text-gray-600 leading-relaxed mt-8">
+            For comparison, replacing a single casement window usually costs well
+            over a thousand dollars once the window, removal and installation are
+            added up. When the frame and the glass are in good shape, new hardware
+            gives you a window that works like it did when it was installed, for a
+            fraction of that.
+          </p>
+        </div>
+      </section>
+
+      {/* ── Window types ── */}
+      <section className="py-16 px-4 md:px-8 bg-gray-50" aria-labelledby="types-heading">
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center mb-12">
+            <h2 id="types-heading" className="text-3xl font-bold text-gray-900">
+              Casement, Awning and Condo Cranks
+            </h2>
+            <p className="text-gray-500 mt-3 max-w-2xl mx-auto leading-relaxed">
+              Cranks look alike but are not interchangeable. The right part depends
+              on how the window opens.
+            </p>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            {WINDOW_TYPES.map(({ icon: Icon, title, desc }) => (
+              <div key={title} className="bg-white rounded-xl p-6 border border-gray-100">
+                <div className="w-10 h-10 bg-accent/10 rounded-lg flex items-center justify-center mb-4">
+                  <Icon className="w-5 h-5 text-accent" aria-hidden="true" />
+                </div>
+                <h3 className="font-bold text-gray-900 mb-2">{title}</h3>
+                <p className="text-gray-500 text-sm leading-relaxed">{desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ── Why Choose a Window Specialist ── */}
+      <section className="py-16 px-4 md:px-8 bg-white" aria-labelledby="compare-heading">
+        <div className="max-w-5xl mx-auto">
+          <div className="text-center mb-12">
+            <span className="inline-block text-sm font-semibold uppercase tracking-widest text-accent mb-3">
+              Know the Difference
+            </span>
+            <h2 id="compare-heading" className="text-3xl font-bold text-gray-900">
+              Why Choose a Window Specialist
+            </h2>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div className="bg-gray-50 rounded-2xl p-8 border border-gray-200">
+              <h3 className="text-lg font-bold text-gray-500 mb-6">The Handyman Option</h3>
+              <ul className="space-y-4">
+                {[
+                  "No written warranty or unclear terms",
+                  "Replaces the crank without checking why it failed",
+                  "May not carry your exact hardware brand",
+                  "Limited experience with casement and awning operators",
+                  "Hinges left for another day",
+                ].map((item) => (
+                  <li key={item} className="flex items-start gap-3">
+                    <XCircle className="w-5 h-5 text-gray-500 shrink-0 mt-0.5" aria-hidden="true" />
+                    <span className="text-gray-500">{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div className="bg-primary/5 rounded-2xl p-8 border-2 border-primary/20 relative">
+              <div className="absolute -top-3 left-6">
+                <span className="bg-accent text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
+                  Recommended
+                </span>
+              </div>
+              <h3 className="text-lg font-bold text-primary mb-6">LuminaSky Glass Services</h3>
+              <ul className="space-y-4">
+                {[
+                  "1-year warranty on parts and labour",
+                  "Window and glass specialists only",
+                  "Checks hinges, track and sash before replacing anything",
+                  "AmesburyTruth, Roto and major brands, plus discontinued lines",
+                  "Most repairs done in about 30 minutes, first visit",
+                ].map((item) => (
+                  <li key={item} className="flex items-start gap-3">
+                    <CheckCircle2 className="w-5 h-5 text-accent shrink-0 mt-0.5" aria-hidden="true" />
+                    <span className="text-gray-700 font-medium">{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* ── How It Works ── */}
-      <section className="py-16 px-4 md:px-8 bg-white" aria-labelledby="process-heading">
+      <section className="py-16 px-4 md:px-8 bg-gray-50" aria-labelledby="process-heading">
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-12">
             <span className="inline-block text-sm font-semibold uppercase tracking-widest text-accent mb-3">
@@ -454,82 +726,64 @@ export default function WindowCranksPage() {
 
           <div className="mt-10 bg-accent/10 border border-accent/20 rounded-xl p-6 text-center">
             <p className="text-gray-700 font-medium">
-              The $30 visit fee is credited toward your repair. If you go ahead, the visit is free.
+              Tip for the photo: open the window first, so we can see the crank, the arm and the hinge together.
             </p>
           </div>
         </div>
       </section>
 
-      {/* ── Before / After ── */}
-      <section className="py-16 px-4 md:px-8 bg-gray-50" aria-labelledby="before-after-heading">
-        <div className="max-w-5xl mx-auto">
-          <div className="text-center mb-12">
-            <span className="inline-block text-sm font-semibold uppercase tracking-widest text-accent mb-3">
-              Real Results
-            </span>
-            <h2 id="before-after-heading" className="text-3xl font-bold text-gray-900">
-              Before &amp; After: Window Crank Repair
+      {/* ── Colour change ── */}
+      <section className="py-16 px-4 md:px-8 bg-white" aria-labelledby="colour-heading">
+        <div className="max-w-3xl mx-auto">
+          <div className="flex items-center gap-3 mb-4">
+            <Palette className="w-7 h-7 text-accent" aria-hidden="true" />
+            <h2 id="colour-heading" className="text-3xl font-bold text-gray-900">
+              Updating to Black or Matching Hardware
             </h2>
-            <p className="text-gray-500 mt-3 leading-relaxed">
-              Real hardware from a recent GTA job. Same mechanism, transformed in under 30 minutes.
-            </p>
           </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            {/* Before */}
-            <div className="bg-white rounded-2xl overflow-hidden shadow-md border border-gray-100">
-              <div className="relative aspect-[4/3] overflow-hidden">
-                <Image
-                  src="/images/services/crank-before.webp"
-                  alt="Worn and rusty window crank mechanism before professional repair"
-                  fill
-
-                  className="object-cover"
-                  sizes="(max-width: 768px) 100vw, 50vw"
-                />
-                <div className="absolute top-4 left-4">
-                  <span className="inline-flex items-center bg-red-600 text-white text-xs font-bold px-3 py-1.5 rounded-full uppercase tracking-widest">
-                    Before
-                  </span>
-                </div>
-              </div>
-              <div className="p-6">
-                <h3 className="font-bold text-gray-900 mb-2">Failed Crank Mechanism</h3>
-                <p className="text-gray-500 text-sm leading-relaxed">
-                  Stripped internal gears, rust, and corrosion prevent the window from opening or locking properly. This is the typical condition we find on casement and awning windows 15+ years old.
-                </p>
-              </div>
-            </div>
-
-            {/* After */}
-            <div className="bg-white rounded-2xl overflow-hidden shadow-md border border-gray-100">
-              <div className="relative aspect-[4/3] overflow-hidden">
-                <Image
-                  src="/images/services/crank-after.webp"
-                  alt="Brand new authentic window crank operator installed by LuminaSky"
-                  fill
-
-                  className="object-cover"
-                  sizes="(max-width: 768px) 100vw, 50vw"
-                />
-                <div className="absolute top-4 left-4">
-                  <span className="inline-flex items-center bg-green-600 text-white text-xs font-bold px-3 py-1.5 rounded-full uppercase tracking-widest">
-                    After
-                  </span>
-                </div>
-              </div>
-              <div className="p-6">
-                <h3 className="font-bold text-gray-900 mb-2">Authentic Replacement Hardware</h3>
-                <p className="text-gray-500 text-sm leading-relaxed">
-                  Brand-new authentic operator installed and aligned. The window now opens, closes, and locks smoothly. No force required. Same-day repair, no mess, no wall damage.
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <p className="text-center mt-8 text-gray-500 text-sm font-medium">
-            Most window hardware repairs are completed on the same day, on the first visit
+          <p className="text-gray-600 leading-relaxed mb-4">
+            Not every crank job is a repair. Many homeowners redoing a kitchen or
+            painting a room want the old white cranks and locks gone. We swap full
+            sets, every crank and every lock in the house, to black, bronze or
+            another finish.
           </p>
+          <p className="text-gray-600 leading-relaxed">
+            The technician photographs each piece of hardware first so we can match
+            the exact models with our supplier instead of guessing. That way the new
+            hardware drops into the same holes, and if you want to see the finish
+            first, we can bring a sample to hold against your frame before you
+            decide.
+          </p>
+        </div>
+      </section>
+
+      {/* ── Maintenance ── */}
+      <section className="py-16 px-4 md:px-8 bg-gray-50" aria-labelledby="care-heading">
+        <div className="max-w-3xl mx-auto">
+          <div className="flex items-center gap-3 mb-4">
+            <Droplets className="w-7 h-7 text-accent" aria-hidden="true" />
+            <h2 id="care-heading" className="text-3xl font-bold text-gray-900">
+              How to Make Your Cranks Last
+            </h2>
+          </div>
+          <p className="text-gray-600 leading-relaxed mb-5">
+            Our technicians show you this after every repair. It takes a few minutes
+            once a year and saves most of the crank failures we see.
+          </p>
+          <ul className="space-y-3 text-gray-600 leading-relaxed">
+            {[
+              "Open each window fully once a year and vacuum the hinge track and the area around the operator.",
+              "Use a silicone spray or a dry lubricant on the hinges and the arm slide, not oil or grease, which hold dirt.",
+              "If a window feels stiff, stop cranking. Push gently on the sash to free it and find out what is holding it.",
+              "In winter, never force a window that is frozen shut. Let it warm up first.",
+              "Close the window with the crank, then lock it. Locking a window that is not fully closed bends the hardware.",
+            ].map((tip) => (
+              <li key={tip} className="flex items-start gap-3">
+                <CheckCircle2 className="w-5 h-5 text-accent shrink-0 mt-1" aria-hidden="true" />
+                <span>{tip}</span>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 
@@ -544,8 +798,8 @@ export default function WindowCranksPage() {
               Hardware Brands We Stock &amp; Service
             </h2>
             <p className="text-gray-500 max-w-2xl mx-auto leading-relaxed">
-              We carry replacement parts for all major window hardware
-              manufacturers used in Canadian homes.
+              We carry replacement parts for the hardware used in most Canadian
+              homes, and we source discontinued lines for older windows.
             </p>
           </div>
 
@@ -555,10 +809,7 @@ export default function WindowCranksPage() {
                 key={name}
                 className="bg-white rounded-xl border border-gray-200 p-5 flex items-start gap-3 hover:border-accent/40 hover:shadow-sm transition-all"
               >
-                <CheckCircle2
-                  className="w-5 h-5 text-accent shrink-0 mt-0.5"
-                  aria-hidden="true"
-                />
+                <CheckCircle2 className="w-5 h-5 text-accent shrink-0 mt-0.5" aria-hidden="true" />
                 <div>
                   <p className="font-semibold text-gray-900 text-sm">{name}</p>
                   <p className="text-gray-500 text-sm mt-0.5 leading-snug">{note}</p>
@@ -570,8 +821,12 @@ export default function WindowCranksPage() {
           <div className="bg-primary/5 border border-primary/15 rounded-2xl p-6 text-center max-w-2xl mx-auto">
             <p className="text-gray-700 leading-relaxed">
               <strong className="text-primary">Not sure which brand you have?</strong>{" "}
-              Send us a close-up photo of your crank handle and mechanism.
-              We will identify it for you.
+              Send us a close-up photo of your crank handle and mechanism. We will
+              identify it for you. Have Truth hardware?{" "}
+              <Link href="/cranks/truth-hardware-crank-repair" className="text-primary font-semibold hover:underline">
+                See our Truth Hardware crank repair page
+              </Link>
+              .
             </p>
             <a
               href={EMAIL_HREF}
@@ -581,20 +836,6 @@ export default function WindowCranksPage() {
               Email a Photo: {EMAIL}
             </a>
           </div>
-        </div>
-      </section>
-
-      {/* ── Specific Hardware Pages ── */}
-      <section className="py-8 px-4 md:px-8 bg-white border-t border-gray-100">
-        <div className="max-w-3xl mx-auto text-center">
-          <p className="text-gray-700 font-medium mb-3">Looking for a specific hardware type?</p>
-          <Link
-            href="/cranks/truth-hardware-crank-repair"
-            className="inline-flex items-center gap-2 text-primary font-semibold hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded"
-          >
-            Truth Hardware (AmesburyTruth) Crank Repair
-            <ChevronRight className="w-4 h-4" aria-hidden="true" />
-          </Link>
         </div>
       </section>
 
@@ -632,16 +873,15 @@ export default function WindowCranksPage() {
         <div className="max-w-3xl mx-auto text-center">
           <ShieldCheck className="w-12 h-12 text-accent mx-auto mb-4" aria-hidden="true" />
           <h2 id="warranty-heading" className="text-3xl font-bold text-gray-900 mb-4">
-            1-Year Full Warranty on Crank Repairs
+            1-Year Warranty on Crank and Hinge Repairs
           </h2>
           <p className="text-gray-600 leading-relaxed mb-6">
-            Every window crank repair is backed by a{" "}
-            <strong className="text-primary">1-year full warranty covering parts and labour</strong>.
-            If anything goes wrong with the repair within a year, we come back and fix it at no cost.
+            Every crank, hinge and hardware repair is backed by a{" "}
+            <strong className="text-primary">1-year warranty covering parts and labour</strong>.
+            If the hardware we installed fails within a year, we come back and fix it at no cost.
           </p>
           <p className="text-gray-500 text-sm leading-relaxed">
-            Excludes vandalism, impact damage, and physical breakage.
-            Licensed and insured in Ontario.
+            Excludes vandalism, impact damage and forced operation. Licensed and insured in Ontario.
           </p>
         </div>
       </section>
@@ -649,14 +889,14 @@ export default function WindowCranksPage() {
       <ServiceTestimonials service="cranks" />
 
       {/* ── FAQ ── */}
-      <section className="py-16 px-4 md:px-8 bg-gray-50" aria-labelledby="faq-heading">
+      <section className="py-16 px-4 md:px-8 bg-white" aria-labelledby="faq-heading">
         <div className="max-w-3xl mx-auto">
           <div className="text-center mb-10">
             <span className="inline-block text-sm font-semibold uppercase tracking-widest text-accent mb-3">
               Common Questions
             </span>
             <h2 id="faq-heading" className="text-3xl font-bold text-gray-900">
-              Frequently Asked Questions
+              Window Crank Repair Questions
             </h2>
           </div>
           <div className="space-y-3">
@@ -672,9 +912,7 @@ export default function WindowCranksPage() {
                     aria-hidden="true"
                   />
                 </summary>
-                <div className="px-6 pb-4 text-gray-600 leading-relaxed">
-                  {faq.a}
-                </div>
+                <div className="px-6 pb-4 text-gray-600 leading-relaxed">{faq.a}</div>
               </details>
             ))}
           </div>
@@ -682,30 +920,25 @@ export default function WindowCranksPage() {
       </section>
 
       {/* ── Final CTA ── */}
-      <section className="py-16 px-4 md:px-8 bg-white" aria-label="Contact call to action">
+      <section className="py-16 px-4 md:px-8 bg-gray-50" aria-label="Contact call to action">
         <div className="max-w-3xl mx-auto">
           <div className="bg-accent/10 border border-accent/25 rounded-2xl p-8 md:p-10 text-center">
             <h2 className="text-2xl md:text-3xl font-bold text-primary mb-3 leading-tight">
-              Broken Crank? Let Us Fix It
+              Broken Crank? Send Us a Photo
             </h2>
             <p className="text-gray-600 leading-relaxed mb-8 max-w-xl mx-auto">
-              Send us a photo of the handle and we will identify the part and
-              give you a straight answer on cost and availability. No sales pitch,
-              no surprise fees. We also repair{" "}
-              <Link
-                href="/patio-door-repair"
-                className="text-primary font-semibold hover:underline"
-              >
+              Open the window, take a close-up of the crank and the arm, and send it
+              over. We will tell you what it likely is and what it should cost. We
+              also repair{" "}
+              <Link href="/patio-door-repair" className="text-primary font-semibold hover:underline">
                 patio door hardware
               </Link>
-              , including rollers, locks and handles. Window hardware repair is part of our full{" "}
-              <Link
-                href="/window-repair-toronto"
-                className="text-primary font-semibold hover:underline"
-              >
+              , including rollers, locks and handles, and crank work is part of our
+              full{" "}
+              <Link href="/window-repair-toronto" className="text-primary font-semibold hover:underline">
                 window repair
               </Link>{" "}
-              service across the GTA.
+              service.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-6">
               <a
@@ -748,23 +981,6 @@ export default function WindowCranksPage() {
         </section>
       )}
 
-      {/* Service Areas */}
-      <section className="py-12 px-4 md:px-8 bg-gray-50">
-        <div className="max-w-3xl mx-auto">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">Window Crank Repair Across the GTA</h2>
-          <p className="text-gray-600 leading-relaxed">
-            We repair window cranks, hinges and operators in{" "}
-            <Link href="/window-repair-toronto" className="text-primary font-semibold hover:underline">Toronto</Link>,{" "}
-            <Link href="/window-repair-vaughan" className="text-primary font-semibold hover:underline">Vaughan</Link>,{" "}
-            <Link href="/window-repair-mississauga" className="text-primary font-semibold hover:underline">Mississauga</Link>,{" "}
-            <Link href="/window-repair-thornhill" className="text-primary font-semibold hover:underline">Thornhill</Link> and across the Greater Toronto Area. Most window hardware repairs are completed on the same day, on the first visit.{" "}
-            <Link href="/areas-we-serve" className="text-primary font-semibold hover:underline">
-              See all areas we serve &rarr;
-            </Link>
-          </p>
-        </div>
-      </section>
-
       {/* Cities We Serve */}
       <section className="py-12 md:py-16">
         <div className="max-w-7xl mx-auto px-4 md:px-8">
@@ -772,7 +988,7 @@ export default function WindowCranksPage() {
             Window Crank Repair Across the GTA
           </h2>
           <p className="text-gray-500 mb-6 max-w-2xl">
-            We repair window cranks across {CRANKS_CITY_PAGES.length} cities in the Greater Toronto Area:
+            Most crank repairs are finished on the first visit. Find your area:
           </p>
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3">
             {CRANKS_CITY_PAGES.map((city) => (
@@ -794,20 +1010,20 @@ export default function WindowCranksPage() {
         <div className="max-w-3xl mx-auto text-center space-y-2">
           <p className="text-gray-700 font-medium">
             Related reading:{" "}
-            <Link
-              href="/blog/window-crank-repair-toronto"
-              className="text-primary font-semibold hover:underline"
-            >
+            <Link href="/blog/window-crank-repair-toronto" className="text-primary font-semibold hover:underline">
               Why Your Window Crank Broke, and What Actually Needs Fixing
             </Link>
           </p>
           <p className="text-gray-700 font-medium">
             Also:{" "}
-            <Link
-              href="/blog/broken-window-crank-what-to-do"
-              className="text-primary font-semibold hover:underline"
-            >
+            <Link href="/blog/broken-window-crank-what-to-do" className="text-primary font-semibold hover:underline">
               Window Crank Broken? Here&apos;s What to Do Before Calling a Repair Company
+            </Link>
+          </p>
+          <p className="text-gray-700 font-medium">
+            Hinges and locks too:{" "}
+            <Link href="/blog/casement-window-repair-hinges-cranks-locks" className="text-primary font-semibold hover:underline">
+              Casement Window Repair: Hinges, Cranks and Locks
             </Link>
           </p>
         </div>
@@ -817,7 +1033,7 @@ export default function WindowCranksPage() {
 
       <CTABanner
         title="Ready to Fix Your Window Cranks?"
-        subtitle="Same-day service available across the GTA. We carry the parts, you don't wait."
+        subtitle="Most repairs done on the first visit. Written quote before any work starts."
       />
     </>
   );

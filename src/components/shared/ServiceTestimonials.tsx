@@ -34,12 +34,18 @@ export const REVIEWS: Review[] = [
     rating: 5,
     text: "Their communication was effective and efficient, their level of expertise was very high, and their workmanship flawless. I will be hiring Lumina Sky Glass again in the near future.",
   },
+  {
+    name: "Wayne Weir",
+    location: "Google Review",
+    rating: 5,
+    text: "We had multiple window hinges and cranks replaced on windows that were over 20 years old. The service personnel did an excellent job and gave us instructions on proper maintenance of our windows. All for an affordable price!",
+  },
 ];
 
 const SERVICE_REVIEW_MAP: Record<string, number[]> = {
   "foggy-windows": [1, 3],
   "front-door-glass": [1, 3],
-  cranks: [0, 2],
+  cranks: [0, 2, 5],
   skylights: [1, 3],
   "emergency-glass-repair": [1, 3],
   "glass-replacement": [1, 3],
