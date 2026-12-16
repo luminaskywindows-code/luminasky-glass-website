@@ -1,4 +1,5 @@
 ﻿import type { Metadata } from "next";
+import { HeroQuickFacts } from "@/components/services/HeroQuickFacts";
 import Image from "next/image";
 import Link from "next/link";
 import { ServiceTestimonials } from "@/components/shared/ServiceTestimonials";
@@ -316,7 +317,7 @@ export default function FoggyWindowsPage() {
               <h1 className="text-[1.75rem] md:text-5xl font-bold text-white mb-3 md:mb-6 leading-[1.2] md:leading-tight">
                 Foggy Window Repair in Toronto: Replace Only the Glass
               </h1>
-              <p className="text-xl text-blue-100 leading-relaxed mb-8 max-w-2xl">
+              <p className="text-xl text-blue-100 leading-relaxed mb-5 max-w-2xl">
                 Glass specialists, not a handyman side gig. We replace the
                 failed sealed unit only, not the whole window, at a fraction of
                 the cost of full replacement. Every job is backed by a{" "}
@@ -325,6 +326,14 @@ export default function FoggyWindowsPage() {
                 </strong>
                 .
               </p>
+              <HeroQuickFacts
+                price="Sealed glass units start at $300, installed. The $30 visit is credited back when you go ahead."
+                facts={[
+                  "You keep your frame. We replace only the foggy glass.",
+                  "Measured at the visit, written price before anything is ordered.",
+                  "Send a photo on WhatsApp to get started.",
+                ]}
+              />
               <div className="flex flex-col sm:flex-row gap-4">
                 <a
                   href={PHONE_HREF}

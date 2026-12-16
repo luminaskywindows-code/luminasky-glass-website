@@ -1,4 +1,5 @@
 ﻿import type { Metadata } from "next";
+import { HeroQuickFacts } from "@/components/services/HeroQuickFacts";
 import Link from "next/link";
 import Image from "next/image";
 import { ServiceTestimonials } from "@/components/shared/ServiceTestimonials";
@@ -223,6 +224,10 @@ const FAQS = [
     a: "Most crank and handle repairs take about 30 minutes per window. A full operator plus hinges takes longer. If a part has to be ordered, for example for an older or discontinued brand, we tell you during the visit and book a second appointment to install it.",
   },
   {
+    q: "What if you can't fix my crank during the first visit?",
+    a: "Most cranks are fixed on the spot. If a part has to be ordered, which happens with some older windows from brands that are no longer made, we tell you at the visit and come back to install it. The $30 visit is credited back when you go ahead with the repair.",
+  },
+  {
     q: "How does the $30 service visit work?",
     a: "The $30 covers the technician's travel and the inspection. If you go ahead with the repair, the full $30 is credited back on your invoice. If you decide not to, the $30 covers the assessment and there are no other charges.",
   },
@@ -352,12 +357,20 @@ export default function WindowCranksPage() {
               <h1 className="text-[1.75rem] md:text-5xl font-bold text-white mb-3 md:mb-6 leading-[1.2] md:leading-tight">
                 Window Crank &amp; Hinge Repair in Toronto
               </h1>
-              <p className="text-xl text-blue-100 leading-relaxed mb-8">
+              <p className="text-xl text-blue-100 leading-relaxed mb-5">
                 When a crank spins, slips or won&apos;t pull the window shut, the
                 window is almost never the problem. We fix the crank, check the
                 hinges that wore it out, and back the repair with a{" "}
                 <strong className="text-white">1-year warranty on parts and labour</strong>.
               </p>
+              <HeroQuickFacts
+                price="Crank repairs start at $150. The $30 visit is credited back when you go ahead."
+                facts={[
+                  "We fix the crank. We don't try to sell you a new window.",
+                  "Most cranks are fixed on the first visit.",
+                  "Condos and older windows, including discontinued brands.",
+                ]}
+              />
               <div className="flex flex-col sm:flex-row gap-4">
                 <a
                   href={PHONE_HREF}

@@ -1,4 +1,5 @@
 ﻿import type { Metadata } from "next";
+import { HeroQuickFacts } from "@/components/services/HeroQuickFacts";
 import Image from "next/image";
 import Link from "next/link";
 import { ServiceTestimonials } from "@/components/shared/ServiceTestimonials";
@@ -285,11 +286,19 @@ export default function FrontDoorGlassPage() {
               <h1 className="text-[1.75rem] md:text-5xl font-bold text-white mb-3 md:mb-6 leading-[1.2] md:leading-tight">
                 Front Door Glass Replacement in Toronto &amp; the GTA
               </h1>
-              <p className="text-lg md:text-xl text-blue-100 leading-relaxed mb-6 md:mb-8 max-w-2xl">
+              <p className="text-lg md:text-xl text-blue-100 leading-relaxed mb-5 max-w-2xl">
                 Cracked, foggy, or outdated door glass? We replace front door
                 glass inserts, sidelites and transom glass without replacing your
                 door.
               </p>
+              <HeroQuickFacts
+                price="Door glass inserts start at $450, installed. The $30 visit is credited back when you go ahead."
+                facts={[
+                  "You keep your door. We replace only the glass.",
+                  "Clear, frosted, decorative, or blinds between the glass.",
+                  "Send a photo on WhatsApp to get started.",
+                ]}
+              />
               <div className="flex flex-col sm:flex-row gap-3 sm:gap-4">
                 <Link
                   href="/contact"
