@@ -708,7 +708,7 @@ export default function FoggyWindowsPage() {
               More Foggy Glass We Replaced
             </h2>
             <p className="text-gray-500 mt-3 leading-relaxed max-w-2xl mx-auto">
-              The same failed seal shows up in patio doors and skylights, and the fix is the same: new glass, same frame.
+              Patio doors and frosted glass fail the same way, and the fix is the same: new glass, same frame.
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
@@ -722,12 +722,12 @@ export default function FoggyWindowsPage() {
                 aa: "Sliding patio door with new clear glass",
               },
               {
-                title: "Clouded skylight, Richmond Hill",
-                text: "Years of sun had clouded this skylight until it let in almost no light. Replaced and resealed on the roof.",
-                before: "/images/services/skylight-richmond-hill-before.webp",
-                after: "/images/services/skylight-richmond-hill-after.webp",
-                ba: "Cloudy skylight on a roof before replacement",
-                aa: "New clear skylight on the same roof",
+                title: "Frosted bathroom window, Orangeville",
+                text: "The seal had failed and a film was peeling inside the glass. We matched the same frosted pattern so it looks like the window next to it.",
+                before: "/images/services/frosted-glass-orangeville-before.webp",
+                after: "/images/services/frosted-glass-orangeville-after.webp",
+                ba: "Frosted window with a failed seal and peeling film inside the glass",
+                aa: "Frosted window with a new sealed unit in the same pattern",
               },
             ].map((j) => (
               <div key={j.title} className="bg-white rounded-2xl overflow-hidden shadow-md border border-gray-100">
