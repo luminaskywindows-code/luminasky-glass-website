@@ -41,7 +41,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
     slug: "vaughan",
     city: "Vaughan",
     region: "York Region",
-    metaTitle: "Window Repair Vaughan | Glass, Cranks & Screens",
+    metaTitle: "Window Repair Vaughan: Glass, Cranks & Doors",
     metaDescription:
       "Foggy, cracked or stuck window? We repair it in Woodbridge, Maple and Kleinburg, new glass in your old frame. 5.0 on Google. Written price on the spot.",
     heroHeadline: "Window & Door Repair in Vaughan",
@@ -73,8 +73,8 @@ const ALL_CITY_PAGES: CityPageData[] = [
       {
         name: "Glass Replacement",
         description:
-          "Cracked, chipped, or broken glass in windows, doors, or patio enclosures. We cut and install replacement glass on-site or order custom sizes.",
-        href: "/front-door-glass",
+          "Cracked, chipped, or broken glass in windows, doors, or patio enclosures. We measure, have the glass made to size, and install it in your frame.",
+        href: "/glass-replacement",
       },
       {
         name: "Window Crank & Operator Repair",
@@ -125,7 +125,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
     faqs: [
       {
         q: "How fast can you get to Vaughan?",
-        a: "We serve Vaughan daily and can typically schedule same-day or next-day service. For emergencies, we respond fast, 24/7.",
+        a: "We are in Vaughan most days, so a visit is usually only a few days away. For emergencies, we respond fast, 24/7.",
       },
       {
         q: "Do you work in all parts of Vaughan?",
@@ -137,7 +137,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
       },
       {
         q: "What does foggy window repair cost in Vaughan?",
-        a: "Most sealed unit replacements range from $300–$1,400 per window depending on size and glass type. We provide quotes. Send us a photo for a fast estimate.",
+        a: "Sealed unit replacement starts at $300 per unit, and the final price depends on size and glass type. We provide quotes. Send us a photo for a fast estimate.",
       },
       {
         q: "Is replacing just the glass cheaper than a new window?",
@@ -153,12 +153,12 @@ const ALL_CITY_PAGES: CityPageData[] = [
     slug: "thornhill",
     city: "Thornhill",
     region: "York Region",
-    metaTitle: "Window & Door Repair in Thornhill",
+    metaTitle: "Window Repair Thornhill: Glass, Cranks & Doors",
     metaDescription:
-      "Thornhill window and door repair from Royal Orchard to Thornlea. Sealed glass units, crank operators, and door inserts fixed on-site.",
+      "Thornhill window and door repair from Royal Orchard to Thornlea. Sealed glass units, crank operators and door inserts replaced, frames kept.",
     heroHeadline: "Window & Door Repair in Thornhill",
     heroSubtext:
-      "Reliable glass and window repair for Thornhill homeowners, from Royal Orchard to Thornlea. We fix it on-site, usually the same day.",
+      "Reliable glass and window repair for Thornhill homeowners, from Royal Orchard to Thornlea. Hardware is usually fixed on the first visit, and glass is made to size and installed within 5 to 15 business days.",
     intro: [
       "Thornhill sits at the crossroads of Vaughan and Markham, and its housing stock reflects that mix: mid-century brick bungalows along Centre Street, estate homes in Royal Orchard, and modern townhomes near Promenade Mall. Whatever the age of your home, windows and doors wear out. Failed seals cause fog between panes, old crank mechanisms seize up, and door glass cracks from settling or impact.",
       "We handle all of it without the cost and hassle of full window replacement. LuminaSky Glass Services replaces only the component that failed (the sealed glass unit, the operator hardware, or the door lite), so your frames, trim, and siding stay untouched. Most jobs are done in a single visit, and you pay a fraction of the cost of ripping everything out and starting over.",
@@ -185,8 +185,8 @@ const ALL_CITY_PAGES: CityPageData[] = [
       {
         name: "Glass Replacement",
         description:
-          "Cracked or shattered glass in windows, sidelights, or patio doors. We measure, cut, and install on-site or source custom tempered and laminated glass.",
-        href: "/front-door-glass",
+          "Cracked or shattered glass in windows, sidelights, or patio doors. We measure, have the glass made to size, including tempered and laminated glass, and install it in your frame.",
+        href: "/glass-replacement",
       },
       {
         name: "Window Crank & Operator Repair",
@@ -218,7 +218,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
     faqs: [
       {
         q: "How quickly can you come to Thornhill?",
-        a: "We're in the Thornhill area almost every day. We're available 24/7 for emergency calls, including nights, weekends and holidays. We dispatch crews as soon as we hang up and give you a realistic ETA based on your location. For non-emergency repairs, same-day service is often available.",
+        a: "We're in the Thornhill area almost every day. We're available 24/7 for emergency calls, including nights, weekends and holidays. We dispatch crews as soon as we hang up and give you a realistic ETA based on your location. For non-emergency repairs, a visit is usually only a few days away.",
       },
       {
         q: "My home is older. Can you still get parts for the windows?",
@@ -238,9 +238,9 @@ const ALL_CITY_PAGES: CityPageData[] = [
     slug: "richmond-hill",
     city: "Richmond Hill",
     region: "York Region",
-    metaTitle: "Window & Door Repair in Richmond Hill",
+    metaTitle: "Window Repair Richmond Hill: Cranks, Glass & Doors",
     metaDescription:
-      "Richmond Hill window repair: foggy sealed units, stuck cranks, and broken door glass fixed without replacing the frame. 2-year parts and labour warranty.",
+      "Richmond Hill window repair: foggy sealed units, stuck cranks, and broken door glass fixed without replacing the frame. up to 5-year warranty on sealed glass.",
     heroHeadline: "Window & Door Repair in Richmond Hill",
     heroSubtext:
       "Serving Oak Ridges, Mill Pond, Bayview Hill, and all of Richmond Hill with fast, affordable glass and window repair. No full replacements needed.",
@@ -270,8 +270,8 @@ const ALL_CITY_PAGES: CityPageData[] = [
       {
         name: "Glass Replacement",
         description:
-          "Broken or cracked window and door glass replaced on-site. We handle standard, tempered, and custom-sized glass for local homes.",
-        href: "/front-door-glass",
+          "Broken or cracked window and door glass replaced in your existing frame. We handle standard, tempered, and custom-sized glass for local homes.",
+        href: "/glass-replacement",
       },
       {
         name: "Window Crank & Operator Repair",
@@ -303,7 +303,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
     faqs: [
       {
         q: "How soon can you get to Richmond Hill?",
-        a: "We service Richmond Hill regularly. Same-day and next-day appointments are typical. Emergency calls are answered 24/7.",
+        a: "We service Richmond Hill regularly. A visit is usually only a few days away. Emergency calls are answered 24/7.",
       },
       {
         q: "My windows are only 10–15 years old but already foggy. Is that normal?",
@@ -323,7 +323,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
     slug: "markham",
     city: "Markham",
     region: "York Region",
-    metaTitle: "Window & Door Repair in Markham",
+    metaTitle: "Window Repair Markham: Cranks, Glass & Door Glass",
     metaDescription:
       "Window and door repair across Markham, from Unionville to Cornell. Foggy glass replaced, cranks fixed, door inserts swapped.",
     heroHeadline: "Window & Door Repair in Markham",
@@ -331,7 +331,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
       "From Unionville heritage homes to new builds in Cornell. Fast, reliable glass and window repair across all of Markham.",
     intro: [
       "Markham is one of the GTA's most diverse cities, and its housing stock is just as varied: century homes along Main Street Unionville, townhouse complexes in Milliken, sprawling new subdivisions in Cornell and Cathedraltown, and everything in between. Each style brings its own window challenges. Older wooden frames need glass upgrades. Newer vinyl casements develop seal failures and crank problems as they age past the 10-year mark.",
-      "LuminaSky Glass Services handles it all with targeted repairs instead of costly full replacements. We swap out the failed sealed glass unit, replace a stripped crank operator, or install a new door glass insert. On-site, usually in a single visit. Your frames stay, your trim stays, and your wallet thanks you.",
+      "LuminaSky Glass Services handles it all with targeted repairs instead of costly full replacements. We swap out the failed sealed glass unit, replace a stripped crank operator, or install a new door glass insert. Usually in a single visit. Your frames stay, your trim stays, and your wallet thanks you.",
     ],
     neighborhoods: [
       "Unionville",
@@ -349,14 +349,14 @@ const ALL_CITY_PAGES: CityPageData[] = [
       {
         name: "Foggy Glass / Sealed Unit Replacement",
         description:
-          "Condensation between panes is a dead seal. We replace the insulated glass unit on-site. Your frame and hardware stay in place.",
+          "Condensation between panes is a dead seal. We replace the insulated glass unit in your existing frame. Your frame and hardware stay in place.",
         href: "/foggy-windows",
       },
       {
         name: "Glass Replacement",
         description:
           "Cracked, broken, or vandalized glass in windows, patio doors, and sidelights. We source and install standard and custom glass sizes.",
-        href: "/front-door-glass",
+        href: "/glass-replacement",
       },
       {
         name: "Window Crank & Operator Repair",
@@ -396,7 +396,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
       },
       {
         q: "How much does it cost to fix a foggy window in Markham?",
-        a: "Sealed unit replacements typically run $300–$1,400 per window depending on size and glass type. Send us a photo and we'll give you an exact quote.",
+        a: "Sealed unit replacement starts at $300 per unit, and the final price depends on size and glass type. Send us a photo and we'll give you an exact quote.",
       },
       {
         q: "Do you also fix commercial storefront glass?",
@@ -408,12 +408,12 @@ const ALL_CITY_PAGES: CityPageData[] = [
     slug: "north-york",
     city: "North York",
     region: "Toronto",
-    metaTitle: "Window & Door Repair in North York",
+    metaTitle: "Window Repair North York: Glass, Skylights & Cranks",
     metaDescription:
-      "North York window repair for houses and condos. Foggy glass, broken cranks, patio doors, and skylights. Same-day service available.",
+      "North York window repair for houses and condos. Foggy glass, broken cranks, patio doors, and skylights. Hardware usually fixed on the first visit.",
     heroHeadline: "Window & Door Repair in North York",
     heroSubtext:
-      "Professional glass and window repair across Willowdale, Don Mills, Bayview Village, York Mills, and all of North York. Same-day service available.",
+      "Professional glass and window repair across Willowdale, Don Mills, Bayview Village, York Mills, and all of North York. Hardware usually fixed on the first visit.",
     intro: [
       "North York's mix of post-war bungalows, 1980s split-levels, and modern condo towers means there's no shortage of window and door problems to solve. In Willowdale and Don Mills, decades-old casement windows have cranks that no longer turn and sealed units clouded with condensation. Along the Yonge corridor, condo owners deal with scratched balcony glass and failing patio door seals. In established pockets like York Mills and Bayview Village, original builder-grade windows are well past their prime.",
       "LuminaSky Glass Services fixes these issues at a fraction of the cost of full window replacement. We come to your home, diagnose the problem, and repair or replace only the failed component: the glass unit, the operator, or the door insert. No demolition, no reframing, no multi-week wait for a factory order.",
@@ -440,8 +440,8 @@ const ALL_CITY_PAGES: CityPageData[] = [
       {
         name: "Glass Replacement",
         description:
-          "Broken window or door glass replaced on-site. We handle everything from single-pane basement windows to large tempered patio door panels.",
-        href: "/front-door-glass",
+          "Broken window or door glass replaced in your existing frame. We handle everything from single-pane basement windows to large tempered patio door panels.",
+        href: "/glass-replacement",
       },
       {
         name: "Window Crank & Operator Repair",
@@ -473,7 +473,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
     faqs: [
       {
         q: "How fast can you get to North York?",
-        a: "We're in the North York area frequently. Same-day service is often available, and we respond to emergencies 24/7.",
+        a: "We're in the North York area frequently. A visit is usually only a few days away, and we respond to emergencies 24/7.",
       },
       {
         q: "Do you work in condo buildings?",
@@ -519,14 +519,14 @@ const ALL_CITY_PAGES: CityPageData[] = [
       {
         name: "Foggy Glass / Sealed Unit Replacement",
         description:
-          "Moisture trapped between your double-pane glass means the seal has failed. We replace the insulated glass unit on-site. Your frame stays untouched.",
+          "Moisture trapped between your double-pane glass means the seal has failed. We replace the insulated glass unit in your existing frame. Your frame stays untouched.",
         href: "/foggy-windows",
       },
       {
         name: "Glass Replacement",
         description:
           "Cracked, shattered, or scratched glass in windows, patio doors, and sidelights. We measure, order, and install replacement glass, typically within 5 to 15 business days.",
-        href: "/front-door-glass",
+        href: "/glass-replacement",
       },
       {
         name: "Window Crank & Operator Repair",
@@ -558,7 +558,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
     faqs: [
       {
         q: "How quickly can you get to Scarborough?",
-        a: "We serve Scarborough regularly. We're available 24/7 for emergency calls, including nights, weekends and holidays. We dispatch crews as soon as we hang up and give you a realistic ETA based on your location. For non-emergency repairs, same-day service is often available.",
+        a: "We serve Scarborough regularly. We're available 24/7 for emergency calls, including nights, weekends and holidays. We dispatch crews as soon as we hang up and give you a realistic ETA based on your location. For non-emergency repairs, a visit is usually only a few days away.",
       },
       {
         q: "My house is from the 1970s. Can you still get replacement parts?",
@@ -580,7 +580,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
     region: "York Region",
     metaTitle: "Window & Door Repair in Aurora",
     metaDescription:
-      "Aurora window and glass repair. Builder-grade sealed units replaced, crank operators fixed, door glass swapped. 2-year parts and labour warranty.",
+      "Aurora window and glass repair. Builder-grade sealed units replaced, crank operators fixed, door glass swapped. up to 5-year warranty on sealed glass.",
     heroHeadline: "Window & Door Repair in Aurora",
     heroSubtext:
       "Serving Aurora Village, Bayview Wellington, and all of Aurora with professional glass and window repair. Fix it. Don't replace it.",
@@ -609,7 +609,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
         name: "Glass Replacement",
         description:
           "Broken or cracked glass in windows, doors, and patio enclosures. We source and install standard, tempered, and custom-sized glass for local homes.",
-        href: "/front-door-glass",
+        href: "/glass-replacement",
       },
       {
         name: "Window Crank & Operator Repair",
@@ -641,7 +641,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
     faqs: [
       {
         q: "How fast can you get to Aurora?",
-        a: "We service Aurora and the surrounding York Region regularly. We're available 24/7 for emergency calls, including nights, weekends and holidays. We dispatch crews as soon as we hang up and give you a realistic ETA based on your location. For non-emergency repairs, same-day service is often available.",
+        a: "We service Aurora and the surrounding York Region regularly. We're available 24/7 for emergency calls, including nights, weekends and holidays. We dispatch crews as soon as we hang up and give you a realistic ETA based on your location. For non-emergency repairs, a visit is usually only a few days away.",
       },
       {
         q: "My windows are builder-grade from the early 2000s. Can you fix them?",
@@ -685,14 +685,14 @@ const ALL_CITY_PAGES: CityPageData[] = [
       {
         name: "Foggy Glass / Sealed Unit Replacement",
         description:
-          "Failed seals let moisture in between panes. We replace the insulated glass unit on-site, leaving your frame and hardware intact. Glass is measured first, custom-made, then installed.",
+          "Failed seals let moisture in between panes. We replace the insulated glass unit in your existing frame, leaving your frame and hardware intact. Glass is measured first, custom-made, then installed.",
         href: "/foggy-windows",
       },
       {
         name: "Glass Replacement",
         description:
           "Cracked, chipped, or broken glass in windows, sidelights, and patio doors. We cut and install replacement glass on-site or order custom tempered panels.",
-        href: "/front-door-glass",
+        href: "/glass-replacement",
       },
       {
         name: "Window Crank & Operator Repair",
@@ -724,7 +724,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
     faqs: [
       {
         q: "How fast can you get to Woodbridge?",
-        a: "We're in the Woodbridge and Vaughan area daily. We're available 24/7 for emergency calls, including nights, weekends and holidays. We dispatch crews as soon as we hang up and give you a realistic ETA based on your location. For non-emergency repairs, same-day service is often available.",
+        a: "We're in the Woodbridge and Vaughan area daily. We're available 24/7 for emergency calls, including nights, weekends and holidays. We dispatch crews as soon as we hang up and give you a realistic ETA based on your location. For non-emergency repairs, a visit is usually only a few days away.",
       },
       {
         q: "My home has custom oversized windows. Can you still repair them?",
@@ -749,7 +749,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
       "Maple window repair for homes in Eagle Hills, Mackenzie Ridge, and beyond. Foggy glass and broken cranks fixed in one visit.",
     heroHeadline: "Window & Door Repair in Maple",
     heroSubtext:
-      "Reliable glass and window repair across Maple Village, Eagle Hills, and all of Maple. We fix it on-site, usually the same day you call.",
+      "Reliable glass and window repair across Maple Village, Eagle Hills, and all of Maple. Hardware is usually fixed on the first visit, and glass is made to size and installed within 5 to 15 business days you call.",
     intro: [
       "Maple has transformed from a quiet village north of the city into one of Vaughan's fastest-growing communities. Subdivisions in Eagle Hills, Mackenzie Ridge, and Sabatini are filled with family homes built from the late 1990s through the 2010s, homes now old enough that their factory-sealed windows are developing condensation between panes and their crank hardware is wearing out. Closer to the historic Maple Village core, older properties face similar issues with aging glass and hardware.",
       "LuminaSky Glass Services helps Maple homeowners fix these problems affordably. We replace the failed sealed glass unit or the worn-out crank operator, not the entire window. Your frames stay in place, there's no mess from demolition, and the repair is done in a single visit. It's the practical, cost-effective way to keep your home comfortable and looking sharp.",
@@ -775,7 +775,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
         name: "Glass Replacement",
         description:
           "Cracked or broken window and door glass replaced on-site. We carry common sizes and source custom tempered, laminated, and Low-E glass.",
-        href: "/front-door-glass",
+        href: "/glass-replacement",
       },
       {
         name: "Window Crank & Operator Repair",
@@ -815,7 +815,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
       },
       {
         q: "How much does it cost to repair a foggy window in Maple?",
-        a: "Most sealed unit replacements range from $300–$1,400 per window depending on size and glass type. Send us a photo for a no-obligation quote.",
+        a: "Sealed unit replacement starts at $300 per unit, and the final price depends on size and glass type. Send us a photo for a no-obligation quote.",
       },
       {
         q: "Can you match the existing glass type in my windows?",
@@ -829,7 +829,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
     region: "York Region",
     metaTitle: "Window & Door Repair in King City",
     metaDescription:
-      "King City and Nobleton window repair. Estate homes, oversized glass, and custom windows repaired on-site. 2-year parts and labour warranty.",
+      "King City and Nobleton window repair. Estate homes, oversized glass, and custom windows repaired on-site. up to 5-year warranty on sealed glass.",
     heroHeadline: "Window & Door Repair in King City",
     heroSubtext:
       "Professional glass and window repair for King City, Nobleton, and the surrounding area. Estate homes, hobby farms, and everything in between.",
@@ -858,7 +858,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
         name: "Glass Replacement",
         description:
           "Broken or cracked glass in windows, sidelights, and patio doors. We handle standard and oversized panels for King City's larger custom homes.",
-        href: "/front-door-glass",
+        href: "/glass-replacement",
       },
       {
         name: "Window Crank & Operator Repair",
@@ -898,7 +898,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
       },
       {
         q: "How soon can you get to King City?",
-        a: "We service the King City area regularly. We're available 24/7 for emergency calls, including nights, weekends and holidays. We dispatch crews as soon as we hang up and give you a realistic ETA based on your location. For non-emergency repairs, same-day service is often available.",
+        a: "We service the King City area regularly. We're available 24/7 for emergency calls, including nights, weekends and holidays. We dispatch crews as soon as we hang up and give you a realistic ETA based on your location. For non-emergency repairs, a visit is usually only a few days away.",
       },
       {
         q: "Is it worth repairing windows on a rural property or should I replace them?",
@@ -912,10 +912,10 @@ const ALL_CITY_PAGES: CityPageData[] = [
     region: "York Region",
     metaTitle: "Window & Door Repair in Newmarket",
     metaDescription:
-      "Newmarket window and door repair. Sealed glass units, casement cranks, and door inserts replaced on-site. Same-day service available.",
+      "Newmarket window and door repair. Sealed glass units, casement cranks, and door inserts replaced on-site. Hardware usually fixed on the first visit.",
     heroHeadline: "Window & Door Repair in Newmarket",
     heroSubtext:
-      "Fast, affordable glass and window repair across Stonehaven, Summerhill Estates, Glenway, and all of Newmarket. Same-day service available.",
+      "Fast, affordable glass and window repair across Stonehaven, Summerhill Estates, Glenway, and all of Newmarket. Hardware usually fixed on the first visit.",
     intro: [
       "Newmarket sits at the northern edge of York Region's suburban belt, and its housing tells the story of decades of steady growth. The historic downtown along Main Street has century-old homes with wood-frame windows that need careful glass work. The subdivisions built through the 1980s and 90s (Stonehaven, Glenway, Woodland Hill) have reached the age where sealed glass units fail and crank mechanisms wear out. Even the newer builds in Summerhill Estates and Armitage aren't immune to early seal failures in builder-grade windows.",
       "LuminaSky Glass Services serves Newmarket with targeted repairs that skip the cost and disruption of full window replacement. We replace the sealed glass unit, swap a broken crank operator, or install a new door glass insert. All on-site, usually in a single visit. Your existing frames and trim stay in place, and the repair costs a fraction of tearing everything out.",
@@ -941,7 +941,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
         name: "Glass Replacement",
         description:
           "Broken, cracked, or scratched glass in windows, patio doors, and sidelights. We source standard, tempered, and Low-E glass for local homes.",
-        href: "/front-door-glass",
+        href: "/glass-replacement",
       },
       {
         name: "Window Crank & Operator Repair",
@@ -973,7 +973,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
     faqs: [
       {
         q: "How quickly can you get to Newmarket?",
-        a: "We service Newmarket and northern York Region regularly. We're available 24/7 for emergency calls, including nights, weekends and holidays. We dispatch crews as soon as we hang up and give you a realistic ETA based on your location. For non-emergency repairs, same-day service is often available.",
+        a: "We service Newmarket and northern York Region regularly. We're available 24/7 for emergency calls, including nights, weekends and holidays. We dispatch crews as soon as we hang up and give you a realistic ETA based on your location. For non-emergency repairs, a visit is usually only a few days away.",
       },
       {
         q: "Do you cover all of Newmarket?",
@@ -996,13 +996,13 @@ const ALL_CITY_PAGES: CityPageData[] = [
     metaTitle:
       "Window & Door Repair in Toronto",
     metaDescription:
-      "Toronto window repair for houses and condos. Foggy glass, cranks, patio doors, heritage windows, and skylights. 2-year parts and labour warranty.",
+      "Toronto window repair for houses and condos. Foggy glass, cranks, patio doors, heritage windows, and skylights. up to 5-year warranty on sealed glass.",
     heroHeadline: "Window & Door Repair in Toronto",
     heroSubtext:
       "From century homes in Cabbagetown to condos along the Danforth, professional glass and window repair across all of Toronto. Repair first, replace only when necessary.",
     intro: [
       "Toronto homes come in every era: from century-old Cabbagetown row houses to mid-rise condos along the Danforth, post-war bungalows in the Beaches, and Edwardian semis in Roncesvalles. What they share is windows that eventually need attention. Foggy sealed units, jammed cranks, cracked door glass: we repair all of it without replacing what still works.",
-      "LuminaSky Glass Services serves homeowners and condo residents across Toronto with targeted repairs instead of costly full replacements. We replace the sealed glass unit, swap a worn crank operator, or install a new door glass insert. On-site, usually in a single visit. We handle high-rise units too, working with property managers and condo boards to get the job done with minimal disruption.",
+      "LuminaSky Glass Services serves homeowners and condo residents across Toronto with targeted repairs instead of costly full replacements. We replace the sealed glass unit, swap a worn crank operator, or install a new door glass insert. Usually in a single visit. We handle high-rise units too, working with property managers and condo boards to get the job done with minimal disruption.",
     ],
     neighborhoods: [
       "Downtown",
@@ -1029,7 +1029,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
         name: "Glass Replacement",
         description:
           "Cracked, broken, or scratched glass in windows, doors, sidelights, and patio enclosures. We source and install standard, tempered, and custom glass for local homes and condos.",
-        href: "/front-door-glass",
+        href: "/glass-replacement",
       },
       {
         name: "Window Crank & Operator Repair",
@@ -1081,10 +1081,9 @@ const ALL_CITY_PAGES: CityPageData[] = [
     slug: "mississauga",
     city: "Mississauga",
     region: "Peel Region",
-    metaTitle:
-      "Window & Door Repair in Mississauga",
+    metaTitle: "Window Repair Mississauga: Cranks, Glass & Doors",
     metaDescription:
-      "Mississauga window repair from Port Credit to Erin Mills. Foggy sealed units, broken cranks, and door glass replaced on-site.",
+      "Mississauga window repair from Port Credit to Erin Mills. Foggy sealed units, broken cranks and door glass replaced, frames kept.",
     heroHeadline: "Window & Door Repair in Mississauga",
     heroSubtext:
       "Serving Port Credit, Streetsville, Erin Mills, Meadowvale, and all of Mississauga with professional glass and window repair. Fix it. Don't replace it.",
@@ -1110,14 +1109,14 @@ const ALL_CITY_PAGES: CityPageData[] = [
       {
         name: "Foggy Glass / Sealed Unit Replacement",
         description:
-          "Moisture trapped between your double-pane glass means the seal has failed. We replace the insulated glass unit on-site. Your frame stays untouched.",
+          "Moisture trapped between your double-pane glass means the seal has failed. We replace the insulated glass unit in your existing frame. Your frame stays untouched.",
         href: "/foggy-windows",
       },
       {
         name: "Glass Replacement",
         description:
           "Cracked, shattered, or scratched glass in windows, patio doors, and sidelights. We measure, source, and install replacement glass for local homes.",
-        href: "/front-door-glass",
+        href: "/glass-replacement",
       },
       {
         name: "Window Crank & Operator Repair",
@@ -1149,7 +1148,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
     faqs: [
       {
         q: "How fast can you get to Mississauga?",
-        a: "We serve Mississauga regularly. Most appointments are scheduled for the same day or next day, and emergency calls are answered 24/7.",
+        a: "We serve Mississauga regularly. We are in Mississauga every week, so a visit is usually only a few days away, and emergency calls are answered 24/7.",
       },
       {
         q: "My windows are from the 1980s. Can you still get parts?",
@@ -1172,10 +1171,10 @@ const ALL_CITY_PAGES: CityPageData[] = [
     metaTitle:
       "Window & Door Repair in Etobicoke",
     metaDescription:
-      "Etobicoke window repair across The Kingsway, Mimico, and Long Branch. Foggy glass, old cranks, and door inserts fixed. 2-year parts and labour warranty.",
+      "Etobicoke window repair across The Kingsway, Mimico, and Long Branch. Foggy glass, old cranks, and door inserts fixed. up to 5-year warranty on sealed glass.",
     heroHeadline: "Window & Door Repair in Etobicoke",
     heroSubtext:
-      "Professional glass and window repair across The Kingsway, Mimico, Long Branch, and all of Etobicoke. We fix it on-site, usually the same day you call.",
+      "Professional glass and window repair across The Kingsway, Mimico, Long Branch, and all of Etobicoke. Hardware is usually fixed on the first visit, and glass is made to size and installed within 5 to 15 business days you call.",
     intro: [
       "Etobicoke's established neighbourhoods (The Kingsway, Sunnylea, Alderwood, Thorncrest Village) are home to some of the GTA's most mature housing stock. Many of these homes still carry their original casement windows, crank operators, and decorative door glass from the 1950s through the 1980s. Along the lakeshore in Mimico, New Toronto, and Long Branch, a mix of older bungalows and newer condo developments brings its own set of window challenges.",
       "LuminaSky Glass Services specialises in the kind of repair work Etobicoke homeowners need most: replacing sealed glass units that have fogged over, swapping out crank mechanisms that have seized or stripped, and installing new door glass inserts to replace dated or cracked originals. We repair the component that failed, not the whole window, saving you time, money, and the hassle of a full tearout.",
@@ -1204,8 +1203,8 @@ const ALL_CITY_PAGES: CityPageData[] = [
       {
         name: "Glass Replacement",
         description:
-          "Broken or cracked window and door glass replaced on-site. We handle standard, tempered, and custom-sized glass for Etobicoke's diverse housing stock.",
-        href: "/front-door-glass",
+          "Broken or cracked window and door glass replaced in your existing frame. We handle standard, tempered, and custom-sized glass for Etobicoke's diverse housing stock.",
+        href: "/glass-replacement",
       },
       {
         name: "Window Crank & Operator Repair",
@@ -1237,7 +1236,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
     faqs: [
       {
         q: "How fast can you get to Etobicoke?",
-        a: "We're in the Etobicoke area regularly. We're available 24/7 for emergency calls, including nights, weekends and holidays. We dispatch crews as soon as we hang up and give you a realistic ETA based on your location. For non-emergency repairs, same-day service is often available.",
+        a: "We're in the Etobicoke area regularly. We're available 24/7 for emergency calls, including nights, weekends and holidays. We dispatch crews as soon as we hang up and give you a realistic ETA based on your location. For non-emergency repairs, a visit is usually only a few days away.",
       },
       {
         q: "My home has original 1960s windows. Can you still repair them?",
@@ -1257,8 +1256,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
     slug: "brampton",
     city: "Brampton",
     region: "Peel Region",
-    metaTitle:
-      "Window & Door Repair in Brampton",
+    metaTitle: "Window Repair Brampton: Cranks, Glass & Skylights",
     metaDescription:
       "Brampton window and door repair. Serving Bramalea, Heart Lake, Castlemore, and all neighbourhoods. Foggy glass and cranks fixed fast.",
     heroHeadline: "Window & Door Repair in Brampton",
@@ -1293,7 +1291,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
         name: "Glass Replacement",
         description:
           "Broken, cracked, or damaged glass in windows, patio doors, and sidelights. We source standard, tempered, and custom glass for residential and light commercial properties.",
-        href: "/front-door-glass",
+        href: "/glass-replacement",
       },
       {
         name: "Window Crank & Operator Repair",
@@ -1374,14 +1372,14 @@ const ALL_CITY_PAGES: CityPageData[] = [
       {
         name: "Foggy Glass / Sealed Unit Replacement",
         description:
-          "Condensation between your window panes signals a broken seal. We replace the insulated glass unit on-site, restoring your view and insulation without touching the frame.",
+          "Condensation between your window panes signals a broken seal. We replace the insulated glass unit in your existing frame, restoring your view and insulation without touching the frame.",
         href: "/foggy-windows",
       },
       {
         name: "Glass Replacement",
         description:
           "Cracked, broken, or scratched glass in windows, sidelights, and patio doors. We source and install standard, tempered, and custom glass with care for your home's finish.",
-        href: "/front-door-glass",
+        href: "/glass-replacement",
       },
       {
         name: "Window Crank & Operator Repair",
@@ -1413,7 +1411,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
     faqs: [
       {
         q: "How soon can you get to Oakville?",
-        a: "We service Oakville regularly. We're available 24/7 for emergency calls, including nights, weekends and holidays. We dispatch crews as soon as we hang up and give you a realistic ETA based on your location. For non-emergency repairs, same-day service is often available.",
+        a: "We service Oakville regularly. We're available 24/7 for emergency calls, including nights, weekends and holidays. We dispatch crews as soon as we hang up and give you a realistic ETA based on your location. For non-emergency repairs, a visit is usually only a few days away.",
       },
       {
         q: "Do you cover all of Oakville?",
@@ -1441,7 +1439,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
       "Serving Roseland, Aldershot, Tyandaga, and all of Burlington with fast, professional glass and window repair. Fix it. Don't replace it.",
     intro: [
       "Burlington offers a mix of housing that few GTA cities can match: heritage homes along the lakeshore in Roseland and LaSalle Park, established 1970s and 80s suburban streets in Tyandaga and Palmer, and newer family subdivisions in Alton Village and Orchard. Each generation of home brings its own window headaches. Older lakefront properties contend with original casement windows and decorative door glass past its prime. The mid-century suburbs are squarely in the fog zone: sealed glass units installed 30 to 40 years ago losing their seals in waves.",
-      "LuminaSky Glass Services serves Burlington homeowners with targeted repairs that skip the expense and disruption of full window replacement. We replace the sealed glass unit, swap a failing crank operator, or install a new door glass insert. On-site, usually in a single visit. Frames, trim, and siding stay untouched, and you pay a fraction of the cost of ripping everything out.",
+      "LuminaSky Glass Services serves Burlington homeowners with targeted repairs that skip the expense and disruption of full window replacement. We replace the sealed glass unit, swap a failing crank operator, or install a new door glass insert. Usually in a single visit. Frames, trim, and siding stay untouched, and you pay a fraction of the cost of ripping everything out.",
     ],
     neighborhoods: [
       "Aldershot",
@@ -1468,7 +1466,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
         name: "Glass Replacement",
         description:
           "Cracked, broken, or scratched glass in windows, patio doors, and sidelights. We source and install standard, tempered, and custom glass for local homes.",
-        href: "/front-door-glass",
+        href: "/glass-replacement",
       },
       {
         name: "Window Crank & Operator Repair",
@@ -1500,7 +1498,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
     faqs: [
       {
         q: "How fast can you get to Burlington?",
-        a: "We service Burlington and Halton Region regularly. We're available 24/7 for emergency calls, including nights, weekends and holidays. We dispatch crews as soon as we hang up and give you a realistic ETA based on your location. For non-emergency repairs, same-day service is often available.",
+        a: "We service Burlington and Halton Region regularly. We're available 24/7 for emergency calls, including nights, weekends and holidays. We dispatch crews as soon as we hang up and give you a realistic ETA based on your location. For non-emergency repairs, a visit is usually only a few days away.",
       },
       {
         q: "Do you cover all of Burlington?",
@@ -1522,10 +1520,10 @@ const ALL_CITY_PAGES: CityPageData[] = [
     region: "Halton Region",
     metaTitle: "Window & Door Repair in Milton",
     metaDescription:
-      "Milton window repair for newer subdivisions and heritage homes. Foggy sealed units and crank operators fixed in one visit. 2-year parts and labour warranty.",
+      "Milton window repair for newer subdivisions and heritage homes. Foggy sealed units and crank operators fixed in one visit. up to 5-year warranty on sealed glass.",
     heroHeadline: "Window & Door Repair in Milton",
     heroSubtext:
-      "Fast, affordable glass and window repair across Old Milton, Beaty, Scott, Timberlea, and all of Milton. Same-day service available.",
+      "Fast, affordable glass and window repair across Old Milton, Beaty, Scott, Timberlea, and all of Milton. Hardware usually fixed on the first visit.",
     intro: [
       "Milton has been one of Ontario's fastest-growing cities for over a decade, and its housing stock reflects that explosive expansion. Post-2000 subdivisions in Beaty, Coates, Scott, and Ford are filled with family homes whose builder-grade windows are now 15 to 20 years old, exactly the age when factory seals start failing, cranks strip, and door glass shows its wear. Closer to the Old Milton core, heritage homes along Main Street carry original wood-frame windows that need careful glass work and hardware repairs.",
       "LuminaSky Glass Services brings repair-first service to Milton homeowners. Instead of quoting full window replacement, we diagnose the actual problem (a failed seal, a worn crank, a cracked door lite) and fix only that component. Your frames stay in place, the job is done in one visit, and you keep thousands in your pocket compared to a tearout.",
@@ -1548,14 +1546,14 @@ const ALL_CITY_PAGES: CityPageData[] = [
       {
         name: "Foggy Glass / Sealed Unit Replacement",
         description:
-          "Moisture between your double-pane glass means the seal has failed. We replace the insulated glass unit on-site. Your frame stays untouched.",
+          "Moisture between your double-pane glass means the seal has failed. We replace the insulated glass unit in your existing frame. Your frame stays untouched.",
         href: "/foggy-windows",
       },
       {
         name: "Glass Replacement",
         description:
           "Cracked, broken, or damaged glass in windows, patio doors, and sidelights. We source standard, tempered, and custom glass for local homes.",
-        href: "/front-door-glass",
+        href: "/glass-replacement",
       },
       {
         name: "Window Crank & Operator Repair",
@@ -1587,7 +1585,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
     faqs: [
       {
         q: "How quickly can you get to Milton?",
-        a: "We service Milton and Halton Region regularly. We're available 24/7 for emergency calls, including nights, weekends and holidays. We dispatch crews as soon as we hang up and give you a realistic ETA based on your location. For non-emergency repairs, same-day service is often available.",
+        a: "We service Milton and Halton Region regularly. We're available 24/7 for emergency calls, including nights, weekends and holidays. We dispatch crews as soon as we hang up and give you a realistic ETA based on your location. For non-emergency repairs, a visit is usually only a few days away.",
       },
       {
         q: "My home is from a newer Milton subdivision. Can builder-grade windows be repaired?",
@@ -1599,7 +1597,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
       },
       {
         q: "What does foggy window repair cost in Milton?",
-        a: "Most sealed unit replacements range from $300–$1,400 per window depending on size and glass type. Send us a photo for a no-obligation quote.",
+        a: "Sealed unit replacement starts at $300 per unit, and the final price depends on size and glass type. Send us a photo for a no-obligation quote.",
       },
     ],
   },
@@ -1642,7 +1640,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
         name: "Glass Replacement",
         description:
           "Broken, cracked, or damaged glass in windows, patio doors, and sidelights. We source standard, tempered, and custom glass for local homes and townhomes.",
-        href: "/front-door-glass",
+        href: "/glass-replacement",
       },
       {
         name: "Window Crank & Operator Repair",
@@ -1674,7 +1672,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
     faqs: [
       {
         q: "How fast can you get to Ajax?",
-        a: "We service Ajax and Durham Region regularly. We're available 24/7 for emergency calls, including nights, weekends and holidays. We dispatch crews as soon as we hang up and give you a realistic ETA based on your location. For non-emergency repairs, same-day service is often available.",
+        a: "We service Ajax and Durham Region regularly. We're available 24/7 for emergency calls, including nights, weekends and holidays. We dispatch crews as soon as we hang up and give you a realistic ETA based on your location. For non-emergency repairs, a visit is usually only a few days away.",
       },
       {
         q: "Do you serve all of Ajax?",
@@ -1699,7 +1697,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
       "Pickering window repair from Bay Ridges to Brock Ridge. Sealed glass, cranks, and door inserts replaced without a full tearout.",
     heroHeadline: "Window & Door Repair in Pickering",
     heroSubtext:
-      "Professional glass and window repair for Bay Ridges, Amberlea, Brock Ridge, and all of Pickering. Same-day service available.",
+      "Professional glass and window repair for Bay Ridges, Amberlea, Brock Ridge, and all of Pickering. Hardware usually fixed on the first visit.",
     intro: [
       "Pickering stretches from Lake Ontario's waterfront at Bay Ridges north through established 1980s and 90s subdivisions in Amberlea, Liverpool, and Brock Ridge, all the way to rural properties in Whitevale. Waterfront homes contend with harsh lake-effect weather that accelerates seal failure in double-pane windows. Inland, the mature suburban housing stock is hitting the 30- to 40-year mark where foggy glass, seized cranks, and cracked door inserts become constant headaches.",
       "LuminaSky Glass Services serves Pickering homeowners with a repair-first approach that saves time and money. We replace the sealed glass unit, swap a worn crank operator, or install new door glass. On-site, without removing your frames or disrupting your home. Most jobs are completed in a single visit, and you pay a fraction of the cost of full window replacement.",
@@ -1728,8 +1726,8 @@ const ALL_CITY_PAGES: CityPageData[] = [
       {
         name: "Glass Replacement",
         description:
-          "Broken or cracked window and door glass replaced on-site. We handle standard, tempered, and custom-sized glass for local homes.",
-        href: "/front-door-glass",
+          "Broken or cracked window and door glass replaced in your existing frame. We handle standard, tempered, and custom-sized glass for local homes.",
+        href: "/glass-replacement",
       },
       {
         name: "Window Crank & Operator Repair",
@@ -1761,7 +1759,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
     faqs: [
       {
         q: "How soon can you get to Pickering?",
-        a: "We service Pickering and Durham Region regularly. We're available 24/7 for emergency calls, including nights, weekends and holidays. We dispatch crews as soon as we hang up and give you a realistic ETA based on your location. For non-emergency repairs, same-day service is often available.",
+        a: "We service Pickering and Durham Region regularly. We're available 24/7 for emergency calls, including nights, weekends and holidays. We dispatch crews as soon as we hang up and give you a realistic ETA based on your location. For non-emergency repairs, a visit is usually only a few days away.",
       },
       {
         q: "Do you handle waterfront properties in Bay Ridges?",
@@ -1809,14 +1807,14 @@ const ALL_CITY_PAGES: CityPageData[] = [
       {
         name: "Foggy Glass / Sealed Unit Replacement",
         description:
-          "Condensation between your window panes signals a broken seal. We replace the insulated glass unit on-site, restoring your view and insulation without touching the frame.",
+          "Condensation between your window panes signals a broken seal. We replace the insulated glass unit in your existing frame, restoring your view and insulation without touching the frame.",
         href: "/foggy-windows",
       },
       {
         name: "Glass Replacement",
         description:
           "Cracked, broken, or scratched glass in windows, sidelights, and patio doors. We handle standard and oversized panels for Caledon's larger custom homes.",
-        href: "/front-door-glass",
+        href: "/glass-replacement",
       },
       {
         name: "Window Crank & Operator Repair",
@@ -1856,7 +1854,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
       },
       {
         q: "How soon can you get to Caledon?",
-        a: "We service Caledon regularly. We're available 24/7 for emergency calls, including nights, weekends and holidays. We dispatch crews as soon as we hang up and give you a realistic ETA based on your location. For non-emergency repairs, same-day service is often available.",
+        a: "We service Caledon regularly. We're available 24/7 for emergency calls, including nights, weekends and holidays. We dispatch crews as soon as we hang up and give you a realistic ETA based on your location. For non-emergency repairs, a visit is usually only a few days away.",
       },
       {
         q: "What areas near Caledon do you also cover?",
@@ -1870,10 +1868,10 @@ const ALL_CITY_PAGES: CityPageData[] = [
     region: "Durham Region",
     metaTitle: "Window & Door Repair in Whitby",
     metaDescription:
-      "Whitby window repair across Brooklin, Downtown Whitby, and Port Whitby. Foggy glass and worn cranks fixed in one visit. 2-year parts and labour warranty.",
+      "Whitby window repair across Brooklin, Downtown Whitby, and Port Whitby. Foggy glass and worn cranks fixed in one visit. up to 5-year warranty on sealed glass.",
     heroHeadline: "Window & Door Repair in Whitby",
     heroSubtext:
-      "Reliable glass and window repair across Brooklin, Downtown Whitby, Port Whitby, and all of Whitby. We fix it on-site, usually the same day you call.",
+      "Reliable glass and window repair across Brooklin, Downtown Whitby, Port Whitby, and all of Whitby. Hardware is usually fixed on the first visit, and glass is made to size and installed within 5 to 15 business days you call.",
     intro: [
       "Whitby bridges Durham Region's suburban communities with small-town Ontario charm. Brooklin to the north retains its heritage village character with century homes along Baldwin Street and newer family subdivisions surrounding it. Downtown Whitby and Port Whitby along the lakefront feature a mix of mature 1970s and 80s housing. Further north, Taunton North is filled with newer family builds from the 2010s. Across all of these areas, windows and doors eventually need attention: foggy sealed units, stripped cranks, and cracked door glass are problems we solve every week.",
       "LuminaSky Glass Services helps Whitby homeowners get these issues fixed affordably. We replace only the component that's failed (the sealed glass unit, the crank operator, or the door insert), leaving your frames and trim untouched. Heritage Brooklin homes get glass-only repairs that preserve their character. Newer Taunton builds get quick seal replacements that skip the cost of a full window swap.",
@@ -1896,14 +1894,14 @@ const ALL_CITY_PAGES: CityPageData[] = [
       {
         name: "Foggy Glass / Sealed Unit Replacement",
         description:
-          "Moisture trapped between your double-pane glass means the seal has failed. We replace the insulated glass unit on-site. Your frame stays untouched.",
+          "Moisture trapped between your double-pane glass means the seal has failed. We replace the insulated glass unit in your existing frame. Your frame stays untouched.",
         href: "/foggy-windows",
       },
       {
         name: "Glass Replacement",
         description:
           "Cracked, shattered, or scratched glass in windows, patio doors, and sidelights. We measure, source, and install replacement glass for local homes.",
-        href: "/front-door-glass",
+        href: "/glass-replacement",
       },
       {
         name: "Window Crank & Operator Repair",
@@ -1935,7 +1933,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
     faqs: [
       {
         q: "How fast can you get to Whitby?",
-        a: "We service Whitby and Durham Region regularly. Most appointments are scheduled for the same day or next day, and emergency calls are answered 24/7.",
+        a: "We service Whitby and Durham Region regularly. We are in Mississauga every week, so a visit is usually only a few days away, and emergency calls are answered 24/7.",
       },
       {
         q: "Do you serve both Brooklin and downtown Whitby?",
@@ -1947,7 +1945,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
       },
       {
         q: "What does foggy window repair cost in Whitby?",
-        a: "Most sealed unit replacements range from $300–$1,400 per window depending on size and glass type. Send us a photo for a no-obligation quote.",
+        a: "Sealed unit replacement starts at $300 per unit, and the final price depends on size and glass type. Send us a photo for a no-obligation quote.",
       },
     ],
   },
@@ -1987,7 +1985,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
         name: "Glass Replacement",
         description:
           "Broken or damaged glass in windows, doors, or sidelights replaced with precision-cut panels. We handle single-pane and double-pane replacements for homes of any era.",
-        href: "/front-door-glass",
+        href: "/glass-replacement",
       },
       {
         name: "Window Crank & Operator Repair",
@@ -2078,7 +2076,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
         name: "Glass Replacement",
         description:
           "Single-pane or double-pane glass replacement for windows, patio doors, and sidelights. We cut to size or order custom panels for any opening.",
-        href: "/front-door-glass",
+        href: "/glass-replacement",
       },
       {
         name: "Window Crank & Operator Repair",
@@ -2163,7 +2161,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
         name: "Glass Replacement",
         description:
           "Cracked or shattered window glass, patio door panels, and sidelights replaced with precision-fitted glass. We handle oversized picture windows common in Halton Hills homes.",
-        href: "/front-door-glass",
+        href: "/glass-replacement",
       },
       {
         name: "Window Crank & Operator Repair",
@@ -2254,7 +2252,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
         name: "Glass Replacement",
         description:
           "Window glass, patio door panels, transom windows, and sidelights replaced on-site. We work with both heritage single-pane and modern double-pane configurations.",
-        href: "/front-door-glass",
+        href: "/glass-replacement",
       },
       {
         name: "Window Crank & Operator Repair",
@@ -2286,7 +2284,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
     faqs: [
       {
         q: "How fast can you get to Hamilton?",
-        a: "We serve Hamilton and the surrounding communities on a regular basis. Same-day and next-day appointments are typically available.",
+        a: "We serve Hamilton and the surrounding communities on a regular basis. A visit is usually only a few days awayly available.",
       },
       {
         q: "Do you serve all of Hamilton?",
@@ -2342,7 +2340,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
         name: "Glass Replacement",
         description:
           "Broken or cracked glass in windows, patio doors, and transom panels replaced on-site or by custom order. We handle all standard and oversized panes.",
-        href: "/front-door-glass",
+        href: "/glass-replacement",
       },
       {
         name: "Window Crank & Operator Repair",
@@ -2427,7 +2425,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
         name: "Glass Replacement",
         description:
           "Broken window glass, patio door panels, and cottage-style window panes replaced with properly sized glass. We handle both modern and older frame types.",
-        href: "/front-door-glass",
+        href: "/glass-replacement",
       },
       {
         name: "Window Crank & Operator Repair",
@@ -2482,7 +2480,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
     metaTitle:
       "Window & Door Repair in Stouffville",
     metaDescription:
-      "Stouffville window repair. 1990s and 2000s sealed units replaced, crank operators swapped, door glass fixed. 2-year parts and labour warranty.",
+      "Stouffville window repair. 1990s and 2000s sealed units replaced, crank operators swapped, door glass fixed. up to 5-year warranty on sealed glass.",
     heroHeadline: "Window & Door Repair in Stouffville",
     heroSubtext:
       "Dependable glass and window repair in Stouffville, Ballantrae, and across York Region's northeast. Repair the window, keep the frame.",
@@ -2513,7 +2511,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
         name: "Glass Replacement",
         description:
           "Window and door glass replacement for cracked, chipped, or shattered panes. We work with all standard residential glass sizes and order custom cuts when needed.",
-        href: "/front-door-glass",
+        href: "/glass-replacement",
       },
       {
         name: "Window Crank & Operator Repair",
@@ -2597,7 +2595,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
         name: "Glass Replacement",
         description:
           "Cracked or broken glass in windows, doors, and farmhouse-style frames. We cut standard sizes on-site and order custom panels for non-standard openings.",
-        href: "/front-door-glass",
+        href: "/glass-replacement",
       },
       {
         name: "Window Crank & Operator Repair",
@@ -2682,7 +2680,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
         name: "Glass Replacement",
         description:
           "Broken glass in cottage-style windows, modern casements, patio doors, and sidelights. We source and install replacement glass for any frame type found in Georgina.",
-        href: "/front-door-glass",
+        href: "/glass-replacement",
       },
       {
         name: "Window Crank & Operator Repair",
@@ -2737,7 +2735,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
     metaTitle:
       "Window & Door Repair in Bradford",
     metaDescription:
-      "Bradford window repair. First-generation sealed units in newer subdivisions replaced, cranks fixed, door glass swapped. 2-year parts and labour warranty.",
+      "Bradford window repair. First-generation sealed units in newer subdivisions replaced, cranks fixed, door glass swapped. up to 5-year warranty on sealed glass.",
     heroHeadline: "Window & Door Repair in Bradford",
     heroSubtext:
       "Fast glass and window repair in Bradford, Bond Head, and the surrounding Simcoe County communities. Fix the glass, keep the frame.",
@@ -2764,7 +2762,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
         name: "Glass Replacement",
         description:
           "Cracked or broken window and door glass replaced promptly. We handle standard suburban window sizes and custom orders for non-standard openings.",
-        href: "/front-door-glass",
+        href: "/glass-replacement",
       },
       {
         name: "Window Crank & Operator Repair",
@@ -2851,7 +2849,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
         name: "Glass Replacement",
         description:
           "Broken glass in windows, sliding doors, and farmhouse-style frames replaced with correctly sized panels. We serve both modern subdivisions and rural properties.",
-        href: "/front-door-glass",
+        href: "/glass-replacement",
       },
       {
         name: "Window Crank & Operator Repair",
@@ -2906,7 +2904,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
     metaTitle:
       "Window & Door Repair in Uxbridge",
     metaDescription:
-      "Uxbridge window repair for century homes and newer builds. Foggy glass re-glazed, cranks replaced, door inserts swapped. 2-year parts and labour warranty.",
+      "Uxbridge window repair for century homes and newer builds. Foggy glass re-glazed, cranks replaced, door inserts swapped. up to 5-year warranty on sealed glass.",
     heroHeadline: "Window & Door Repair in Uxbridge",
     heroSubtext:
       "Glass and window repair for Uxbridge, Goodwood, Leaskdale, and the surrounding Durham countryside. Preserve your windows, skip the full replacement.",
@@ -2936,7 +2934,7 @@ const ALL_CITY_PAGES: CityPageData[] = [
         name: "Glass Replacement",
         description:
           "Broken or cracked glass in windows, sidelights, and heritage frames replaced with correctly sized panels. We handle both standard and non-standard dimensions.",
-        href: "/front-door-glass",
+        href: "/glass-replacement",
       },
       {
         name: "Window Crank & Operator Repair",

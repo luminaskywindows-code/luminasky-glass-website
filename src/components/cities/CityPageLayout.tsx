@@ -11,6 +11,7 @@ import { generateCityServiceSchema, generateBreadcrumbSchema, generateFAQSchema,
 import type { CityPageData } from "@/lib/city-pages-data";
 import { NEARBY_CITIES } from "@/lib/nearby-cities";
 import { CITY_PAGES } from "@/lib/city-pages-data";
+import { CITY_LOCAL_WORK } from "@/lib/city-local-work";
 
 export function CityPageLayout({ city }: { city: CityPageData }) {
   const nearby = (NEARBY_CITIES[city.slug] ?? []).filter((n) => CITY_PAGES.some((c) => c.slug === n.slug));
@@ -101,14 +102,60 @@ export function CityPageLayout({ city }: { city: CityPageData }) {
             <p key={i} className="text-gray-600 text-lg leading-relaxed mb-4">{p}</p>
           ))}
           <p className="text-primary text-base font-medium mt-6">
-            Looking for foggy glass repair specifically? See our dedicated{" "}
-            <Link href={`/foggy-glass-repair-${city.slug}`} className="underline hover:text-accent transition-colors">
-              Foggy Glass Repair in {city.city}
-            </Link>{" "}
-            page.
+            Looking for foggy glass repair specifically? See{" "}
+            <Link href="/foggy-windows" className="underline hover:text-accent transition-colors">
+              foggy window repair
+            </Link>
+            .
           </p>
         </div>
       </section>
+
+      {/* Our work in this city (from real job records) */}
+      {CITY_LOCAL_WORK[city.slug] && (() => { const w = CITY_LOCAL_WORK[city.slug]; return (
+      <section className="bg-white pb-12 md:pb-16" aria-labelledby="local-work-heading">
+        <div className="max-w-7xl mx-auto px-4 md:px-8">
+          <div className="max-w-3xl">
+            <h2 id="local-work-heading" className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">
+              What We Fix Most in {city.city}
+            </h2>
+            <p className="text-gray-600 text-lg leading-relaxed mb-6">{w.summary}</p>
+            <h3 className="font-bold text-gray-900 mb-3">A few recent jobs in {city.city}</h3>
+            <ul className="space-y-3 mb-8">
+              {w.jobs.map((j) => (
+                <li key={j} className="flex items-start gap-3 text-gray-600 leading-relaxed">
+                  <span className="mt-2 w-2 h-2 rounded-full bg-accent shrink-0" aria-hidden="true" />
+                  <span>{j}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+          {w.photos && w.photos.length > 0 && (
+            <div className={`grid grid-cols-1 ${w.photos.length > 1 ? "md:grid-cols-2" : "max-w-2xl"} gap-6`}>
+              {w.photos.map((ph) => (
+                <figure key={ph.caption} className="bg-white rounded-2xl overflow-hidden shadow-md border border-gray-100">
+                  <div className="grid grid-cols-2">
+                    {[{ src: ph.before, label: "Before", color: "bg-red-600" }, { src: ph.after, label: "After", color: "bg-green-600" }].map((img) => (
+                      <div key={img.label} className="relative aspect-[3/4] overflow-hidden">
+                        <Image src={img.src} alt={`${ph.caption}, ${img.label.toLowerCase()}`} fill className="object-cover" sizes="(max-width: 768px) 50vw, 25vw" />
+                        <span className={`absolute top-3 left-3 ${img.color} text-white text-xs font-bold uppercase tracking-wide px-2.5 py-1 rounded-full shadow`}>{img.label}</span>
+                      </div>
+                    ))}
+                  </div>
+                  <figcaption className="p-4 text-sm text-gray-600 font-medium">{ph.caption}</figcaption>
+                </figure>
+              ))}
+            </div>
+          )}
+          {w.collage && w.collage.map((c) => (
+            <figure key={c.src} className="max-w-md bg-white rounded-2xl overflow-hidden shadow-md border border-gray-100">
+              <Image src={c.src} alt={c.caption} width={c.w} height={c.h} className="w-full h-auto" sizes="(max-width: 768px) 100vw, 28rem" />
+              <figcaption className="p-4 text-sm text-gray-600 font-medium">{c.caption}</figcaption>
+            </figure>
+          ))}
+        </div>
+      </section>
+      ); })()}
 
       {/* Local City Content */}
       <LocalCityContent citySlug={city.slug} type="window-repair" />
