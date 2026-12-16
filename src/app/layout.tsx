@@ -28,6 +28,11 @@ const WhatsAppClickTracker = dynamic(
   { ssr: false }
 );
 
+const JourneyTracker = dynamic(
+  () => import("@/components/analytics/JourneyTracker").then((m) => m.JourneyTracker),
+  { ssr: false }
+);
+
 const MobileStickyBar = dynamic(
   () => import("@/components/layout/MobileStickyBar").then((m) => m.MobileStickyBar),
   { ssr: false }
@@ -152,6 +157,7 @@ export default function RootLayout({
         <GtagInit />
         <PhoneClickTracker />
         <WhatsAppClickTracker />
+        <JourneyTracker />
       </body>
     </html>
   );
