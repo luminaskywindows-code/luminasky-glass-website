@@ -1,0 +1,155 @@
+/**
+ * One anonymous record per website visit, for the Website Funnel page in the Hub:
+ * the pages opened (with seconds on each), and whether the visitor reached the contact page,
+ * started the form, sent it, clicked to call or opened WhatsApp.
+ * No names, no form contents. Our own visits are skipped: open any page once with ?internal=1.
+ */
+import { getSourceData } from "@/lib/source-tracking";
+
+const KEY = "ls_session";
+const GAP_MS = 30 * 60 * 1000;
+
+interface Session {
+  session_id: string;
+  visitor_id: string;
+  started_at: string;
+  last: number;
+  visit_no: number;
+  source: string;
+  device: string;
+  path: { p: string; s: number }[];
+  saw_contact: boolean;
+  form_started: boolean;
+  form_sent: boolean;
+  phone_click: boolean;
+  whatsapp_click: boolean;
+}
+
+let visibleSince: number | null = null;
+
+function skip(): boolean {
+  try {
+    if (navigator.webdriver) return true;
+    if (new URLSearchParams(location.search).get("internal") === "1") localStorage.setItem("ls_internal", "1");
+    return localStorage.getItem("ls_internal") === "1";
+  } catch {
+    return true;
+  }
+}
+
+function id() {
+  try {
+    return crypto.randomUUID();
+  } catch {
+    return Math.random().toString(36).slice(2) + Date.now().toString(36);
+  }
+}
+
+function load(): Session | null {
+  try {
+    const raw = localStorage.getItem(KEY);
+    return raw ? (JSON.parse(raw) as Session) : null;
+  } catch {
+    return null;
+  }
+}
+
+function save(s: Session) {
+  try {
+    localStorage.setItem(KEY, JSON.stringify(s));
+  } catch {
+    /* storage blocked */
+  }
+}
+
+function visitorId(): string {
+  try {
+    const j = JSON.parse(localStorage.getItem("ls_journey") || "null");
+    if (j?.id) return j.id;
+    let v = localStorage.getItem("ls_vid");
+    if (!v) {
+      v = id();
+      localStorage.setItem("ls_vid", v);
+    }
+    return v;
+  } catch {
+    return "";
+  }
+}
+
+function current(): Session | null {
+  if (typeof window === "undefined" || skip()) return null;
+  const now = Date.now();
+  const s = load();
+  if (s && now - s.last < GAP_MS) return s;
+  const fresh: Session = {
+    session_id: id(),
+    visitor_id: visitorId(),
+    started_at: new Date(now).toISOString(),
+    last: now,
+    visit_no: (s?.visit_no || 0) + 1,
+    source: getSourceData().source || "Direct",
+    device: window.matchMedia("(max-width: 768px)").matches ? "mobile" : "desktop",
+    path: [],
+    saw_contact: false,
+    form_started: false,
+    form_sent: false,
+    phone_click: false,
+    whatsapp_click: false,
+  };
+  save(fresh);
+  return fresh;
+}
+
+function addTime(s: Session) {
+  if (visibleSince != null && s.path.length) {
+    const last = s.path[s.path.length - 1];
+    last.s = Math.min(last.s + Math.max(0, Math.round((Date.now() - visibleSince) / 1000)), 3600);
+  }
+  visibleSince = document.visibilityState === "visible" ? Date.now() : null;
+}
+
+/** Sends the visit as it stands now. The Hub keeps the latest copy of each visit. */
+export function sendSession() {
+  const s = load();
+  if (!s || !s.path.length || skip()) return;
+  addTime(s);
+  s.last = Date.now();
+  save(s);
+  const { last: _last, ...payload } = s;
+  void _last;
+  try {
+    const body = new Blob([JSON.stringify(payload)], { type: "application/json" });
+    if (!navigator.sendBeacon?.("/api/track", body)) {
+      fetch("/api/track", { method: "POST", body, keepalive: true }).catch(() => {});
+    }
+  } catch {
+    /* never break the page */
+  }
+}
+
+export function sessionPage(pathname: string) {
+  const s = current();
+  if (!s) return;
+  addTime(s);
+  s.path.push({ p: pathname.slice(0, 200), s: 0 });
+  if (s.path.length > 40) s.path = s.path.slice(-40);
+  if (/^\/contact/.test(pathname)) s.saw_contact = true;
+  s.last = Date.now();
+  save(s);
+  visibleSince = document.visibilityState === "visible" ? Date.now() : null;
+}
+
+export function sessionMark(flag: "saw_contact" | "form_started" | "form_sent" | "phone_click" | "whatsapp_click", sendNow = false) {
+  const s = current();
+  if (!s || s[flag]) return;
+  s[flag] = true;
+  s.last = Date.now();
+  save(s);
+  if (sendNow) sendSession();
+}
+
+export function sessionVisibility() {
+  if (document.visibilityState === "hidden") sendSession();
+  else visibleSince = Date.now();
+}
