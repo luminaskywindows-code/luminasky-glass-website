@@ -1,4 +1,5 @@
 import { getSourceData } from "@/lib/source-tracking";
+import { getJourney } from "@/lib/visit-journey";
 
 export interface HubLead {
   name: string;
@@ -24,6 +25,7 @@ export function sendLeadToHub(lead: HubLead): void {
       referrer: sd.referrer,
       landing_page: sd.landing_page,
       first_visit_at: sd.first_visit_at,
+      journey: getJourney(),
     });
     fetch("/api/hub-lead", { method: "POST", headers: { "Content-Type": "application/json" }, body, keepalive: true }).catch(() => {});
   } catch {
