@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import { Phone, ChevronRight, MapPin } from "lucide-react";
 import { CTABanner } from "@/components/shared/CTABanner";
 import { PATIO_DOOR_CITY_PAGES } from "@/lib/patio-door-city-data";
@@ -52,17 +53,29 @@ const FAQS = [
   },
   {
     q: "How much does patio door repair cost?",
-    a: "It depends on what’s worn and the parts your door takes, so we quote per job. It’s typically a fraction of the cost of a new patio door. Send a photo or video for a quote.",
+    a: "It depends on what’s worn and which parts your door takes, so we give you the exact price in writing at the visit, before any work. Rollers and a track fix cost far less than a new glass panel, and either one costs a fraction of a new patio door. The $30 visit is credited to the job if you go ahead.",
+  },
+  {
+    q: "How long does a patio door repair take?",
+    a: "Roller and track work is usually done in one visit, in an hour or two, if we carry the rollers your door takes. Odd or discontinued rollers and new glass panels are ordered, then installed on a second visit. Tempered glass takes 5 to 15 business days to make.",
+  },
+  {
+    q: "Is foggy patio door glass worth fixing?",
+    a: "Yes. A patio door panel is one of the largest sealed units in a house, so losing the seal makes a real cold spot in winter. We replace the sealed unit in the existing panel, with tempered glass as the code requires. The frame and the door stay.",
+  },
+  {
+    q: "What is the warranty on patio door work?",
+    a: "A new sealed glass unit carries up to 5 years: years 1 and 2 cover the glass and the labour, years 3 to 5 cover the glass. Rollers, locks, handles and other repairs carry 1 year on parts and labour.",
   },
 ];
 
 export const metadata: Metadata = {
-  title: "Patio Door Repair Toronto | Glass, Rollers & Tracks",
+  title: "Sliding Patio Door Repair Toronto: Rollers, Tracks & Glass",
   description:
     "Sliding patio door sticking or won’t lock? We replace rollers, fix tracks, adjust panels and replace glass. No new door needed.",
   alternates: { canonical: "/patio-door-repair" },
   openGraph: {
-    title: "Patio Door Repair Toronto | Glass & Rollers | LuminaSky",
+    title: "Sliding Patio Door Repair Toronto: Rollers, Tracks & Glass | LuminaSky",
     description:
       "Sliding patio door sticking or won’t lock? We replace rollers, fix tracks, adjust the panel and replace glass, with no new door needed. Photo quote.",
     url: "/patio-door-repair",
@@ -88,8 +101,7 @@ export default function PatioDoorRepairPage() {
             generateServiceSchema(
               "Patio Door Repair",
               "/patio-door-repair",
-              "Sliding patio door repair in Toronto and the GTA: rollers, tracks, locks, handles and glass replacement.",
-              { minPrice: 650, maxPrice: 2500, priceDescription: "Patio door glass or roller replacement." }
+              "Sliding patio door repair in Toronto and the GTA: rollers, tracks, locks, handles and glass replacement."
             ),
             generateFAQSchema(FAQS),
             generateHowToSchema({
@@ -473,20 +485,33 @@ export default function PatioDoorRepairPage() {
         </div>
       </section>
 
-      {/* Service Areas */}
-      <section className="py-12 px-4 md:px-8 bg-gray-50">
-        <div className="max-w-3xl mx-auto">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">Patio Door Repair Across the GTA</h2>
-          <p className="text-gray-600 leading-relaxed">
-            We repair sliding and swing patio doors in{" "}
-            <Link href="/window-repair-toronto" className="text-primary font-semibold hover:underline">Toronto</Link>,{" "}
-            <Link href="/window-repair-vaughan" className="text-primary font-semibold hover:underline">Vaughan</Link>,{" "}
-            <Link href="/window-repair-mississauga" className="text-primary font-semibold hover:underline">Mississauga</Link>,{" "}
-            <Link href="/window-repair-markham" className="text-primary font-semibold hover:underline">Markham</Link> and across the Greater Toronto Area.{" "}
-            <Link href="/areas-we-serve" className="text-primary font-semibold hover:underline">
-              See all areas we serve &rarr;
-            </Link>
-          </p>
+      {/* Real job */}
+      <section className="py-16 px-4 md:px-8 bg-white" aria-labelledby="job-heading">
+        <div className="max-w-4xl mx-auto">
+          <div className="text-center mb-10">
+            <span className="inline-block text-sm font-semibold uppercase tracking-widest text-accent mb-3">
+              Real Job
+            </span>
+            <h2 id="job-heading" className="text-3xl font-bold text-gray-900">
+              Foggy Patio Door Glass, Woodbridge
+            </h2>
+            <p className="text-gray-500 mt-3 leading-relaxed max-w-2xl mx-auto">
+              The door slid fine and the frame was solid. Only the sealed unit in the panel had failed, so we replaced the glass and nothing else.
+            </p>
+          </div>
+          <div className="grid grid-cols-2 gap-4">
+            {[
+              { src: "/images/services/patio-door-foggy-woodbridge-before.webp", label: "Before", color: "bg-red-600", alt: "Sliding patio door with foggy glass before the sealed unit was replaced" },
+              { src: "/images/services/patio-door-foggy-woodbridge-after.webp", label: "After", color: "bg-green-600", alt: "The same sliding patio door with new clear glass" },
+            ].map((img) => (
+              <div key={img.label} className="relative aspect-[3/4] rounded-xl overflow-hidden shadow-md">
+                <Image src={img.src} alt={img.alt} fill className="object-cover" sizes="(max-width: 768px) 50vw, 28rem" />
+                <span className={`absolute top-3 left-3 ${img.color} text-white text-xs font-bold uppercase tracking-wide px-2.5 py-1 rounded-full shadow`}>
+                  {img.label}
+                </span>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
 
