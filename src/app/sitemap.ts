@@ -1,13 +1,6 @@
 import { MetadataRoute } from "next";
 import { SITE_URL, SERVICES } from "@/lib/constants";
 import { CITY_PAGES } from "@/lib/city-pages-data";
-import { FOGGY_GLASS_CITY_PAGES } from "@/lib/foggy-glass-city-data";
-import { FRONT_DOOR_GLASS_CITY_PAGES } from "@/lib/front-door-glass-city-data";
-import { PATIO_DOOR_CITY_PAGES } from "@/lib/patio-door-city-data";
-import { SKYLIGHT_CITY_PAGES } from "@/lib/skylight-city-data";
-import { CRANKS_CITY_PAGES } from "@/lib/cranks-city-data";
-import { COMMERCIAL_GLASS_CITY_PAGES } from "@/lib/commercial-glass-city-data";
-import { EMERGENCY_GLASS_CITY_PAGES } from "@/lib/emergency-glass-city-data";
 import { BLOG_POSTS } from "@/lib/blog-data";
 
 const SERVICE_DATES: Record<string, string> = {
@@ -90,48 +83,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...CITY_PAGES.map((c) => ({
       url: `${SITE_URL}/window-repair-${c.slug}`,
       lastModified: new Date(CITY_DATA_DATES["window-repair"]),
-      changeFrequency: "monthly" as const,
-      priority: 0.8,
-    })),
-    ...FOGGY_GLASS_CITY_PAGES.map((c) => ({
-      url: `${SITE_URL}/foggy-glass-repair-${c.slug}`,
-      lastModified: new Date(CITY_DATA_DATES["foggy-glass-repair"]),
-      changeFrequency: "monthly" as const,
-      priority: 0.8,
-    })),
-    ...FRONT_DOOR_GLASS_CITY_PAGES.map((c) => ({
-      url: `${SITE_URL}/front-door-glass-${c.slug}`,
-      lastModified: new Date(CITY_DATA_DATES["front-door-glass"]),
-      changeFrequency: "monthly" as const,
-      priority: 0.8,
-    })),
-    ...PATIO_DOOR_CITY_PAGES.map((c) => ({
-      url: `${SITE_URL}/patio-door-repair-${c.slug}`,
-      lastModified: new Date(CITY_DATA_DATES["patio-door-repair"]),
-      changeFrequency: "monthly" as const,
-      priority: 0.8,
-    })),
-    ...SKYLIGHT_CITY_PAGES.map((c) => ({
-      url: `${SITE_URL}/skylight-repair-${c.slug}`,
-      lastModified: new Date(CITY_DATA_DATES["skylight-repair"]),
-      changeFrequency: "monthly" as const,
-      priority: 0.8,
-    })),
-    ...CRANKS_CITY_PAGES.map((c) => ({
-      url: `${SITE_URL}/window-crank-repair-${c.slug}`,
-      lastModified: new Date(CITY_DATA_DATES["window-crank-repair"]),
-      changeFrequency: "monthly" as const,
-      priority: 0.8,
-    })),
-    ...COMMERCIAL_GLASS_CITY_PAGES.map((c) => ({
-      url: `${SITE_URL}/commercial-glass-repair-${c.slug}`,
-      lastModified: new Date(CITY_DATA_DATES["commercial-glass-repair"]),
-      changeFrequency: "monthly" as const,
-      priority: 0.8,
-    })),
-    ...EMERGENCY_GLASS_CITY_PAGES.map((c) => ({
-      url: `${SITE_URL}/emergency-glass-repair-${c.slug}`,
-      lastModified: new Date(CITY_DATA_DATES["emergency-glass-repair"]),
       changeFrequency: "monthly" as const,
       priority: 0.8,
     })),

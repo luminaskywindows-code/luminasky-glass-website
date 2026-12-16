@@ -2861,13 +2861,13 @@ export const BLOG_POSTS: BlogPost[] = [
 <p><strong>Where can I get foggy glass repaired near me?</strong></p>
 <p>We serve the entire GTA. Here are some of the areas we cover:</p>
 <ul>
-  <li><a href="/foggy-glass-repair-vaughan">Foggy glass repair in Vaughan</a></li>
-  <li><a href="/foggy-glass-repair-thornhill">Foggy glass repair in Thornhill</a></li>
-  <li><a href="/foggy-glass-repair-richmond-hill">Foggy glass repair in Richmond Hill</a></li>
-  <li><a href="/foggy-glass-repair-markham">Foggy glass repair in Markham</a></li>
-  <li><a href="/foggy-glass-repair-aurora">Foggy glass repair in Aurora</a></li>
-  <li><a href="/foggy-glass-repair-newmarket">Foggy glass repair in Newmarket</a></li>
-  <li><a href="/foggy-glass-repair-north-york">Foggy glass repair in North York</a></li>
+  <li><a href="/foggy-windows">Foggy glass repair in Vaughan</a></li>
+  <li><a href="/foggy-windows">Foggy glass repair in Thornhill</a></li>
+  <li><a href="/foggy-windows">Foggy glass repair in Richmond Hill</a></li>
+  <li><a href="/foggy-windows">Foggy glass repair in Markham</a></li>
+  <li><a href="/foggy-windows">Foggy glass repair in Aurora</a></li>
+  <li><a href="/foggy-windows">Foggy glass repair in Newmarket</a></li>
+  <li><a href="/foggy-windows">Foggy glass repair in North York</a></li>
 </ul>
 
 <h2 id="not-sure">Not Sure What You're Looking At?</h2>
@@ -3010,8 +3010,8 @@ export const BLOG_POSTS: BlogPost[] = [
   <li><a href="/window-repair-thornhill">Window repair in Thornhill</a></li>
   <li><a href="/window-repair-richmond-hill">Window repair in Richmond Hill</a></li>
   <li><a href="/window-repair-markham">Window repair in Markham</a></li>
-  <li><a href="/window-repair-aurora">Window repair in Aurora</a></li>
-  <li><a href="/window-repair-newmarket">Window repair in Newmarket</a></li>
+  <li><a href="/window-repair-toronto">Window repair in Aurora</a></li>
+  <li><a href="/window-repair-toronto">Window repair in Newmarket</a></li>
 </ul>
 
 <h2 id="dont-wait">Don't Wait Until Spring</h2>
@@ -3186,7 +3186,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
 <h2 id="worried">Worried About Your Skylight?</h2>
 
-<p>If you are seeing water, fog, frost, or stains around your skylight, a quick inspection will tell you exactly what is going on. We handle <a href="/skylight-repair-vaughan">skylight repair in Vaughan</a>, <a href="/skylight-repair-toronto">Toronto</a>, <a href="/skylight-repair-mississauga">Mississauga</a>, and across the GTA. A technician checks the glass, the seal, the flashing, and the frame, then gives you a clear answer and a written quote if work is needed.</p>
+<p>If you are seeing water, fog, frost, or stains around your skylight, a quick inspection will tell you exactly what is going on. We handle <a href="/skylights">skylight repair in Vaughan</a>, <a href="/skylights">Toronto</a>, <a href="/skylights">Mississauga</a>, and across the GTA. A technician checks the glass, the seal, the flashing, and the frame, then gives you a clear answer and a written quote if work is needed.</p>
 
 <p>Book a $30 site visit. That fee gets credited toward whatever work you decide to do.</p>
 
@@ -3264,7 +3264,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
 <p>For a full pre-winter check of your windows, see our <a href="/blog/winter-window-checklist-gta">winter window checklist for GTA homes</a>.</p>
 
-<p>Not sure which part failed? We handle <a href="/window-crank-repair-vaughan">crank repairs in Vaughan</a>, <a href="/window-crank-repair-toronto">Toronto</a>, <a href="/window-crank-repair-mississauga">Mississauga</a>, and across the GTA. Send us a photo of the handle and the open window on WhatsApp and we will tell you what we are looking at. Call <a href="tel:+14373448490">437-344-8490</a>.</p>
+<p>Not sure which part failed? We handle <a href="/cranks">crank repairs in Vaughan</a>, <a href="/cranks">Toronto</a>, <a href="/cranks">Mississauga</a>, and across the GTA. Send us a photo of the handle and the open window on WhatsApp and we will tell you what we are looking at. Call <a href="tel:+14373448490">437-344-8490</a>.</p>
 `,
   },
   {
@@ -3502,7 +3502,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
 <p>Photograph and measure your storefront glass now, while it is intact, and keep it with your insurance documents. When a pane breaks at midnight, having the dimensions already written down takes a day off the order.</p>
 
-<p>Broken glass now? Call <a href="tel:+14373448490">437-344-8490</a>. We handle <a href="/emergency-glass-repair">emergency glass repair</a> and <a href="/commercial-glass-repair">commercial glass repair</a> across the GTA, any hour. We serve <a href="/commercial-glass-repair-vaughan">Vaughan</a>, <a href="/window-repair-toronto">Toronto</a>, <a href="/window-repair-mississauga">Mississauga</a>, and surrounding areas.</p>
+<p>Broken glass now? Call <a href="tel:+14373448490">437-344-8490</a>. We handle <a href="/emergency-glass-repair">emergency glass repair</a> and <a href="/commercial-glass-repair">commercial glass repair</a> across the GTA, any hour. We serve <a href="/commercial-glass-repair">Vaughan</a>, <a href="/window-repair-toronto">Toronto</a>, <a href="/window-repair-mississauga">Mississauga</a>, and surrounding areas.</p>
 
 <p>Related reading: <a href="/blog/emergency-glass-repair-toronto">Emergency glass repair: what to expect</a>.</p>
 `,
@@ -3807,7 +3807,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
 <h2 id="get-it-looked-at">Get It Looked At</h2>
 
-<p>If your front door glass is cracked, foggy or just not what you want anymore, <a href="/contact">book a visit</a> and we will take a look. We serve <a href="/window-repair-vaughan">Vaughan</a>, <a href="/window-repair-toronto">Toronto</a>, <a href="/window-repair-mississauga">Mississauga</a>, <a href="/window-repair-oakville">Oakville</a>, and the entire GTA.</p>
+<p>If your front door glass is cracked, foggy or just not what you want anymore, <a href="/contact">book a visit</a> and we will take a look. We serve <a href="/window-repair-vaughan">Vaughan</a>, <a href="/window-repair-toronto">Toronto</a>, <a href="/window-repair-mississauga">Mississauga</a>, <a href="/window-repair-toronto">Oakville</a>, and the entire GTA.</p>
 
 <p>Call <a href="tel:+14373448490">437-344-8490</a> or <a href="/contact">request a quote online</a>.</p>
 
@@ -3896,7 +3896,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
 <p>Check the frame. If the wood or vinyl frame is solid, no rot, no warping, and the hardware works fine, you only need the glass unit replaced. If the frame is crumbling, cracked, or pulling away from the wall, a full replacement may make more sense. A technician can confirm during a no-obligation assessment. Our post on <a href="/blog/replace-vs-repair-windows-toronto" class="text-accent hover:underline font-medium">repair vs replacement</a> walks through the decision in detail.</p>
 
-<p>Ready to find out what your foggy windows will cost? We serve the entire GTA, including <a href="/foggy-glass-repair-vaughan">Vaughan</a>, <a href="/foggy-glass-repair-toronto">Toronto</a>, <a href="/foggy-glass-repair-mississauga">Mississauga</a>, and <a href="/foggy-glass-repair-markham">Markham</a>. <a href="/contact">Request a quote</a> or call <a href="tel:+14373448490">437-344-8490</a>.</p>
+<p>Ready to find out what your foggy windows will cost? We serve the entire GTA, including <a href="/foggy-windows">Vaughan</a>, <a href="/foggy-windows">Toronto</a>, <a href="/foggy-windows">Mississauga</a>, and <a href="/foggy-windows">Markham</a>. <a href="/contact">Request a quote</a> or call <a href="tel:+14373448490">437-344-8490</a>.</p>
 `,
   },
   {
@@ -3984,7 +3984,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
 <p>Significantly cheaper. A <a href="/cranks">crank mechanism replacement</a> is a fraction of the cost of a full window replacement. If the glass is clear and the frame is solid, there is no reason to replace the entire window just because the crank failed.</p>
 
-<p>We handle <a href="/window-crank-repair-vaughan">crank repairs in Vaughan</a>, <a href="/window-crank-repair-toronto">Toronto</a>, <a href="/window-crank-repair-mississauga">Mississauga</a>, and across the GTA. Need help with a broken crank? Call <a href="tel:+14373448490">437-344-8490</a> or <a href="/contact">request a quote online</a>.</p>
+<p>We handle <a href="/cranks">crank repairs in Vaughan</a>, <a href="/cranks">Toronto</a>, <a href="/cranks">Mississauga</a>, and across the GTA. Need help with a broken crank? Call <a href="tel:+14373448490">437-344-8490</a> or <a href="/contact">request a quote online</a>.</p>
 
 <p>Related reading: <a href="/blog/window-crank-repair-toronto">Window crank repair in Toronto</a> and <a href="/blog/window-repair-vs-replacement-toronto">Window repair vs replacement</a>.</p>
 `,
@@ -4288,9 +4288,9 @@ export const BLOG_POSTS: BlogPost[] = [
 
 <p>Woodbridge is the heart of older Vaughan. Homes along Islington Avenue, Kipling Avenue and the streets between Pine Valley and Highway 27 were mostly built between 1980 and 1998. These homes carry the first or second generation of double-pane sealed glass units, and many of those seals have already failed or are close to it.</p>
 
-<p>The most common call we get from Woodbridge is <a href="/foggy-glass-repair-vaughan">foggy glass</a>: condensation trapped between the two panes of a sealed unit. The glass is not cracked and the frame is usually fine. The seal around the perimeter has broken down after 20-plus years of freeze-thaw cycling, letting moisture in. We measure the glass, order a replacement sealed unit to the exact size, and install it into the existing frame. The frame stays, the fog is gone, and the window is weathertight again. You can learn more about the process on our <a href="/foggy-windows">foggy window repair</a> page.</p>
+<p>The most common call we get from Woodbridge is <a href="/foggy-windows">foggy glass</a>: condensation trapped between the two panes of a sealed unit. The glass is not cracked and the frame is usually fine. The seal around the perimeter has broken down after 20-plus years of freeze-thaw cycling, letting moisture in. We measure the glass, order a replacement sealed unit to the exact size, and install it into the existing frame. The frame stays, the fog is gone, and the window is weathertight again. You can learn more about the process on our <a href="/foggy-windows">foggy window repair</a> page.</p>
 
-<p>Casement windows with <a href="/cranks">crank operators</a> are also common in Woodbridge. The original cranks, usually Truth Hardware or Roto, wear out after 15 to 25 years of daily use. The gears strip, the arm bends, or the track corrodes. We carry the most common <a href="/window-crank-repair-vaughan">crank replacements</a> and complete most hardware repairs on the same visit.</p>
+<p>Casement windows with <a href="/cranks">crank operators</a> are also common in Woodbridge. The original cranks, usually Truth Hardware or Roto, wear out after 15 to 25 years of daily use. The gears strip, the arm bends, or the track corrodes. We carry the most common <a href="/cranks">crank replacements</a> and complete most hardware repairs on the same visit.</p>
 
 <h2 id="maple">Maple</h2>
 
@@ -4302,7 +4302,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
 <h2 id="kleinburg">Kleinburg and Nashville</h2>
 
-<p>Kleinburg and the Nashville area are where Vaughan's largest homes are. Lot sizes are bigger, the houses are bigger, and the windows are bigger. Many of these homes have floor-to-ceiling glass walls, large picture windows, and architectural <a href="/skylight-repair-vaughan">skylights</a> that need ladder or roof access for service. Our <a href="/skylights">skylight repair</a> team handles everything from minor seal replacements to full glass swaps on steep-pitch roofs.</p>
+<p>Kleinburg and the Nashville area are where Vaughan's largest homes are. Lot sizes are bigger, the houses are bigger, and the windows are bigger. Many of these homes have floor-to-ceiling glass walls, large picture windows, and architectural <a href="/skylights">skylights</a> that need ladder or roof access for service. Our <a href="/skylights">skylight repair</a> team handles everything from minor seal replacements to full glass swaps on steep-pitch roofs.</p>
 
 <p>The glass units in estate homes are often oversized, which means they are custom-ordered for every <a href="/glass-replacement">glass replacement</a>. Standard sizes do not apply. We measure on site, order the glass to exact dimensions, and return for installation once the unit is ready. Turnaround depends on size and glass type, but most custom units arrive within 5 to 15 business days.</p>
 
@@ -4330,7 +4330,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
 <ul>
 <li><strong>Foggy or cloudy glass:</strong> failed seals on double-pane units. We replace the sealed glass unit while keeping the frame. Covered for 2 years parts and labour, then up to 5 years on the glass.</li>
-<li><strong>Broken or stiff cranks:</strong> worn gears, bent arms, corroded tracks. Most <a href="/window-crank-repair-vaughan">crank repairs</a> are completed on the same day, on the first visit.</li>
+<li><strong>Broken or stiff cranks:</strong> worn gears, bent arms, corroded tracks. Most <a href="/cranks">crank repairs</a> are completed on the same day, on the first visit.</li>
 <li><strong>Patio doors that stick or won't lock:</strong> worn rollers, damaged tracks or misaligned frames.</li>
 <li><strong>Drafts around the sash:</strong> can be caused by failed weatherstripping, a warped sash, or a seal that has pulled away from the frame.</li>
 <li><strong>Cracked or broken glass:</strong> from impact, thermal stress or failed tempered units. We measure and order replacement glass to the exact size.</li>
@@ -4430,7 +4430,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
 <h2 id="get-a-quote">Get a Quote</h2>
 
-<p>Send us photos of your fogged or failed windows and we will get back to you with a quote. No obligation, no pressure. Visit our <a href="/foggy-glass-repair-vaughan">Vaughan foggy glass repair</a> page or call <a href="tel:+14373448490">437-344-8490</a>. We also handle <a href="/glass-replacement">full glass replacement</a> and <a href="/window-repair-vaughan">general window repair</a> across every neighbourhood in Vaughan.</p>
+<p>Send us photos of your fogged or failed windows and we will get back to you with a quote. No obligation, no pressure. Visit our <a href="/foggy-windows">Vaughan foggy glass repair</a> page or call <a href="tel:+14373448490">437-344-8490</a>. We also handle <a href="/glass-replacement">full glass replacement</a> and <a href="/window-repair-vaughan">general window repair</a> across every neighbourhood in Vaughan.</p>
 
 <p>Related reading: <a href="/blog/why-windows-fog-between-panes" class="text-accent hover:underline font-medium">Why Windows Fog Between Panes</a> explains the science behind seal failure, and <a href="/blog/replace-window-glass-in-winter" class="text-accent hover:underline font-medium">Can You Replace Window Glass in Winter?</a> answers the most common scheduling question we get during cold months.</p>
 `,
@@ -4471,7 +4471,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
 <p>Highway 7 from Weston Road to Highway 404 is Vaughan's main commercial artery. Plazas, car dealerships, banks, restaurants and professional offices line both sides. The glass in these buildings ranges from standard single-pane storefront panels to large double-pane sealed units in newer construction.</p>
 
-<p>Common issues along Highway 7 include cracked storefront glass from impact or thermal stress, failed sealed units in office facades, <a href="/front-door-glass-vaughan">broken entrance door glass</a> (both manual and automatic doors), and vandalism or break-in damage overnight. The high traffic volume means broken glass needs to be addressed quickly for safety and appearance.</p>
+<p>Common issues along Highway 7 include cracked storefront glass from impact or thermal stress, failed sealed units in office facades, <a href="/front-door-glass">broken entrance door glass</a> (both manual and automatic doors), and vandalism or break-in damage overnight. The high traffic volume means broken glass needs to be addressed quickly for safety and appearance.</p>
 
 <h2 id="woodbridge-commercial">Woodbridge Commercial District</h2>
 
@@ -4483,7 +4483,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
 <p>Maple's commercial areas along Major Mackenzie Drive and around the Maple GO station are newer, with most construction from the 2000s and 2010s. The glass in these buildings is generally in better condition, but hardware failures on commercial entrance doors are common. Hydraulic closers wear out, pivot hinges loosen, and the tempered glass panels in automatic sliding doors crack from repeated impact or misalignment.</p>
 
-<p>The plazas along Peter Rupert Avenue and Dufferin Street south of Major Mackenzie also see a fair amount of vandalism damage, particularly overnight. We provide <a href="/emergency-glass-repair-vaughan">emergency glass repair</a> and temporary board-up service around the clock for these situations.</p>
+<p>The plazas along Peter Rupert Avenue and Dufferin Street south of Major Mackenzie also see a fair amount of vandalism damage, particularly overnight. We provide <a href="/emergency-glass-repair">emergency glass repair</a> and temporary board-up service around the clock for these situations.</p>
 
 <h2 id="types-of-commercial-glass">Types of Commercial Glass Work</h2>
 
@@ -4512,7 +4512,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
 <h2 id="get-a-quote">Get a Quote</h2>
 
-<p>Whether you have one cracked panel or a full storefront that needs replacing, send us photos and we will get you a written quote. Visit our <a href="/commercial-glass-repair-vaughan">Vaughan commercial glass repair</a> page or call <a href="tel:+14373448490">437-344-8490</a>. For after-hours emergencies, the same number reaches us around the clock.</p>
+<p>Whether you have one cracked panel or a full storefront that needs replacing, send us photos and we will get you a written quote. Visit our <a href="/commercial-glass-repair">Vaughan commercial glass repair</a> page or call <a href="tel:+14373448490">437-344-8490</a>. For after-hours emergencies, the same number reaches us around the clock.</p>
 
 <p>Related reading: <a href="/blog/emergency-glass-repair-toronto" class="text-accent hover:underline font-medium">Emergency Glass Repair in Toronto</a> covers our board-up and same-day service, and <a href="/blog/home-insurance-broken-window-ontario" class="text-accent hover:underline font-medium">Does Home Insurance Cover a Broken Window?</a> explains the claims process for commercial policies as well.</p>
 `,

@@ -1,4 +1,4 @@
-﻿export interface CityProject {
+export interface CityProject {
   title: string;
   description: string;
   beforeImage?: { src: string; alt: string };
@@ -36,7 +36,7 @@ export interface CityPageData {
   faqs: { q: string; a: string }[];
 }
 
-export const CITY_PAGES: CityPageData[] = [
+const ALL_CITY_PAGES: CityPageData[] = [
   {
     slug: "vaughan",
     city: "Vaughan",
@@ -2989,3 +2989,7 @@ export const CITY_PAGES: CityPageData[] = [
 export function getCityPageData(slug: string): CityPageData | undefined {
   return CITY_PAGES.find((c) => c.slug === slug);
 }
+
+
+const KEEP_CITY_SLUGS = ["brampton", "markham", "mississauga", "north-york", "richmond-hill", "thornhill", "toronto", "vaughan"];
+export const CITY_PAGES: CityPageData[] = ALL_CITY_PAGES.filter((c) => KEEP_CITY_SLUGS.includes(c.slug));

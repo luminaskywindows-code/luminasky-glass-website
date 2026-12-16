@@ -10,9 +10,10 @@ import { REVIEWS } from "@/components/shared/ServiceTestimonials";
 import { generateCityServiceSchema, generateBreadcrumbSchema, generateFAQSchema, generateHowToSchema } from "@/lib/schema";
 import type { CityPageData } from "@/lib/city-pages-data";
 import { NEARBY_CITIES } from "@/lib/nearby-cities";
+import { CITY_PAGES } from "@/lib/city-pages-data";
 
 export function CityPageLayout({ city }: { city: CityPageData }) {
-  const nearby = NEARBY_CITIES[city.slug] ?? [];
+  const nearby = (NEARBY_CITIES[city.slug] ?? []).filter((n) => CITY_PAGES.some((c) => c.slug === n.slug));
   return (
     <>
       <script

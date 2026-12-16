@@ -113,12 +113,12 @@ export function Footer() {
                 { href: "/window-repair-markham", label: "Markham" },
                 { href: "/window-repair-richmond-hill", label: "Richmond Hill" },
                 { href: "/window-repair-brampton", label: "Brampton" },
-                { href: "/window-repair-oakville", label: "Oakville" },
-                { href: "/window-repair-burlington", label: "Burlington" },
+                { href: "/window-repair-toronto", label: "Oakville" },
+                { href: "/window-repair-toronto", label: "Burlington" },
                 { href: "/window-repair-north-york", label: "North York" },
-                { href: "/window-repair-scarborough", label: "Scarborough" },
+                { href: "/window-repair-toronto", label: "Scarborough" },
                 { href: "/window-repair-thornhill", label: "Thornhill" },
-                { href: "/window-repair-woodbridge", label: "Woodbridge" },
+                { href: "/window-repair-vaughan", label: "Woodbridge" },
               ].map((city) => (
                 <li key={city.href}>
                   <Link

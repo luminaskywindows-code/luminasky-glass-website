@@ -1,9 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import { CheckCircle2, Phone, ChevronRight, Wrench, MapPin, MessageCircle } from "lucide-react";
+import { CheckCircle2, Phone, ChevronRight, Wrench, MessageCircle } from "lucide-react";
 import { ServiceTestimonials } from "@/components/shared/ServiceTestimonials";
-import { EMERGENCY_GLASS_CITY_PAGES } from "@/lib/emergency-glass-city-data";
 import { PHONE_HREF } from "@/lib/constants";
 import {
   generateBreadcrumbSchema,
@@ -390,7 +389,7 @@ export default function EmergencyGlassRepairPage() {
             We cover{" "}
             <Link href="/window-repair-toronto" className="text-primary font-semibold hover:underline">Toronto</Link>,{" "}
             <Link href="/window-repair-north-york" className="text-primary font-semibold hover:underline">North York</Link>,{" "}
-            <Link href="/window-repair-scarborough" className="text-primary font-semibold hover:underline">Scarborough</Link>,{" "}
+            <Link href="/window-repair-toronto" className="text-primary font-semibold hover:underline">Scarborough</Link>,{" "}
             Etobicoke,{" "}
             <Link href="/window-repair-vaughan" className="text-primary font-semibold hover:underline">Vaughan</Link>,{" "}
             Woodbridge,{" "}
@@ -451,29 +450,6 @@ export default function EmergencyGlassRepairPage() {
         </div>
       </section>
 
-      {/* Cities We Serve */}
-      <section className="py-12 md:py-16">
-        <div className="max-w-7xl mx-auto px-4 md:px-8">
-          <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">
-            Emergency Glass Repair Across the GTA
-          </h2>
-          <p className="text-gray-500 mb-6 max-w-2xl">
-            We provide 24/7 emergency glass repair across {EMERGENCY_GLASS_CITY_PAGES.length} cities in the Greater Toronto Area:
-          </p>
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3">
-            {EMERGENCY_GLASS_CITY_PAGES.map((city) => (
-              <Link
-                key={city.slug}
-                href={`/emergency-glass-repair-${city.slug}`}
-                className="flex items-center gap-2 bg-white rounded-lg border border-gray-200 px-4 py-3 text-sm font-medium text-gray-700 hover:text-primary hover:border-primary/30 hover:shadow-sm transition-all"
-              >
-                <MapPin className="w-4 h-4 text-primary shrink-0" aria-hidden="true" />
-                {city.city}
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
 
       {/* Final CTA */}
       <section className="py-16 px-4 md:px-8 bg-red-600" aria-labelledby="final-cta-heading">

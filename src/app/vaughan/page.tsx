@@ -48,37 +48,37 @@ const VAUGHAN_SERVICES = [
     desc: "Broken seals, cracked panes, hardware and balance repairs for all window types.",
   },
   {
-    href: "/foggy-glass-repair-vaughan",
+    href: "/foggy-windows",
     title: "Foggy Glass Repair",
     desc: "Condensation between panes? We replace the sealed glass unit and keep your frame.",
   },
   {
-    href: "/front-door-glass-vaughan",
+    href: "/front-door-glass",
     title: "Front Door Glass",
     desc: "Decorative, frosted and clear glass inserts for entry doors and sidelites.",
   },
   {
-    href: "/window-crank-repair-vaughan",
+    href: "/cranks",
     title: "Window Crank Repair",
     desc: "Broken casement operators and crank handles repaired or replaced. Most jobs done same day.",
   },
   {
-    href: "/patio-door-repair-vaughan",
+    href: "/patio-door-repair",
     title: "Patio Door Repair",
     desc: "Rollers, tracks, locks and glass for sliding and hinged patio doors.",
   },
   {
-    href: "/skylight-repair-vaughan",
+    href: "/skylights",
     title: "Skylight Repair",
     desc: "Leak repair, glass replacement, flashing and seal work for all skylight types.",
   },
   {
-    href: "/commercial-glass-repair-vaughan",
+    href: "/commercial-glass-repair",
     title: "Commercial Glass",
     desc: "Storefront glass, commercial door glass and emergency board-up for Vaughan businesses.",
   },
   {
-    href: "/emergency-glass-repair-vaughan",
+    href: "/emergency-glass-repair",
     title: "Emergency Glass Repair",
     desc: "24/7 emergency board-up and glass replacement. No after-hours surcharge.",
   },
@@ -132,12 +132,12 @@ const TRUST_SIGNALS = [
 const NEARBY_AREAS = [
   { href: "/window-repair-thornhill", name: "Thornhill" },
   { href: "/window-repair-richmond-hill", name: "Richmond Hill" },
-  { href: "/window-repair-maple", name: "Maple" },
-  { href: "/window-repair-woodbridge", name: "Woodbridge" },
+  { href: "/window-repair-vaughan", name: "Maple" },
+  { href: "/window-repair-vaughan", name: "Woodbridge" },
   { href: "/window-repair-toronto", name: "Toronto" },
   { href: "/window-repair-mississauga", name: "Mississauga" },
   { href: "/window-repair-markham", name: "Markham" },
-  { href: "/window-repair-king-city", name: "King City" },
+  { href: "/window-repair-vaughan", name: "King City" },
 ];
 
 const FAQS = [

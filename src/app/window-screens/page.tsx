@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -574,7 +574,7 @@ export default function WindowScreensPage() {
             We repair and replace window screens in{" "}
             <Link href="/window-repair-toronto" className="text-primary font-semibold hover:underline">Toronto</Link>,{" "}
             <Link href="/window-repair-vaughan" className="text-primary font-semibold hover:underline">Vaughan</Link>,{" "}
-            <Link href="/window-repair-oakville" className="text-primary font-semibold hover:underline">Oakville</Link>,{" "}
+            <Link href="/window-repair-toronto" className="text-primary font-semibold hover:underline">Oakville</Link>,{" "}
             <Link href="/window-repair-north-york" className="text-primary font-semibold hover:underline">North York</Link> and across the Greater Toronto Area.{" "}
             <Link href="/areas-we-serve" className="text-primary font-semibold hover:underline">
               See all areas we serve &rarr;
