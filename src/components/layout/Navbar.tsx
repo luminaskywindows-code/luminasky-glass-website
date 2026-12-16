@@ -195,6 +195,13 @@ export function Navbar() {
                   All Services
                 </Link>
                 <div className="h-px bg-gray-100 dark:bg-gray-700 my-1" />
+                <Link
+                  href="/window-repair-toronto"
+                  className="block px-4 py-2 text-sm font-medium text-gray-900 dark:text-gray-100 hover:text-primary dark:hover:text-accent-light hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors"
+                  onClick={() => setServicesOpen(false)}
+                >
+                  Window Repair
+                </Link>
                 {SERVICES.map((service) => (
                   <Link
                     key={service.slug}
@@ -322,6 +329,13 @@ export function Navbar() {
                       className="block px-4 py-2 text-sm font-semibold text-primary dark:text-accent-light hover:bg-gray-50 dark:hover:bg-gray-800 rounded-lg transition-colors"
                     >
                       All Services
+                    </Link>
+                    <Link
+                      href="/window-repair-toronto"
+                      onClick={() => setSheetOpen(false)}
+                      className="block px-4 py-2 text-sm font-medium text-gray-800 dark:text-gray-200 hover:text-primary dark:hover:text-accent-light hover:bg-gray-50 dark:hover:bg-gray-800 rounded-lg transition-colors"
+                    >
+                      Window Repair
                     </Link>
                     {SERVICES.map((service) => (
                       <Link
