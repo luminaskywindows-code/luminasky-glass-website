@@ -66,12 +66,9 @@ export function ContactForm() {
     } else if (!/^[\d\s\-\+\(\)]{10,15}$/.test(formData.phone)) {
       e.phone = "Please enter a valid phone number";
     }
-    if (!formData.email.trim()) {
-      e.email = "Please enter your email";
-    } else if (!/\S+@\S+\.\S+/.test(formData.email)) {
+    if (formData.email.trim() && !/\S+@\S+\.\S+/.test(formData.email)) {
       e.email = "Please enter a valid email address";
     }
-    if (!formData.service) e.service = "Please select a service";
     return e;
   };
 
@@ -106,7 +103,7 @@ export function ContactForm() {
           from_name: formData.fullName,
           phone: formData.phone,
           email: formData.email,
-          service: formData.service,
+          service: formData.service || "Not specified",
           message: `${formData.message}\n\n--- SMS Consent ---\n${smsConsent}`,
           source: sd.source || "unknown",
           utm_source: sd.utm_source || "-",
@@ -211,13 +208,12 @@ export function ContactForm() {
       {/* Email */}
       <div>
         <label htmlFor="email" className="block text-sm font-semibold text-gray-700 mb-1.5">
-          Email Address *
+          Email Address <span className="font-normal text-gray-400">(optional)</span>
         </label>
         <input
           id="email"
           name="email"
           type="email"
-          required
           value={formData.email}
           onChange={handleChange}
           placeholder="jane@example.com"
@@ -230,12 +226,11 @@ export function ContactForm() {
       {/* Service */}
       <div>
         <label htmlFor="service" className="block text-sm font-semibold text-gray-700 mb-1.5">
-          Service Needed *
+          Service Needed <span className="font-normal text-gray-400">(optional)</span>
         </label>
         <select
           id="service"
           name="service"
-          required
           value={formData.service}
           onChange={handleChange}
           className={inputClass("service")}
