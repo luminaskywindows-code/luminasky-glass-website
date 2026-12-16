@@ -124,6 +124,18 @@ const WINDOW_BRANDS = [
 
 const FAQS = [
   {
+    q: "How much does it cost to fix a foggy window?",
+    a: "Replacing a foggy double-pane unit starts at $300 per unit, supply and installation included, before tax. The price depends mostly on the size of the glass, and on options like Low-E, argon, grilles between the glass, frosted or tempered glass. When several units are done together, the price per unit comes down. You get the exact price in a written quote at the visit.",
+  },
+  {
+    q: "How long does a new sealed unit last?",
+    a: "A well-made sealed unit typically lasts 15 to 25 years. Ours are made to size by a local IGMAC-certified manufacturer and carry our warranty: years 1 and 2 cover the glass and the labour, years 3 to 5 cover the glass.",
+  },
+  {
+    q: "Is it worth fixing a foggy window, or can I leave it?",
+    a: "You can leave it, nothing will break. But the fog won't clear, the white film builds up, and the unit has lost most of its insulation, so the room is colder in winter and warmer in summer. Most people fix it when the view bothers them or when they notice the draft-like cold near the glass.",
+  },
+  {
     q: "Can all foggy windows be repaired without replacing the frame?",
     a: "Most can. If the frame, sash and hardware are in good shape, we replace only the sealed glass unit. If the frame is rotting or damaged, we will tell you honestly and quote the right fix.",
   },
@@ -165,7 +177,7 @@ const FAQS = [
   },
   {
     q: "Do you work outside Toronto?",
-    a: "Yes. We serve the entire GTA, including Vaughan, Thornhill, Richmond Hill, Markham, Mississauga, Brampton and Oakville. See the city links below.",
+    a: "Yes. We work across the Greater Toronto Area. If you are not sure we cover your street, send us your postal code and we will confirm.",
   },
 ];
 
@@ -178,14 +190,14 @@ const BREADCRUMBS = [
 ];
 
 export const metadata: Metadata = {
-  title: "Foggy Window Repair Toronto | Replace Glass, Keep Frame",
+  title: "Foggy Window Repair Toronto: Replace Only the Glass",
   description:
-    "Foggy or cloudy windows? We replace the sealed glass unit and keep your frame. 2 years parts and labour on glass. Serving the GTA.",
+    "Fog between the panes? We replace only the sealed glass unit and keep your frame. From $300 per unit. Up to 5-year warranty on glass.",
   alternates: { canonical: "/foggy-windows" },
   openGraph: {
-    title: "Foggy Window Repair Toronto | Replace Glass, Keep Frame | LuminaSky",
+    title: "Foggy Window Repair Toronto: Replace Only the Glass | LuminaSky",
     description:
-      "Foggy or cloudy windows? We replace the sealed glass unit and keep your frame. 2 years parts and labour on glass. Serving the GTA.",
+      "Fog between the panes? We replace only the sealed glass unit and keep your frame. From $300 per unit. Up to 5-year warranty on glass.",
     url: "/foggy-windows",
     images: [
       {
@@ -215,7 +227,7 @@ export default function FoggyWindowsPage() {
               "Foggy Window Repair",
               "/foggy-windows",
               "LuminaSky Glass Services replaces failed sealed glass units across Toronto and the GTA, at a fraction of the cost of full window replacement.",
-              { minPrice: 300, maxPrice: 1400, priceDescription: "Sealed unit replacement for foggy or failed double-pane windows." }
+              { minPrice: 300, priceDescription: "Starting price per sealed unit for foggy or failed double-pane windows, before tax." }
             ),
             generateHowToSchema({
               name: "How Foggy Window Repair Works",
@@ -303,7 +315,7 @@ export default function FoggyWindowsPage() {
               </div>
 
               <h1 className="text-[1.75rem] md:text-5xl font-bold text-white mb-3 md:mb-6 leading-[1.2] md:leading-tight">
-                Foggy Window Repair Toronto: Replace the Glass, Keep the Frame
+                Foggy Window Repair in Toronto: Replace Only the Glass
               </h1>
               <p className="text-xl text-blue-100 leading-relaxed mb-8 max-w-2xl">
                 Glass specialists, not a handyman side gig. We replace the
@@ -640,6 +652,104 @@ export default function FoggyWindowsPage() {
                 Clear glass after sealed unit replacement, Toronto
               </figcaption>
             </figure>
+          </div>
+        </div>
+      </section>
+
+      {/* ── Price ── */}
+      <section className="py-16 px-4 md:px-8 bg-white" aria-labelledby="price-heading">
+        <div className="max-w-4xl mx-auto">
+          <div className="text-center mb-10">
+            <span className="inline-block text-sm font-semibold uppercase tracking-widest text-accent mb-3">
+              Straight Answer
+            </span>
+            <h2 id="price-heading" className="text-3xl font-bold text-gray-900">
+              How Much Does Foggy Window Repair Cost?
+            </h2>
+          </div>
+          <div className="bg-primary/5 border border-primary/15 rounded-2xl p-8 text-center mb-10">
+            <p className="text-4xl font-bold text-primary mb-2">From $300</p>
+            <p className="text-gray-700 font-medium">per sealed unit, supply and installation included, before tax</p>
+            <p className="text-gray-500 text-sm mt-4 max-w-xl mx-auto leading-relaxed">
+              The final price depends on the size and the type of glass. You get it in
+              a written quote at the visit, before anything is ordered. The $30 visit
+              is credited back if you go ahead.
+            </p>
+          </div>
+          <h3 className="text-xl font-bold text-gray-900 mb-5">What changes the price</h3>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+            {[
+              ["The size of the glass", "Price follows the area of the unit. A small bathroom window is at the starting price. A large picture window or a patio door panel costs more."],
+              ["The type of glass", "Low-E and argon, frosted or patterned glass, tempered glass for doors and low windows, and triple pane each add to the base price."],
+              ["Grilles between the glass", "If your windows have grilles inside the glass, we match them in the new unit so it looks like the rest of the house."],
+              ["How many units", "Homes built at the same time tend to fail at the same time. When we do several units together, the price per unit comes down."],
+            ].map(([t, d]) => (
+              <div key={t} className="rounded-xl border border-gray-200 p-5">
+                <p className="font-semibold text-gray-900 mb-1">{t}</p>
+                <p className="text-gray-500 text-sm leading-relaxed">{d}</p>
+              </div>
+            ))}
+          </div>
+          <p className="text-gray-600 leading-relaxed mt-8">
+            For a full price breakdown by window size, see our{" "}
+            <Link href="/glass-replacement-cost-report-2026" className="text-primary font-semibold hover:underline">
+              2026 glass replacement cost report
+            </Link>
+            .
+          </p>
+        </div>
+      </section>
+
+      {/* ── More jobs ── */}
+      <section className="py-16 px-4 md:px-8 bg-gray-50" aria-labelledby="more-jobs-heading">
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center mb-10">
+            <h2 id="more-jobs-heading" className="text-3xl font-bold text-gray-900">
+              More Foggy Glass We Replaced
+            </h2>
+            <p className="text-gray-500 mt-3 leading-relaxed max-w-2xl mx-auto">
+              The same failed seal shows up in patio doors and skylights, and the fix is the same: new glass, same frame.
+            </p>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            {[
+              {
+                title: "Foggy patio door, Woodbridge",
+                text: "The door slid fine and the frame was solid. Only the glass panel had lost its seal, so only the glass was replaced.",
+                before: "/images/services/patio-door-foggy-woodbridge-before.webp",
+                after: "/images/services/patio-door-foggy-woodbridge-after.webp",
+                ba: "Foggy sliding patio door glass before replacement",
+                aa: "Sliding patio door with new clear glass",
+              },
+              {
+                title: "Clouded skylight, Richmond Hill",
+                text: "Years of sun had clouded this skylight until it let in almost no light. Replaced and resealed on the roof.",
+                before: "/images/services/skylight-richmond-hill-before.webp",
+                after: "/images/services/skylight-richmond-hill-after.webp",
+                ba: "Cloudy skylight on a roof before replacement",
+                aa: "New clear skylight on the same roof",
+              },
+            ].map((j) => (
+              <div key={j.title} className="bg-white rounded-2xl overflow-hidden shadow-md border border-gray-100">
+                <div className="grid grid-cols-2">
+                  {[
+                    { src: j.before, alt: j.ba, label: "Before", color: "bg-red-600" },
+                    { src: j.after, alt: j.aa, label: "After", color: "bg-green-600" },
+                  ].map((img) => (
+                    <div key={img.label} className="relative aspect-[3/4] overflow-hidden">
+                      <Image src={img.src} alt={img.alt} fill className="object-cover" sizes="(max-width: 768px) 50vw, 25vw" />
+                      <span className={`absolute top-3 left-3 ${img.color} text-white text-xs font-bold uppercase tracking-wide px-2.5 py-1 rounded-full shadow`}>
+                        {img.label}
+                      </span>
+                    </div>
+                  ))}
+                </div>
+                <div className="p-5">
+                  <h3 className="font-bold text-gray-900 mb-1">{j.title}</h3>
+                  <p className="text-gray-500 text-sm leading-relaxed">{j.text}</p>
+                </div>
+              </div>
+            ))}
           </div>
         </div>
       </section>
