@@ -479,8 +479,78 @@ export default function WindowRepairTorontoPage() {
         </div>
       </section>
 
+      {/* ── Window types ── */}
+      <section className="py-16 px-4 md:px-8 bg-white" aria-labelledby="types-heading">
+        <div className="max-w-3xl mx-auto">
+          <h2 id="types-heading" className="text-3xl font-bold text-gray-900 mb-5">
+            The Windows We Work On
+          </h2>
+          <div className="space-y-4 text-gray-600 leading-relaxed">
+            <p>
+              <strong className="text-gray-900">Casement and awning windows</strong> are
+              the crank-out windows in most GTA homes built since the 1980s. They
+              fail in two places: the hardware (cranks, hinges, locks) and the sealed
+              glass. Both are repairable without touching the frame.
+            </p>
+            <p>
+              <strong className="text-gray-900">Sliders and double-hung windows</strong> move
+              on tracks or balances instead of cranks. When they stick, drop or won&apos;t
+              lock, the cause is usually a worn balance, a dirty track or a bent
+              latch, and the glass can be replaced the same way as in a casement.
+            </p>
+            <p>
+              <strong className="text-gray-900">Fixed and picture windows</strong> don&apos;t
+              open, so the only thing that usually goes wrong is the glass: fog
+              between the panes or a crack. Large units are measured on site and made
+              to order.
+            </p>
+            <p>
+              <strong className="text-gray-900">Patio doors, front doors and skylights</strong> use
+              the same sealed glass as windows, so the same rule applies. If the
+              frame is good, the glass or the rollers can be replaced on their own.
+            </p>
+            <p>
+              <strong className="text-gray-900">Condo windows</strong> are usually aluminum
+              frames with slim cranks and large sealed units. We do this work from
+              inside the unit, and we can send insurance documents to your property
+              manager before the visit.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* ── Winter signs ── */}
+      <section className="py-16 px-4 md:px-8 bg-gray-50" aria-labelledby="signs-heading">
+        <div className="max-w-3xl mx-auto">
+          <h2 id="signs-heading" className="text-3xl font-bold text-gray-900 mb-5">
+            Signs a Window Needs Attention Before Winter Gets Worse
+          </h2>
+          <p className="text-gray-600 leading-relaxed mb-5">
+            Cold weather shows window problems faster than any other time of year.
+            None of these mean the window is finished, but each one gets more
+            expensive if it is left alone.
+          </p>
+          <ul className="space-y-3 text-gray-600 leading-relaxed">
+            {[
+              ["Fog that comes and goes between the panes.", "The seal has started to fail. It will only get worse, and the unit loses most of its insulation once the gas leaks out."],
+              ["Frost or ice on the inside of the glass.", "Often a failed seal, or a sash that no longer closes tight. Check that the crank pulls the window fully shut and the lock catches."],
+              ["A draft you can feel with your hand.", "Worn weatherstrip, a sash that sits crooked on tired hinges, or gaps in the caulking outside."],
+              ["A crank that suddenly needs more force.", "Stop forcing it. A frozen or binding sash is how gears get stripped."],
+              ["Water on the sill or stains on the wall below.", "This one needs a look soon, because water in the wall is how frames rot."],
+            ].map(([b, t]) => (
+              <li key={b} className="flex items-start gap-3">
+                <CheckCircle2 className="w-5 h-5 text-accent shrink-0 mt-1" aria-hidden="true" />
+                <span>
+                  <strong className="text-gray-900">{b}</strong> {t}
+                </span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
       {/* ── Jobs ── */}
-      <section className="py-16 px-4 md:px-8 bg-gray-50" aria-labelledby="jobs-heading">
+      <section className="py-16 px-4 md:px-8 bg-white" aria-labelledby="jobs-heading">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
             <span className="inline-block text-sm font-semibold uppercase tracking-widest text-accent mb-3">
@@ -532,7 +602,7 @@ export default function WindowRepairTorontoPage() {
       </section>
 
       {/* ── Prices ── */}
-      <section className="py-16 px-4 md:px-8 bg-white" aria-labelledby="price-heading">
+      <section className="py-16 px-4 md:px-8 bg-gray-50" aria-labelledby="price-heading">
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-10">
             <span className="inline-block text-sm font-semibold uppercase tracking-widest text-accent mb-3">
@@ -573,7 +643,7 @@ export default function WindowRepairTorontoPage() {
       </section>
 
       {/* ── How It Works ── */}
-      <section className="py-16 px-4 md:px-8 bg-gray-50" aria-labelledby="process-heading">
+      <section className="py-16 px-4 md:px-8 bg-white" aria-labelledby="process-heading">
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-12">
             <span className="inline-block text-sm font-semibold uppercase tracking-widest text-accent mb-3">
@@ -603,7 +673,7 @@ export default function WindowRepairTorontoPage() {
       </section>
 
       {/* ── Warranty ── */}
-      <section className="py-16 px-4 md:px-8 bg-white" aria-labelledby="warranty-heading">
+      <section className="py-16 px-4 md:px-8 bg-gray-50" aria-labelledby="warranty-heading">
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-10">
             <ShieldCheck className="w-12 h-12 text-accent mx-auto mb-4" aria-hidden="true" />
