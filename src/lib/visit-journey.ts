@@ -91,7 +91,7 @@ export function recordPage(path: string) {
   }, 1500);
   // lets the office find this visitor's recordings in Microsoft Clarity
   try {
-    (window as any).clarity?.("set", "ls_vid", s.id);
+    (window as unknown as { clarity?: (...a: string[]) => void }).clarity?.("set", "ls_vid", s.id);
   } catch {
     /* clarity not loaded yet */
   }
