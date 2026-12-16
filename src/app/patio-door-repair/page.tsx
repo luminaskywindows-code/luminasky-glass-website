@@ -52,7 +52,7 @@ const FAQS = [
   },
   {
     q: "How much does patio door repair cost?",
-    a: "It depends on what’s worn and which parts your door takes, so we give you the exact price in writing at the visit, before any work. Rollers and a track fix cost far less than a new glass panel, and either one costs a fraction of a new patio door. The $30 visit is credited to the job if you go ahead.",
+    a: "It depends on what’s worn and which parts your door takes, so we give you the exact price in writing at the visit, before any work. Roller and track repairs start at $220. A new glass panel is priced at the visit, by its size. Either one costs a fraction of a new patio door. The $30 visit is credited to the job if you go ahead.",
   },
   {
     q: "How long does a patio door repair take?",
@@ -100,7 +100,8 @@ export default function PatioDoorRepairPage() {
             generateServiceSchema(
               "Patio Door Repair",
               "/patio-door-repair",
-              "Sliding patio door repair in Toronto and the GTA: rollers, tracks, locks, handles and glass replacement."
+              "Sliding patio door repair in Toronto and the GTA: rollers, tracks, locks, handles and glass replacement.",
+              { minPrice: 220, priceDescription: "Starting price for patio door roller and track repair, before tax. Glass is priced at the visit." }
             ),
             generateFAQSchema(FAQS),
             generateHowToSchema({

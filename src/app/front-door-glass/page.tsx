@@ -91,7 +91,7 @@ const BEFORE_AFTER = {
 const FAQS = [
   {
     q: "How much does front door glass replacement cost in Toronto?",
-    a: "Front door glass starts at $450 per insert, supply and installation included, before tax. Size, the glass design and how many panels you replace set the final price. Blinds between the glass add $200. You get the exact price in writing at the visit.",
+    a: "Front door glass starts at $450 per insert, supply and installation included, before tax. Size, the glass design and how many panels you replace set the final price. Blinds between the glass add $200. After the visit we send you photos of glass styles, and the written price follows once you pick one.",
   },
   {
     q: "Can you put blinds between the glass?",
@@ -858,9 +858,10 @@ export default function FrontDoorGlassPage() {
             <span>Send a photo for a price</span>
           </div>
           <p className="text-gray-600 leading-relaxed">
-            Send us a photo of the door and we can give you a price range. The
-            exact price comes at the visit. The visit is $30 and it&apos;s
-            credited toward your job if you go ahead.
+            Send us a photo of the door and we can give you a price range. At the
+            $30 visit we measure, then send you photos of glass styles, and the
+            written price follows once you pick one. The $30 is credited toward
+            your job if you go ahead.
           </p>
         </div>
       </section>
