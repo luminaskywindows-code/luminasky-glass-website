@@ -88,37 +88,16 @@ const SKYLIGHT_TYPES = [
 
 const PROCESS_STEPS = [
   { title: "Send photos", desc: "A few photos from inside, and one from outside if safe to take, tell us most of what we need." },
-  { title: "Get a written quote", desc: "Photo quotes are at no charge. If an in-person inspection is needed, the visit is $30, credited back if the work goes ahead." },
+  { title: "Get a written quote", desc: "Photos tell us what kind of job it is. The exact price comes in writing at a $30 visit, credited back if the work goes ahead." },
   { title: "We measure for glass", desc: "If the glass unit needs replacing, we measure the skylight and order a new sealed unit made to size." },
   { title: "New parts or glass delivered", desc: "Custom glass takes 5-15 business days depending on type and size. Leak and flashing repairs are often done sooner." },
   { title: "Clean installation with warranty", desc: "We install the new glass or complete the repair, leak-test the skylight, and leave you with a warranty on your invoice." },
 ];
 
-const AREA_CITIES = [
-  { name: "Toronto", slug: "toronto" },
-  { name: "North York", slug: "north-york" },
-  { name: "Scarborough", slug: "scarborough" },
-  { name: "Etobicoke", slug: "etobicoke" },
-  { name: "Vaughan", slug: "vaughan" },
-  { name: "Thornhill", slug: "thornhill" },
-  { name: "Richmond Hill", slug: "richmond-hill" },
-  { name: "Markham", slug: "markham" },
-  { name: "Mississauga", slug: "mississauga" },
-  { name: "Brampton", slug: "brampton" },
-  { name: "Oakville", slug: "oakville" },
-  { name: "Burlington", slug: "burlington" },
-  { name: "Woodbridge", slug: "woodbridge" },
-  { name: "Aurora", slug: "aurora" },
-  { name: "Newmarket", slug: "newmarket" },
-  { name: "Caledon", slug: "caledon" },
-  { name: "Pickering", slug: "pickering" },
-  { name: "Ajax", slug: "ajax" },
-];
-
 const FAQS = [
   {
     q: "How much does it cost to fix a leaking skylight in Toronto?",
-    a: "It depends on the cause of the leak, the size of the skylight, and how accessible the roof is. A sealant or flashing repair costs much less than a full glass replacement. Send us a photo for a quote, or book a $30 site visit that gets credited back if the work goes ahead.",
+    a: "It depends on the cause of the leak, the size of the skylight and how easy the roof is to reach. A sealant or flashing repair costs much less than new glass, and new glass costs much less than a whole new skylight. Send us photos so we know what we are looking at, then the exact price comes in writing at a $30 visit, credited back if the work goes ahead.",
   },
   {
     q: "Can you repair a skylight without replacing it?",
@@ -158,7 +137,7 @@ const FAQS = [
   },
   {
     q: "Do you service skylights across the GTA or just Toronto?",
-    a: "We service skylights across the entire Greater Toronto Area, from Burlington and Oakville in the west to Ajax and Pickering in the east, and north to Aurora, Newmarket and Caledon.",
+    a: "We work on skylights across the Greater Toronto Area. If you are not sure we cover your street, send us your postal code and we will confirm.",
     link: { href: "/areas-we-serve", label: "Full service area" },
   },
   {
@@ -178,12 +157,12 @@ const BREADCRUMBS = [
 ];
 
 export const metadata: Metadata = {
-  title: "Skylight Glass & Leak Repair Toronto",
+  title: "Skylight Repair Toronto: Glass, Leaks & Replacement",
   description:
     "Skylight leaking or foggy? We find where the water gets in and replace the sealed glass inside your existing frame. Written price before any work.",
   alternates: { canonical: "/skylights" },
   openGraph: {
-    title: "Skylight Glass & Leak Repair Toronto | LuminaSky",
+    title: "Skylight Repair Toronto: Glass, Leaks & Replacement | LuminaSky",
     description:
       "Skylight leaking or foggy? We find where the water gets in and replace the sealed glass inside your existing frame. Written price before any work.",
     url: "/skylights",
@@ -210,8 +189,7 @@ export default function SkylightsPage() {
             generateServiceSchema(
               "Skylight Repair",
               "/skylights",
-              "Skylight leak repair, skylight glass replacement, flashing repair and full skylight replacement across Toronto and the GTA. All brands serviced.",
-              { minPrice: 650, maxPrice: 3500, priceDescription: "Skylight glass replacement, leak repair, or full skylight replacement." }
+              "Skylight leak repair, skylight glass replacement, flashing repair and full skylight replacement across Toronto and the GTA. All brands serviced."
             ),
             generateFAQSchema(FAQS),
             generateHowToSchema({
@@ -554,31 +532,38 @@ export default function SkylightsPage() {
         </div>
       </section>
 
-      {/* Skylight Repair Service Area */}
-      <section className="py-16 px-4 md:px-8 bg-gray-50" aria-labelledby="areas-heading">
-        <div className="max-w-7xl mx-auto">
-          <h2 id="areas-heading" className="text-3xl font-bold text-gray-900 mb-4">
-            Skylight Repair Service Area
-          </h2>
-          <p className="text-gray-500 mb-6 max-w-3xl">
-            We repair skylights across Toronto and the Greater Toronto Area:
-          </p>
-          <div className="flex flex-wrap gap-2">
-            {AREA_CITIES.map((city) => (
-              <Link
-                key={city.slug}
-                href={`/window-repair-${city.slug}`}
-                className="inline-flex items-center gap-1.5 bg-white text-gray-700 text-sm font-medium px-4 py-2 rounded-full border border-gray-200 hover:border-primary hover:text-primary transition-colors"
-              >
-                <MapPin className="w-3.5 h-3.5 text-primary" aria-hidden="true" />
-                {city.name}
-              </Link>
+      {/* More skylight jobs */}
+      <section className="py-16 px-4 md:px-8 bg-gray-50" aria-labelledby="more-jobs-heading">
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center mb-10">
+            <span className="inline-block text-sm font-semibold uppercase tracking-widest text-accent mb-3">
+              Real Jobs
+            </span>
+            <h2 id="more-jobs-heading" className="text-3xl font-bold text-gray-900">
+              More Skylights We Fixed
+            </h2>
+            <p className="text-gray-500 mt-3 leading-relaxed max-w-2xl mx-auto">
+              Broken domes, cracked glass and clouded units, from our own jobs. Each photo shows the skylight before and after.
+            </p>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 items-start">
+            {[
+              { src: "/images/services/skylight-north-york-1.webp", w: 1792, h: 2400, title: "Broken dome, North York", text: "Two broken acrylic domes on a flat roof, both replaced with new units on the same curbs." },
+              { src: "/images/services/skylight-north-york-2.webp", w: 1792, h: 2400, title: "Shattered skylight, North York", text: "Broken skylight glass removed and replaced, flashing checked and resealed." },
+              { src: "/images/services/skylight-brampton.webp", w: 900, h: 1600, title: "Clouded skylight, Brampton", text: "A skylight that had turned milky and let in little light, replaced with a new clear unit." },
+            ].map((j) => (
+              <figure key={j.src} className="bg-white rounded-2xl overflow-hidden shadow-md border border-gray-100">
+                <Image src={j.src} alt={`${j.title}, skylight before and after`} width={j.w} height={j.h} className="w-full h-auto" sizes="(max-width: 768px) 100vw, 33vw" />
+                <figcaption className="p-5">
+                  <p className="font-bold text-gray-900 mb-1">{j.title}</p>
+                  <p className="text-gray-500 text-sm leading-relaxed">{j.text}</p>
+                </figcaption>
+              </figure>
             ))}
           </div>
-          <p className="mt-4">
-            <Link href="/areas-we-serve" className="text-primary font-semibold hover:underline text-sm">
-              See all areas we serve &rarr;
-            </Link>
+          <p className="text-gray-600 leading-relaxed mt-10 text-center">
+            We repair skylights across the Greater Toronto Area.{" "}
+            <Link href="/areas-we-serve" className="text-primary font-semibold hover:underline">See the areas we serve &rarr;</Link>
           </p>
         </div>
       </section>
