@@ -3,14 +3,15 @@ import { NextRequest, NextResponse } from "next/server";
 const clip = (v: unknown, n = 1000) => (typeof v === "string" ? v.slice(0, n) : "");
 
 /** Pages the visitor read before sending the form (from their own browser), trimmed to a safe size. */
-function cleanJourney(j: any) {
+function cleanJourney(raw: unknown) {
+  const j = raw as { visitor_id?: unknown; visits?: unknown; total_secs?: unknown; pages?: unknown } | null;
   if (!j || typeof j !== "object" || !Array.isArray(j.pages)) return null;
   const num = (v: unknown, max: number) => (typeof v === "number" && isFinite(v) ? Math.max(0, Math.min(Math.round(v), max)) : 0);
   return {
     visitor_id: clip(j.visitor_id, 60),
     visits: num(j.visits, 999),
     total_secs: num(j.total_secs, 86400),
-    pages: j.pages.slice(-40).map((p: any) => ({ path: clip(p?.path, 200), title: clip(p?.title, 80), at: clip(p?.at, 40), secs: num(p?.secs, 3600) })),
+    pages: (j.pages as Record<string, unknown>[]).slice(-40).map((p) => ({ path: clip(p?.path, 200), title: clip(p?.title, 80), at: clip(p?.at, 40), secs: num(p?.secs, 3600) })),
   };
 }
 
