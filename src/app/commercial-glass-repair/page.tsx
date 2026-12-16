@@ -85,21 +85,6 @@ const PROCESS = [
   },
 ];
 
-const AREA_CITIES: { name: string; slug: string | null }[] = [
-  { name: "Toronto", slug: "toronto" },
-  { name: "North York", slug: "north-york" },
-  { name: "Scarborough", slug: "scarborough" },
-  { name: "Etobicoke", slug: "etobicoke" },
-  { name: "Vaughan", slug: "vaughan" },
-  { name: "Woodbridge", slug: "woodbridge" },
-  { name: "Concord", slug: null },
-  { name: "Thornhill", slug: "thornhill" },
-  { name: "Richmond Hill", slug: "richmond-hill" },
-  { name: "Markham", slug: "markham" },
-  { name: "Mississauga", slug: "mississauga" },
-  { name: "Brampton", slug: "brampton" },
-];
-
 const FAQS = [
   {
     q: "Do you offer emergency glass repair at night and on weekends?",
@@ -159,12 +144,12 @@ const BREADCRUMBS = [
 ];
 
 export const metadata: Metadata = {
-  title: "Commercial Glass Repair Toronto | Storefronts & Offices",
+  title: "Commercial Glass Repair Toronto: Storefronts, Offices & Condos",
   description:
     "Commercial glass repair in Toronto and the GTA. Storefront glass, commercial doors, partition walls, 24/7 emergency board-up.",
   alternates: { canonical: "/commercial-glass-repair" },
   openGraph: {
-    title: "Commercial Glass Repair Toronto | Storefronts & Offices | LuminaSky",
+    title: "Commercial Glass Repair Toronto: Storefronts, Offices & Condos | LuminaSky",
     description:
       "Commercial glass repair in Toronto and the GTA. Storefront glass, commercial doors, partition walls, 24/7 emergency board-up.",
     url: "/commercial-glass-repair",
@@ -195,8 +180,7 @@ export default function CommercialGlassRepairPage() {
             generateServiceSchema(
               "Commercial Glass Repair",
               "/commercial-glass-repair",
-              "LuminaSky Glass Services provides 24/7 commercial glass repair across Toronto and the GTA, including storefront glass replacement, commercial door glass and emergency board-up.",
-              { minPrice: 500, maxPrice: 10000, priceDescription: "Commercial glass projects, quote per project based on scope." }
+              "LuminaSky Glass Services provides 24/7 commercial glass repair across Toronto and the GTA, including storefront glass replacement, commercial door glass and emergency board-up."
             ),
             generateFAQSchema(FAQS),
             generateHowToSchema({
@@ -581,37 +565,55 @@ export default function CommercialGlassRepairPage() {
         </div>
       </section>
 
-      {/* Areas We Serve */}
-      <section
-        className="py-16 px-4 md:px-8 bg-white"
-        aria-labelledby="areas-heading"
-      >
-        <div className="max-w-3xl mx-auto">
-          <h2
-            id="areas-heading"
-            className="text-3xl font-bold text-gray-900 mb-6 leading-tight"
-          >
-            Areas We Serve
-          </h2>
-          <p className="text-gray-600 leading-relaxed">
-            Commercial glass repair across Toronto and the GTA:{" "}
-            {AREA_CITIES.map((city, i) => (
-              <span key={city.name}>
-                {i > 0 && ", "}
-                {city.slug ? (
-                  <Link
-                    href={`/window-repair-${city.slug}`}
-                    className="text-primary hover:underline"
-                  >
-                    {city.name}
-                  </Link>
-                ) : (
-                  city.name
-                )}
-              </span>
+      {/* Real commercial jobs */}
+      <section className="py-16 px-4 md:px-8 bg-white" aria-labelledby="jobs-heading">
+        <div className="max-w-5xl mx-auto">
+          <div className="text-center mb-10">
+            <span className="inline-block text-sm font-semibold uppercase tracking-widest text-accent mb-3">
+              Real Jobs
+            </span>
+            <h2 id="jobs-heading" className="text-3xl font-bold text-gray-900">
+              Commercial Glass We Replaced
+            </h2>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            {[
+              {
+                title: "Storefront after a break-in, Richmond Hill",
+                text: "The front glass was smashed overnight. We secured the opening, measured, and installed new tempered glass in the existing storefront frame.",
+                before: "/images/services/storefront-emergency-richmond-hill-before.webp",
+                after: "/images/services/storefront-emergency-richmond-hill-after.webp",
+              },
+              {
+                title: "Office window, Thornhill",
+                text: "A large office pane cracked corner to corner. Made safe the same day, then new glass in the same frame.",
+                before: "/images/services/office-window-glass-thornhill-before.webp",
+                after: "/images/services/office-window-glass-thornhill-after.webp",
+              },
+            ].map((j) => (
+              <div key={j.title} className="bg-white rounded-2xl overflow-hidden shadow-md border border-gray-100">
+                <div className="grid grid-cols-2">
+                  {[
+                    { src: j.before, label: "Before", color: "bg-red-600", alt: `${j.title}, broken glass before replacement` },
+                    { src: j.after, label: "After", color: "bg-green-600", alt: `${j.title}, new glass after replacement` },
+                  ].map((img) => (
+                    <div key={img.label} className="relative aspect-[3/4] overflow-hidden">
+                      <Image src={img.src} alt={img.alt} fill className="object-cover" sizes="(max-width: 768px) 50vw, 25vw" />
+                      <span className={`absolute top-3 left-3 ${img.color} text-white text-xs font-bold uppercase tracking-wide px-2.5 py-1 rounded-full shadow`}>
+                        {img.label}
+                      </span>
+                    </div>
+                  ))}
+                </div>
+                <div className="p-5">
+                  <h3 className="font-bold text-gray-900 mb-1">{j.title}</h3>
+                  <p className="text-gray-500 text-sm leading-relaxed">{j.text}</p>
+                </div>
+              </div>
             ))}
-            . From emergency service at night to planned window glass repair,
-            one call covers it.
+          </div>
+          <p className="text-gray-600 leading-relaxed mt-10 text-center max-w-3xl mx-auto">
+            We work across the Greater Toronto Area, from emergency calls at night to planned glass work for property managers.
           </p>
         </div>
       </section>
