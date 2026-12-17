@@ -352,10 +352,10 @@ export default function WindowCranksPage() {
                 </ol>
               </nav>
 
-              <div className="inline-flex items-center gap-2 bg-[#dcfce7] text-[#166534] font-semibold px-4 py-2.5 rounded-lg mb-3">
+              <a href="https://wa.me/14373448490?text=Hi%2C%20I%27d%20like%20a%20price%20range%20for%20a%20window%20crank%20repair.%20Here%27s%20a%20photo%3A" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-[#dcfce7] text-[#166534] font-semibold px-4 py-2.5 rounded-lg mb-3 hover:bg-[#bbf7d0] transition-colors">
                 <Camera className="w-4 h-4" aria-hidden="true" />
                 <span>Send a photo for a price range</span>
-              </div>
+              </a>
 
               <h1 className="text-[1.75rem] md:text-5xl font-bold text-white mb-3 md:mb-6 leading-[1.2] md:leading-tight">
                 Window Crank &amp; Hinge Repair in Toronto

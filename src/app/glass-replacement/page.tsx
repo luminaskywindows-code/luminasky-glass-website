@@ -442,10 +442,10 @@ export default function GlassReplacementPage() {
           <p className="text-gray-600 leading-relaxed mb-4">
             When several windows are done in one order, the price per unit comes down. Either way, replacing the glass costs a fraction of a new window, because the frame, trim and drywall stay as they are.
           </p>
-          <div className="inline-flex items-center gap-2 bg-[#dcfce7] text-[#166534] font-semibold px-4 py-2.5 rounded-lg mb-4">
+          <a href="https://wa.me/14373448490?text=Hi%2C%20I%27d%20like%20a%20price%20for%20glass%20replacement.%20Here%27s%20a%20photo%3A" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-[#dcfce7] text-[#166534] font-semibold px-4 py-2.5 rounded-lg mb-4 hover:bg-[#bbf7d0] transition-colors">
             <Camera className="w-4 h-4" aria-hidden="true" />
             <span>Send a photo for a price</span>
-          </div>
+          </a>
           <div className="flex flex-col sm:flex-row gap-4">
             <Link
               href="/contact"
