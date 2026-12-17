@@ -40,7 +40,7 @@ export function CrankNudge() {
 
   return (
     <div role="dialog" aria-label="Price range from a photo"
-      className="fixed z-40 left-3 right-3 bottom-36 md:bottom-28 md:left-auto md:right-6 md:max-w-sm bg-white border border-gray-200 shadow-xl rounded-2xl p-4">
+      className="fixed z-40 left-3 right-3 bottom-20 md:bottom-28 md:left-auto md:right-6 md:max-w-sm bg-white border border-gray-200 shadow-xl rounded-2xl p-4">
       <button type="button" onClick={() => setShow(false)} aria-label="Close"
         className="absolute top-2 right-3 text-gray-400 hover:text-gray-700 text-xl leading-none">×</button>
       <p className="font-semibold text-gray-900 pr-6">Not sure what it will cost?</p>
