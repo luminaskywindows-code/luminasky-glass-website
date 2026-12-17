@@ -104,47 +104,46 @@ export function CrankPlay({ desktop = false }: { desktop?: boolean }) {
 
   return (
     <div className={desktop ? "max-w-md mx-auto" : "ba-strip md:hidden mb-4"}>
-      <div className={`relative rounded-xl overflow-hidden border border-white/20 shadow-lg bg-[#eef2f6] ${stage === "shake" ? "fw-shake" : ""}`}>
+      <div className={`relative rounded-xl overflow-hidden border border-white/20 shadow-lg bg-[#EFF6FF] ${stage === "shake" ? "fw-shake" : ""}`}>
         <svg ref={svgRef} viewBox="0 0 320 400" className="w-full h-auto block select-none" role="img"
           aria-label="Drawing of a casement window with a crank handle">
           <defs>
             <linearGradient id="cp-sky" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0" stopColor="#bfe3ff" />
-              <stop offset="0.7" stopColor="#e6f4ff" />
-              <stop offset="1" stopColor="#cde8c4" />
+              <stop offset="0" stopColor="#BFDBFE" />
+              <stop offset="0.75" stopColor="#EFF6FF" />
+              <stop offset="1" stopColor="#DBEAFE" />
             </linearGradient>
             <linearGradient id="cp-glass" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0" stopColor="#d9ecf7" stopOpacity="0.95" />
+              <stop offset="0" stopColor="#DBEAFE" stopOpacity="0.95" />
               <stop offset="0.45" stopColor="#f5fbff" stopOpacity="0.85" />
-              <stop offset="1" stopColor="#c7dfee" stopOpacity="0.95" />
+              <stop offset="1" stopColor="#BFDBFE" stopOpacity="0.95" />
             </linearGradient>
           </defs>
 
           {/* wall and outside */}
-          <rect x="0" y="0" width="320" height="400" fill="#efe9e1" />
-          <rect x="30" y="26" width="260" height="250" rx="4" fill="#ffffff" stroke="#d5dbe2" strokeWidth="2" />
+          <rect x="0" y="0" width="320" height="400" fill="#EFF6FF" />
+          <rect x="30" y="26" width="260" height="250" rx="4" fill="#ffffff" stroke="#BFDBFE" strokeWidth="2" />
           <rect x={L} y={T} width={R - L} height={B - T} fill="url(#cp-sky)" />
-          <path d={`M${L} ${B - 40} Q 120 ${B - 70} 200 ${B - 45} T ${R} ${B - 55} L ${R} ${B} L ${L} ${B} Z`} fill="#a8d59a" opacity="0.8" />
+          <path d={`M${L} ${B - 40} Q 120 ${B - 70} 200 ${B - 45} T ${R} ${B - 55} L ${R} ${B} L ${L} ${B} Z`} fill="#7DD3FC" opacity="0.45" />
 
           {/* operator arm (under the sash) */}
-          <line x1={CX + 12} y1={B + 2} x2={arm.x} y2={arm.y} stroke="#8b96a3" strokeWidth="6" strokeLinecap="round" />
+          <line x1={CX + 12} y1={B + 2} x2={arm.x} y2={arm.y} stroke="#1E3A8A" strokeWidth="6" strokeLinecap="round" />
 
           {/* sash */}
           <polygon points={sash} fill="url(#cp-glass)" stroke="#ffffff" strokeWidth="12" strokeLinejoin="round" />
-          <polygon points={sash} fill="none" stroke="#c9d2db" strokeWidth="1.5" />
+          <polygon points={sash} fill="none" stroke="#93C5FD" strokeWidth="1.5" />
           <line x1={L + 30} y1={T + 30} x2={L + 30 + (rx - L) * 0.35} y2={T + 12 + ry} stroke="#ffffff" strokeWidth="5" opacity="0.7" strokeLinecap="round" />
 
           {/* sill and crank cover */}
-          <rect x="18" y="270" width="284" height="22" rx="4" fill="#ffffff" stroke="#d5dbe2" strokeWidth="2" />
-          <rect x={CX - 34} y="282" width="68" height="40" rx="12" fill="#ffffff" stroke="#cfd6de" strokeWidth="2" />
+          <rect x="18" y="270" width="284" height="22" rx="4" fill="#ffffff" stroke="#BFDBFE" strokeWidth="2" />
+          <rect x={CX - 34} y="282" width="68" height="40" rx="12" fill="#ffffff" stroke="#93C5FD" strokeWidth="2" />
 
           {/* crank handle */}
           <g style={{ touchAction: "none", cursor: "grab" }} onPointerDown={onDown} onPointerMove={onMove} onPointerUp={onUp} onPointerCancel={onUp}>
             <circle cx={CX} cy={CY} r="74" fill="transparent" />
-            <line x1={CX} y1={CY} x2={handle.x} y2={handle.y} stroke="#ffffff" strokeWidth="13" strokeLinecap="round" />
-            <line x1={CX} y1={CY} x2={handle.x} y2={handle.y} stroke="#dfe5eb" strokeWidth="13" strokeLinecap="round" opacity="0.35" />
-            <circle cx={handle.x} cy={handle.y} r="11" fill="#ffffff" stroke="#cfd6de" strokeWidth="2" />
-            <circle cx={CX} cy={CY} r="10" fill="#f3f5f7" stroke="#cfd6de" strokeWidth="2" />
+            <line x1={CX} y1={CY} x2={handle.x} y2={handle.y} stroke="#1E3A8A" strokeWidth="13" strokeLinecap="round" />
+            <circle cx={handle.x} cy={handle.y} r="12" fill="#0EA5E9" stroke="#ffffff" strokeWidth="3" />
+            <circle cx={CX} cy={CY} r="10" fill="#ffffff" stroke="#1E3A8A" strokeWidth="3" />
             {stage === "broken" && spun < 30 && (
               <path d={`M ${CX + 58} ${CY - 26} A 64 64 0 0 1 ${CX + 40} ${CY + 50}`} fill="none" stroke="#0ea5e9" strokeWidth="3" strokeDasharray="5 5" markerEnd="" opacity="0.9">
                 <animate attributeName="stroke-dashoffset" from="20" to="0" dur="0.8s" repeatCount="indefinite" />
@@ -165,14 +164,14 @@ export function CrankPlay({ desktop = false }: { desktop?: boolean }) {
           </div>
         )}
 
-        <span className={`absolute top-2 left-2 text-xs font-bold px-2 py-0.5 rounded text-white ${fixed ? "bg-green-500" : "bg-black/60"}`}>
+        <span className={`absolute top-2 left-2 text-xs font-bold px-2 py-0.5 rounded text-white ${fixed ? "bg-accent" : "bg-primary"}`}>
           {fixed ? "Fixed" : "Stripped crank"}
         </span>
-        {hint && <p className="absolute bottom-2 inset-x-2 text-center text-sm font-semibold text-slate-700 pointer-events-none">{hint}</p>}
+        {hint && <p className="absolute bottom-2 inset-x-2 text-center text-sm font-semibold text-primary pointer-events-none">{hint}</p>}
 
         {(stage === "broken" || stage === "shake") && (
-          <button onClick={fix} className="absolute left-1/2 -translate-x-1/2 top-[30%] h-11 px-5 inline-flex items-center gap-2 bg-primary text-white font-bold rounded-full shadow-xl active:scale-95 transition-transform whitespace-nowrap">
-            <Sparkles className="w-4 h-4 text-accent-light" aria-hidden="true" />
+          <button onClick={fix} className="absolute left-1/2 -translate-x-1/2 top-[30%] h-11 px-5 inline-flex items-center gap-2 bg-accent hover:bg-accent-dark text-white font-bold rounded-full shadow-xl active:scale-95 transition-transform whitespace-nowrap">
+            <Sparkles className="w-4 h-4 text-white" aria-hidden="true" />
             Fix your crank
           </button>
         )}
