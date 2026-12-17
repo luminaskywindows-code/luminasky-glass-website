@@ -29,13 +29,22 @@ interface Session {
 
 let visibleSince: number | null = null;
 
+/** Bots are not reported at all. */
 function skip(): boolean {
   try {
-    if (navigator.webdriver) return true;
+    return !!navigator.webdriver;
+  } catch {
+    return true;
+  }
+}
+
+/** Our own visits (opened once with ?internal=1): still shown in Live now as "You", never counted in the stats. */
+function isInternal(): boolean {
+  try {
     if (new URLSearchParams(location.search).get("internal") === "1") localStorage.setItem("ls_internal", "1");
     return localStorage.getItem("ls_internal") === "1";
   } catch {
-    return true;
+    return false;
   }
 }
 
@@ -121,7 +130,7 @@ export function sendSession(active = false) {
   save(s);
   const { last: _last, ...rest } = s;
   void _last;
-  const payload = { ...rest, active };
+  const payload = { ...rest, active, internal: isInternal() };
   try {
     const body = new Blob([JSON.stringify(payload)], { type: "application/json" });
     if (!navigator.sendBeacon?.("/api/track", body)) {
