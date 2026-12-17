@@ -716,7 +716,7 @@ export default function FoggyWindowsPage() {
               Patio doors and frosted glass fail the same way, and the fix is the same: new glass, same frame.
             </p>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div className="grid grid-cols-1 gap-8 max-w-xl mx-auto">
             {[
               {
                 title: "Foggy patio door, Woodbridge",
@@ -725,14 +725,6 @@ export default function FoggyWindowsPage() {
                 after: "/images/services/patio-door-foggy-woodbridge-after.webp",
                 ba: "Foggy sliding patio door glass before replacement",
                 aa: "Sliding patio door with new clear glass",
-              },
-              {
-                title: "Frosted bathroom window, Orangeville",
-                text: "The seal had failed and a film was peeling inside the glass. We matched the same frosted pattern so it looks like the window next to it.",
-                before: "/images/services/frosted-glass-orangeville-before.webp",
-                after: "/images/services/frosted-glass-orangeville-after.webp",
-                ba: "Frosted window with a failed seal and peeling film inside the glass",
-                aa: "Frosted window with a new sealed unit in the same pattern",
               },
             ].map((j) => (
               <div key={j.title} className="bg-white rounded-2xl overflow-hidden shadow-md border border-gray-100">
