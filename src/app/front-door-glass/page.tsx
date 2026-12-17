@@ -1,5 +1,6 @@
 ﻿import type { Metadata } from "next";
 import { HeroQuickFacts } from "@/components/services/HeroQuickFacts";
+import { MobileHeroQuote } from "@/components/services/MobileHeroQuote";
 import Image from "next/image";
 import Link from "next/link";
 import { ServiceTestimonials } from "@/components/shared/ServiceTestimonials";
@@ -256,7 +257,7 @@ export default function FrontDoorGlassPage() {
 
         <div className="relative z-10 max-w-7xl mx-auto">
           <div className="grid gap-10 items-center grid-cols-1 lg:grid-cols-2">
-            <div>
+            <div className="svc-hero">
               <nav aria-label="Breadcrumb" className="mb-6">
                 <ol className="flex items-center gap-2 text-sm text-blue-200 flex-wrap">
                   {BREADCRUMBS.map((crumb, index) => (
@@ -286,6 +287,7 @@ export default function FrontDoorGlassPage() {
               <h1 className="text-[1.75rem] md:text-5xl font-bold text-white mb-3 md:mb-6 leading-[1.2] md:leading-tight">
                 Front Door Glass Replacement in Toronto &amp; the GTA
               </h1>
+              <MobileHeroQuote service="Front Door Glass" />
               <p className="text-lg md:text-xl text-blue-100 leading-relaxed mb-5 max-w-2xl">
                 Cracked, foggy, or outdated door glass? We replace front door
                 glass inserts, sidelites and transom glass without replacing your

@@ -1,5 +1,6 @@
 ﻿import type { Metadata } from "next";
 import Image from "next/image";
+import { MobileHeroQuote } from "@/components/services/MobileHeroQuote";
 import Link from "next/link";
 import {
   CheckCircle2,
@@ -215,7 +216,7 @@ export default function ScreenStormDoorsPage() {
 
         <div className="relative z-10 max-w-7xl mx-auto">
           <div className="grid gap-10 items-center grid-cols-1 lg:grid-cols-2">
-            <div>
+            <div className="svc-hero">
               <nav aria-label="Breadcrumb" className="mb-6">
                 <ol className="flex items-center gap-2 text-sm text-blue-200 flex-wrap">
                   {BREADCRUMBS.map((crumb, index) => (
@@ -242,9 +243,10 @@ export default function ScreenStormDoorsPage() {
                   ))}
                 </ol>
               </nav>
-              <h1 className="text-4xl md:text-5xl font-bold text-white mb-6 leading-tight">
+              <h1 className="text-[1.75rem] md:text-5xl font-bold text-white mb-6 leading-tight">
                 Custom Screen &amp; Storm Doors: Installed Right
               </h1>
+              <MobileHeroQuote service="Screen & Storm Doors" warranty="1-year warranty on parts and labour" />
               <p className="text-xl text-blue-100 leading-relaxed mb-8 max-w-2xl">
                 Keep bugs out, let fresh air in, and add a layer of weather
                 protection. We supply and install custom-fit screen and storm

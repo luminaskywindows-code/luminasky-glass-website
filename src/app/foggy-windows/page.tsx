@@ -1,5 +1,6 @@
 ﻿import type { Metadata } from "next";
 import { HeroQuickFacts } from "@/components/services/HeroQuickFacts";
+import { MobileHeroQuote } from "@/components/services/MobileHeroQuote";
 import Image from "next/image";
 import Link from "next/link";
 import { ServiceTestimonials } from "@/components/shared/ServiceTestimonials";
@@ -281,7 +282,7 @@ export default function FoggyWindowsPage() {
 
         <div className="relative z-10 max-w-7xl mx-auto">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-            <div>
+            <div className="svc-hero">
               <nav aria-label="Breadcrumb" className="mb-6">
                 <ol className="flex items-center gap-2 text-sm text-blue-200 flex-wrap">
                   {BREADCRUMBS.map((crumb, i) => (
@@ -317,6 +318,7 @@ export default function FoggyWindowsPage() {
               <h1 className="text-[1.75rem] md:text-5xl font-bold text-white mb-3 md:mb-6 leading-[1.2] md:leading-tight">
                 Foggy Window Repair in Toronto: Replace Only the Glass
               </h1>
+              <MobileHeroQuote service="Foggy Glass Repair" />
               <p className="text-xl text-blue-100 leading-relaxed mb-5 max-w-2xl">
                 Glass specialists, not a handyman side gig. We replace the
                 failed sealed unit only, not the whole window, at a fraction of

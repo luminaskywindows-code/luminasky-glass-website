@@ -1,5 +1,6 @@
 ﻿import type { Metadata } from "next";
 import Image from "next/image";
+import { MobileHeroQuote } from "@/components/services/MobileHeroQuote";
 import Link from "next/link";
 import {
   Phone,
@@ -214,7 +215,7 @@ export default function CommercialGlassRepairPage() {
 
         <div className="relative z-10 max-w-7xl mx-auto">
           <div className="grid gap-10 items-center grid-cols-1 lg:grid-cols-2">
-            <div>
+            <div className="svc-hero">
               <nav aria-label="Breadcrumb" className="mb-6">
                 <ol className="flex items-center gap-2 text-sm text-blue-200 flex-wrap">
                   {BREADCRUMBS.map((crumb, index) => (
@@ -241,9 +242,10 @@ export default function CommercialGlassRepairPage() {
                   ))}
                 </ol>
               </nav>
-              <h1 className="text-4xl md:text-5xl font-bold text-white mb-6 leading-tight">
+              <h1 className="text-[1.75rem] md:text-5xl font-bold text-white mb-6 leading-tight">
                 Commercial Glass Repair Toronto: Storefront &amp; Office Glass
               </h1>
+              <MobileHeroQuote service="Commercial Glass" />
               <p className="text-xl text-blue-100 leading-relaxed mb-8 max-w-2xl">
                 <strong>LuminaSky Glass Services provides commercial glass repair across the GTA for storefronts, office buildings, condo buildings, and retail spaces, with 24/7 emergency board-up and fast response.</strong> We stock plywood in advance for after-hours jobs, handle insurance documentation, and work with property managers on volume pricing. Services include storefront windows, office glass, decorative door glass, and sealed unit replacement.
               </p>

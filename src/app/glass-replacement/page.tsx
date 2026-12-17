@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { MobileHeroQuote } from "@/components/services/MobileHeroQuote";
 import Link from "next/link";
 import Image from "next/image";
 import { CheckCircle2, Phone, ChevronRight, Wrench, MessageCircle, Camera } from "lucide-react";
@@ -229,10 +230,11 @@ export default function GlassReplacementPage() {
           </nav>
 
           <div className="grid md:grid-cols-2 gap-8 lg:gap-12 items-center">
-            <div>
+            <div className="svc-hero">
               <h1 className="text-[1.75rem] md:text-5xl font-bold text-white mb-3 md:mb-6 leading-[1.2] md:leading-tight">
                 Broken or Cracked Window Glass Replacement in Toronto
               </h1>
+              <MobileHeroQuote service="Glass Replacement" />
               <p className="text-xl text-blue-100 leading-relaxed mb-8">
                 <strong>We replace only the broken glass and keep your frame,</strong> so you pay for glass, not a new window. Double-pane sealed units start at $300, single-pane glass at $250. New glass is made to size in 5 to 15 business days, and sealed units carry up to a 5-year warranty.
               </p>

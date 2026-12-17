@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { MobileHeroQuote } from "@/components/services/MobileHeroQuote";
 import Link from "next/link";
 import Image from "next/image";
 import {
@@ -267,7 +268,7 @@ export default function WindowRepairTorontoPage() {
       >
         <div className="relative z-10 max-w-7xl mx-auto">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-            <div>
+            <div className="svc-hero">
               <nav aria-label="Breadcrumb" className="mb-6">
                 <ol className="flex items-center gap-2 text-sm text-blue-200 flex-wrap">
                   {crumbs.map((crumb, i) => (
@@ -297,6 +298,7 @@ export default function WindowRepairTorontoPage() {
               <h1 className="text-[1.75rem] md:text-5xl font-bold text-white mb-3 md:mb-6 leading-[1.2] md:leading-tight">
                 Window Repair in Toronto &amp; the GTA
               </h1>
+              <MobileHeroQuote service="Window Repair" />
               <p className="text-xl text-blue-100 leading-relaxed mb-8">
                 Most windows don&apos;t need replacing. They need new glass, a new
                 crank or a door that rolls again. We find the part that failed, fix

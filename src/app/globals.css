@@ -114,3 +114,21 @@
     padding-bottom: calc(52px + env(safe-area-inset-bottom, 0px));
   }
 }
+
+/* ── Service page hero on mobile (under 768px) ──
+   H1, then the warranty line + quote form + call button (MobileHeroQuote, .mhq).
+   The page's own intro, price line, checklist, photo pill and WhatsApp button move below it, unchanged.
+   The breadcrumb, the hero's own call button and the "Get a Written Quote" button are hidden on mobile only.
+   Desktop is not touched. */
+@media (max-width: 767px) {
+  .svc-hero { display: flex; flex-direction: column; }
+  .svc-hero > * { order: 10; }
+  .svc-hero > h1 { order: 1; }
+  .svc-hero > .mhq { order: 2; }
+  section:has(.svc-hero) nav[aria-label="Breadcrumb"] { display: none; }
+  .svc-hero > [class*="dcfce7"] { order: 19; align-self: flex-start; margin-top: 0.5rem; }
+  .svc-hero > :has(a[href*="wa.me"]),
+  .svc-hero > a[href*="wa.me"] { order: 20; }
+  .svc-hero a[href^="tel:"]:not(.mhq a),
+  .svc-hero a[href="/contact"] { display: none; }
+}

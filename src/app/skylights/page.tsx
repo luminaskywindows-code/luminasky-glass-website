@@ -1,5 +1,6 @@
 ﻿import type { Metadata } from "next";
 import Image from "next/image";
+import { MobileHeroQuote } from "@/components/services/MobileHeroQuote";
 import Link from "next/link";
 import { ServiceTestimonials } from "@/components/shared/ServiceTestimonials";
 import {
@@ -231,7 +232,7 @@ export default function SkylightsPage() {
             </ol>
           </nav>
 
-          <div className="max-w-3xl">
+          <div className="svc-hero max-w-3xl">
             <div className="inline-flex items-center gap-2 bg-[#dcfce7] text-[#166534] font-semibold px-4 py-2.5 rounded-lg mb-3">
               <Camera className="w-4 h-4" aria-hidden="true" />
               <span>Send a photo for a price</span>
@@ -240,6 +241,7 @@ export default function SkylightsPage() {
             <h1 className="text-[1.75rem] md:text-5xl font-bold text-white mb-3 md:mb-4 leading-[1.2] md:leading-tight">
               Skylight Repair in Toronto: Leaks, Glass, Flashing &amp; Seals
             </h1>
+            <MobileHeroQuote service="Skylight Repair" />
             <p className="text-lg text-accent font-semibold mb-4">Fix Don&apos;t Replace</p>
             <p className="text-xl text-blue-100 leading-relaxed mb-8">
               LuminaSky repairs all types of skylights across Toronto and the GTA, from active leaks and condensation to cracked glass and failed seals. In most cases we fix the problem without replacing the entire skylight, saving you a fraction of the cost of full replacement.

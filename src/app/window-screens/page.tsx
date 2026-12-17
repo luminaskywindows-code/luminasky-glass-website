@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { MobileHeroQuote } from "@/components/services/MobileHeroQuote";
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -185,7 +186,7 @@ export default function WindowScreensPage() {
 
         <div className="relative z-10 max-w-7xl mx-auto">
           <div className="grid gap-10 items-center grid-cols-1 lg:grid-cols-2">
-            <div>
+            <div className="svc-hero">
               <nav aria-label="Breadcrumb" className="mb-6">
                 <ol className="flex items-center gap-2 text-sm text-blue-200 flex-wrap">
                   {BREADCRUMBS.map((crumb, index) => (
@@ -212,9 +213,10 @@ export default function WindowScreensPage() {
                   ))}
                 </ol>
               </nav>
-              <h1 className="text-4xl md:text-5xl font-bold text-white mb-6 leading-tight">
+              <h1 className="text-[1.75rem] md:text-5xl font-bold text-white mb-6 leading-tight">
                 Window Screen Repair Toronto &amp; Custom Window Screens
               </h1>
+              <MobileHeroQuote service="Window & Door Screens" warranty="1-year warranty on parts and labour" />
               <p className="text-xl text-blue-100 leading-relaxed mb-4 max-w-2xl">
                 A torn screen is a small problem that ruins a whole summer. Bugs
                 get in, pets push through, and a bent frame stops the door from

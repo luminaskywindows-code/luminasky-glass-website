@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { MobileHeroQuote } from "@/components/services/MobileHeroQuote";
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -214,7 +215,7 @@ export default function WindowReplacementPage() {
 
         <div className="relative z-10 max-w-7xl mx-auto">
           <div className="grid gap-10 items-center grid-cols-1 lg:grid-cols-2">
-            <div>
+            <div className="svc-hero">
               <nav aria-label="Breadcrumb" className="mb-6">
                 <ol className="flex items-center gap-2 text-sm text-blue-200 flex-wrap">
                   {BREADCRUMBS.map((crumb, index) => (
@@ -241,9 +242,10 @@ export default function WindowReplacementPage() {
                   ))}
                 </ol>
               </nav>
-              <h1 className="text-4xl md:text-5xl font-bold text-white mb-6 leading-tight">
+              <h1 className="text-[1.75rem] md:text-5xl font-bold text-white mb-6 leading-tight">
                 Window Replacement Toronto &amp; Vaughan
               </h1>
+              <MobileHeroQuote service="Full Window Replacement" />
               <p className="text-xl text-blue-100 leading-relaxed mb-4 max-w-2xl">
                 Old, drafty or rotting windows? We replace them with a written
                 fixed price, and we&apos;ll tell you honestly if a repair is enough.

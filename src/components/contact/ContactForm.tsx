@@ -4,8 +4,7 @@ import { useState, useEffect } from "react";
 import { SERVICES } from "@/lib/constants";
 import { getSourceData, type SourceData } from "@/lib/source-tracking";
 
-import { sendLeadToHub } from "@/lib/hub-lead";
-import { trackFormLead } from "@/lib/gtag";
+import { submitLead } from "@/lib/submit-lead";
 interface FormData {
   fullName: string;
   phone: string;
@@ -90,36 +89,16 @@ export function ContactForm() {
       formData.smsOffers ? "SMS: Offers & reminders" : "",
     ].filter(Boolean).join(", ") || "No SMS consent";
 
-    const firstVisitFormatted = sd.first_visit_at
-      ? new Date(sd.first_visit_at).toLocaleDateString("en-CA", { timeZone: "America/Toronto" })
-      : "-";
-
     try {
-      const emailjs = (await import("@emailjs/browser")).default;
-      await emailjs.send(
-        process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID!,
-        process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID!,
-        {
-          from_name: formData.fullName,
-          phone: formData.phone,
-          email: formData.email,
-          service: formData.service || "Not specified",
-          message: `${formData.message}\n\n--- SMS Consent ---\n${smsConsent}`,
-          source: sd.source || "unknown",
-          utm_source: sd.utm_source || "-",
-          utm_medium: sd.utm_medium || "-",
-          utm_campaign: sd.utm_campaign || "-",
-          gclid: sd.gclid || "-",
-          fbclid: sd.fbclid || "-",
-          referrer: sd.referrer || "direct",
-          landing_page: sd.landing_page || "-",
-          first_visit: firstVisitFormatted,
-        },
-        process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY!
-      );
-
-      sendLeadToHub({ name: formData.fullName, phone: formData.phone, email: (formData as { email?: string }).email || "", service: formData.service, message: formData.message });
-      trackFormLead("contact");
+      await submitLead({
+        name: formData.fullName,
+        phone: formData.phone,
+        email: formData.email,
+        service: formData.service,
+        message: formData.message,
+        smsConsent,
+        form: "contact",
+      }, sd);
       setSubmitStatus("success");
       setFormData(INITIAL);
       setErrors({});

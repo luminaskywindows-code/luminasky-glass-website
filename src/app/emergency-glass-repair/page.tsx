@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { MobileHeroQuote } from "@/components/services/MobileHeroQuote";
 import Link from "next/link";
 import Image from "next/image";
 import { CheckCircle2, Phone, ChevronRight, Wrench, MessageCircle } from "lucide-react";
@@ -171,10 +172,11 @@ export default function EmergencyGlassRepairPage() {
           </nav>
 
           <div className="grid lg:grid-cols-[minmax(0,1fr)_400px] gap-10 items-center">
-          <div className="max-w-3xl">
+          <div className="svc-hero max-w-3xl">
             <h1 className="text-[1.75rem] md:text-5xl font-bold text-white mb-3 md:mb-6 leading-[1.2] md:leading-tight">
               24/7 Emergency Glass Repair and Board-Up in Toronto &amp; the GTA
             </h1>
+            <MobileHeroQuote service="Emergency Glass Repair" emergency />
             <p className="text-xl text-blue-100 leading-relaxed mb-8">
               Broken glass can&apos;t wait until morning. We answer 24/7, any day, any time. We respond fast, 24/7, with crews dispatched day or night to secure the opening and clean up the glass, and there&apos;s no extra charge for nights, weekends or holidays.
             </p>

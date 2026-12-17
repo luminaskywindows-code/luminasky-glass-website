@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { MobileHeroQuote } from "@/components/services/MobileHeroQuote";
 import Link from "next/link";
 import Image from "next/image";
 import { Phone, ChevronRight } from "lucide-react";
@@ -139,10 +140,11 @@ export default function PatioDoorRepairPage() {
             </ol>
           </nav>
 
-          <div className="max-w-3xl">
-            <h1 className="text-4xl md:text-5xl font-bold text-white mb-6 leading-tight">
+          <div className="svc-hero max-w-3xl">
+            <h1 className="text-[1.75rem] md:text-5xl font-bold text-white mb-6 leading-tight">
               Sliding Patio Door Repair in Toronto: Rollers, Tracks, Locks &amp; Glass
             </h1>
+            <MobileHeroQuote service="Patio Door Repair" />
             <p className="text-xl text-blue-100 leading-relaxed mb-8">
               A patio door that drags, jumps the track or won&apos;t lock almost never needs replacing, because the glass and frame outlast the moving parts by decades. We replace worn rollers, clean or cap damaged tracks, and adjust the panel so it slides, seals and locks again. We also replace broken glass in your existing frame.
             </p>
