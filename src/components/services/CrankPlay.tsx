@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useId, useRef, useState } from "react";
 import { Sparkles } from "lucide-react";
 
 /**
@@ -28,6 +28,8 @@ export function CrankPlay({ desktop = false }: { desktop?: boolean }) {
   const svgRef = useRef<SVGSVGElement>(null);
   const scrolled = useRef(false);
   const fixed = stage === "fixed";
+  // Unique ids: the page has two of these (mobile + desktop); shared ids would point the visible one at the hidden one's gradients
+  const uid = "cp" + useId().replace(/[^a-zA-Z0-9]/g, "");
 
   function pointerAngle(e: React.PointerEvent) {
     const svg = svgRef.current!;
@@ -107,69 +109,65 @@ export function CrankPlay({ desktop = false }: { desktop?: boolean }) {
         <svg ref={svgRef} viewBox="0 0 320 372" className="w-full h-auto block select-none" role="img"
           aria-label="Drawing of a casement window with a crank handle">
           <defs>
-            <linearGradient id="cp-wall" x1="0" y1="0" x2="0" y2="1">
+            <linearGradient id={`${uid}-wall`} x1="0" y1="0" x2="0" y2="1">
               <stop offset="0" stopColor="#f4f1ec" /><stop offset="1" stopColor="#e7e2da" />
             </linearGradient>
-            <linearGradient id="cp-sky" x1="0" y1="0" x2="0" y2="1">
+            <linearGradient id={`${uid}-sky`} x1="0" y1="0" x2="0" y2="1">
               <stop offset="0" stopColor="#9fc4e8" /><stop offset="0.6" stopColor="#dbe9f6" /><stop offset="1" stopColor="#eef4f9" />
             </linearGradient>
-            <linearGradient id="cp-vinyl" x1="0" y1="0" x2="1" y2="1">
+            <linearGradient id={`${uid}-vinyl`} x1="0" y1="0" x2="1" y2="1">
               <stop offset="0" stopColor="#ffffff" /><stop offset="1" stopColor="#e3e8ee" />
             </linearGradient>
-            <linearGradient id="cp-vinyl-v" x1="0" y1="0" x2="0" y2="1">
+            <linearGradient id={`${uid}-vinyl-v`} x1="0" y1="0" x2="0" y2="1">
               <stop offset="0" stopColor="#fbfcfd" /><stop offset="1" stopColor="#dfe5eb" />
             </linearGradient>
-            <linearGradient id="cp-stool-top" x1="0" y1="0" x2="0" y2="1">
+            <linearGradient id={`${uid}-stool-top`} x1="0" y1="0" x2="0" y2="1">
               <stop offset="0" stopColor="#e9eef3" /><stop offset="1" stopColor="#ffffff" />
             </linearGradient>
-            <linearGradient id="cp-stool-front" x1="0" y1="0" x2="0" y2="1">
+            <linearGradient id={`${uid}-stool-front`} x1="0" y1="0" x2="0" y2="1">
               <stop offset="0" stopColor="#f3f5f8" /><stop offset="1" stopColor="#d6dde4" />
             </linearGradient>
-            <linearGradient id="cp-glass" x1="0" y1="0" x2="1" y2="1">
+            <linearGradient id={`${uid}-glass`} x1="0" y1="0" x2="1" y2="1">
               <stop offset="0" stopColor="#ffffff" stopOpacity="0.32" /><stop offset="0.5" stopColor="#ffffff" stopOpacity="0.06" /><stop offset="1" stopColor="#cfe0ee" stopOpacity="0.28" />
             </linearGradient>
-            <linearGradient id="cp-metal" x1="0" y1="0" x2="0" y2="1">
+            <linearGradient id={`${uid}-metal`} x1="0" y1="0" x2="0" y2="1">
               <stop offset="0" stopColor="#c3c9cf" /><stop offset="0.5" stopColor="#8d959e" /><stop offset="1" stopColor="#6b737c" />
             </linearGradient>
-            <linearGradient id="cp-cover" x1="0" y1="0" x2="0" y2="1">
+            <linearGradient id={`${uid}-cover`} x1="0" y1="0" x2="0" y2="1">
               <stop offset="0" stopColor="#ffffff" /><stop offset="1" stopColor="#dce2e8" />
             </linearGradient>
-            <linearGradient id="cp-handle" x1="0" y1="0" x2="1" y2="0">
+            <linearGradient id={`${uid}-handle`} x1="0" y1="0" x2="1" y2="0">
               <stop offset="0" stopColor="#ffffff" /><stop offset="0.6" stopColor="#eef1f4" /><stop offset="1" stopColor="#c9d0d7" />
             </linearGradient>
-            <filter id="cp-shadow" x="-20%" y="-20%" width="140%" height="140%">
+            <filter id={`${uid}-shadow`} x="-20%" y="-20%" width="140%" height="140%">
               <feDropShadow dx="0" dy="2" stdDeviation="2.2" floodColor="#1e293b" floodOpacity="0.22" />
             </filter>
-            <clipPath id="cp-opening"><rect x={L} y={T} width={R - L} height={B - T} /></clipPath>
+            <clipPath id={`${uid}-opening`}><rect x={L} y={T} width={R - L} height={B - T} /></clipPath>
           </defs>
 
           {/* wall */}
-          <rect x="0" y="0" width="320" height="372" fill="url(#cp-wall)" />
+          <rect x="0" y="0" width="320" height="372" fill={`url(#${uid}-wall)`} />
 
           {/* casing trim around the window */}
-          <rect x="16" y="10" width="288" height="262" rx="3" fill="url(#cp-vinyl)" filter="url(#cp-shadow)" />
+          <rect x="16" y="10" width="288" height="262" rx="3" fill={`url(#${uid}-vinyl)`} filter={`url(#${uid}-shadow)`} />
           <rect x="24" y="18" width="272" height="250" rx="2" fill="none" stroke="#d3dae1" strokeWidth="1.5" />
           {/* frame */}
-          <rect x={L - 10} y={T - 10} width={R - L + 20} height={B - T + 14} fill="url(#cp-vinyl-v)" stroke="#cfd7df" strokeWidth="1" />
+          <rect x={L - 10} y={T - 10} width={R - L + 20} height={B - T + 14} fill={`url(#${uid}-vinyl-v)`} stroke="#cfd7df" strokeWidth="1" />
 
           {/* outside */}
-          <g clipPath="url(#cp-opening)">
-            <rect x={L} y={T} width={R - L} height={B - T} fill="url(#cp-sky)" />
+          <g clipPath={`url(#${uid}-opening)`}>
+            <rect x={L} y={T} width={R - L} height={B - T} fill={`url(#${uid}-sky)`} />
             <rect x="58" y="150" width="46" height="112" fill="#b9c8d6" />
             <rect x="110" y="128" width="38" height="134" fill="#a9bacb" />
             <rect x="204" y="160" width="60" height="102" fill="#b4c3d2" />
             {[66, 76, 86, 118, 130, 214, 228, 242].map((x, i) => (
               <rect key={i} x={x} y={i % 2 ? 140 : 166} width="6" height="8" fill="#dbe6f0" opacity="0.8" />
             ))}
-            <ellipse cx="170" cy="236" rx="40" ry="30" fill="#6f9a7c" />
-            <ellipse cx="196" cy="246" rx="30" ry="22" fill="#5f8b6d" />
-            <ellipse cx="80" cy="252" rx="36" ry="20" fill="#7aa585" />
-            <rect x={L} y="252" width={R - L} height="12" fill="#8aa98f" />
           </g>
 
           {/* operator arm: from the crank gear under the frame to the sash */}
-          <g filter="url(#cp-shadow)">
-            <line x1="196" y1={B + 2} x2={arm.x} y2={arm.y} stroke="url(#cp-metal)" strokeWidth="7" strokeLinecap="round" />
+          <g filter={`url(#${uid}-shadow)`}>
+            <line x1="196" y1={B + 2} x2={arm.x} y2={arm.y} stroke={`url(#${uid}-metal)`} strokeWidth="7" strokeLinecap="round" />
             <circle cx={arm.x} cy={arm.y} r="3.5" fill="#7b838c" />
           </g>
 
@@ -179,7 +177,7 @@ export function CrankPlay({ desktop = false }: { desktop?: boolean }) {
           )}
 
           {/* sash */}
-          <g filter={open > 0.02 ? "url(#cp-shadow)" : undefined}>
+          <g filter={open > 0.02 ? `url(#${uid}-shadow)` : undefined}>
             {(() => {
               const inset = (f: number) => {
                 const lx = L + 13, rxi = rx - 13 * (1 - open * 0.4);
@@ -190,8 +188,8 @@ export function CrankPlay({ desktop = false }: { desktop?: boolean }) {
               const toPath = (pts: string) => "M " + pts.split(" ").join(" L ") + " Z";
               return (
                 <>
-                  <path d={`${toPath(sash)} ${toPath(g)}`} fillRule="evenodd" fill="url(#cp-vinyl)" stroke="#c9d1d9" strokeWidth="1" />
-                  <polygon points={g} fill="url(#cp-glass)" stroke="#5b6670" strokeWidth="2.2" />
+                  <path d={`${toPath(sash)} ${toPath(g)}`} fillRule="evenodd" fill={`url(#${uid}-vinyl)`} stroke="#c9d1d9" strokeWidth="1" />
+                  <polygon points={g} fill={`url(#${uid}-glass)`} stroke="#5b6670" strokeWidth="2.2" />
                   <polygon points={g} fill="none" stroke="#ffffff" strokeWidth="0.8" opacity="0.7" transform="translate(0.8 0.8)" />
                 </>
               );
@@ -205,23 +203,23 @@ export function CrankPlay({ desktop = false }: { desktop?: boolean }) {
           </g>
 
           {/* interior stool (sill) */}
-          <polygon points={`${L - 18},${B + 4} ${R + 18},${B + 4} ${R + 34},${B + 22} ${L - 34},${B + 22}`} fill="url(#cp-stool-top)" stroke="#d1d8df" strokeWidth="1" />
-          <rect x={L - 34} y={B + 22} width={R - L + 68} height="14" fill="url(#cp-stool-front)" stroke="#cdd5dc" strokeWidth="1" />
+          <polygon points={`${L - 18},${B + 4} ${R + 18},${B + 4} ${R + 34},${B + 22} ${L - 34},${B + 22}`} fill={`url(#${uid}-stool-top)`} stroke="#d1d8df" strokeWidth="1" />
+          <rect x={L - 34} y={B + 22} width={R - L + 68} height="14" fill={`url(#${uid}-stool-front)`} stroke="#cdd5dc" strokeWidth="1" />
           <rect x={L - 34} y={B + 36} width={R - L + 68} height="4" fill="#1e293b" opacity="0.07" />
 
           {/* crank cover */}
-          <g filter="url(#cp-shadow)">
-            <path d={`M ${CX - 30} ${B + 8} h 60 q 8 0 8 8 v 28 q 0 12 -12 12 h -52 q -12 0 -12 -12 v -28 q 0 -8 8 -8 z`} fill="url(#cp-cover)" stroke="#c9d1d9" strokeWidth="1" />
+          <g filter={`url(#${uid}-shadow)`}>
+            <path d={`M ${CX - 30} ${B + 8} h 60 q 8 0 8 8 v 28 q 0 12 -12 12 h -52 q -12 0 -12 -12 v -28 q 0 -8 8 -8 z`} fill={`url(#${uid}-cover)`} stroke="#c9d1d9" strokeWidth="1" />
           </g>
 
           {/* folding crank handle */}
           <g style={{ touchAction: "none", cursor: "grab" }} onPointerDown={onDown} onPointerMove={onMove} onPointerUp={onUp} onPointerCancel={onUp}>
             <circle cx={CX} cy={CY} r="76" fill="transparent" />
-            <g transform={`rotate(${angle} ${CX} ${CY})`} filter="url(#cp-shadow)">
-              <path d={`M ${CX - 7} ${CY - 6} L ${CX + 44} ${CY - 4.5} Q ${CX + 50} ${CY} ${CX + 44} ${CY + 4.5} L ${CX - 7} ${CY + 6} Z`} fill="url(#cp-handle)" stroke="#c3cbd3" strokeWidth="1" />
+            <g transform={`rotate(${angle} ${CX} ${CY})`} filter={`url(#${uid}-shadow)`}>
+              <path d={`M ${CX - 7} ${CY - 6} L ${CX + 44} ${CY - 4.5} Q ${CX + 50} ${CY} ${CX + 44} ${CY + 4.5} L ${CX - 7} ${CY + 6} Z`} fill={`url(#${uid}-handle)`} stroke="#c3cbd3" strokeWidth="1" />
               <rect x={CX + 38} y={CY - 4} width="18" height="10" rx="4" fill="#f7f9fb" stroke="#c3cbd3" strokeWidth="1" transform={`rotate(90 ${CX + 47} ${CY + 1})`} />
             </g>
-            <circle cx={CX} cy={CY} r="9" fill="url(#cp-cover)" stroke="#bfc8d1" strokeWidth="1.2" />
+            <circle cx={CX} cy={CY} r="9" fill={`url(#${uid}-cover)`} stroke="#bfc8d1" strokeWidth="1.2" />
             <circle cx={CX} cy={CY} r="2.5" fill="#9aa3ad" />
             {stage === "broken" && spun < 30 && (
               <path d={`M ${CX + 60} ${CY - 26} A 66 66 0 0 1 ${CX + 40} ${CY + 52}`} fill="none" stroke="#0ea5e9" strokeWidth="3" strokeDasharray="5 5" opacity="0.9">
