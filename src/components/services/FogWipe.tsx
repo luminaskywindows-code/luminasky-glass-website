@@ -17,7 +17,7 @@ const SPARKS = Array.from({ length: 34 }, (_, i) => {
   return { x: 4 + r(1) * 92, y: 6 + r(2) * 88, size: 8 + r(3) * 16, delay: Math.round(r(4) * 650), dur: 600 + Math.round(r(5) * 400) };
 });
 
-export function FogWipe({ before, after, alt }: { before: string; after: string; alt: string }) {
+export function FogWipe({ before, after, alt, desktop = false }: { before: string; after: string; alt: string; desktop?: boolean }) {
   const [stage, setStage] = useState<"fog" | "shake" | "sparkle" | "clear">("fog");
   const scrolled = useRef(false);
 
@@ -32,14 +32,18 @@ export function FogWipe({ before, after, alt }: { before: string; after: string;
     if (!seen) {
       scrolled.current = true;
       try { sessionStorage.setItem("ls_fog_scrolled", "1"); } catch { /* storage blocked */ }
-      setTimeout(() => document.getElementById("mhq-form")?.scrollIntoView({ behavior: "smooth", block: "center" }), 5200);
+      setTimeout(() => {
+        // the form the visitor can see: the mobile hero form, or the desktop form under the hero
+        const el = ["mhq-form", "desk-form"].map((id) => document.getElementById(id)).find((x) => x && x.offsetParent !== null);
+        el?.scrollIntoView({ behavior: "smooth", block: "center" });
+      }, 3700);
     }
     try { window.gtag?.("event", "fog_wipe", { event_label: "foggy-windows" }); } catch { /* no analytics */ }
   }
 
   const showAfter = stage === "sparkle" || stage === "clear";
   return (
-    <div className="ba-strip md:hidden mb-4">
+    <div className={desktop ? "max-w-md mx-auto" : "ba-strip md:hidden mb-4"}>
       <div className={`relative aspect-[760/1007] rounded-xl overflow-hidden border border-white/20 shadow-lg ${stage === "shake" ? "fw-shake" : ""}`}>
         <Image src={before} alt={`${alt}, before`} fill sizes="100vw" className="object-cover" priority />
         <div className="absolute inset-0" style={{ opacity: showAfter ? 1 : 0, transition: "opacity 1000ms ease-in-out 150ms" }}>

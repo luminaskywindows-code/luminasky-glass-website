@@ -2,6 +2,7 @@
 import { HeroQuickFacts } from "@/components/services/HeroQuickFacts";
 import { MobileHeroQuote } from "@/components/services/MobileHeroQuote";
 import { FogWipe } from "@/components/services/FogWipe";
+import { DesktopQuoteBar } from "@/components/services/DesktopQuoteBar";
 import Image from "next/image";
 import Link from "next/link";
 import { ServiceTestimonials } from "@/components/shared/ServiceTestimonials";
@@ -363,16 +364,7 @@ export default function FoggyWindowsPage() {
             </div>
 
             <div className="hidden lg:block">
-              <div className="relative rounded-2xl overflow-hidden shadow-2xl aspect-[4/3]">
-                <Image
-                  src={HERO_IMAGE.src}
-                  alt={HERO_IMAGE.alt}
-                  fill
-                  className="object-cover"
-                  sizes="50vw"
-                  priority
-                />
-              </div>
+              <FogWipe desktop before="/images/services/foggy-window-full-before.webp" after="/images/services/foggy-window-full-after.webp" alt="Foggy window glass replaced in Toronto" />
             </div>
           </div>
 
@@ -393,6 +385,8 @@ export default function FoggyWindowsPage() {
           </div>
         </div>
       </section>
+
+      <DesktopQuoteBar service="Foggy Glass Repair" title="Make your glass new again" />
 
       {/* ── What Causes Foggy Windows ── */}
       <section
