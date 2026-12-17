@@ -103,7 +103,7 @@ export function CrankPlay({ desktop = false }: { desktop?: boolean }) {
     : fixed ? (open > 0.95 ? "Fully open. Turn it back to close." : "Now it works. Turn the handle.") : "";
 
   return (
-    <div className={desktop ? "max-w-md mx-auto" : "ba-strip md:hidden mb-4"}>
+    <div className={desktop ? "max-w-sm mx-auto" : "ba-strip md:hidden mb-4 w-full max-w-[260px] mx-auto"}>
       <div className={`relative rounded-xl overflow-hidden border border-white/20 shadow-lg bg-[#EFF6FF] ${stage === "shake" ? "fw-shake" : ""}`}>
         <svg ref={svgRef} viewBox="0 0 320 400" className="w-full h-auto block select-none" role="img"
           aria-label="Drawing of a casement window with a crank handle">
@@ -167,10 +167,10 @@ export function CrankPlay({ desktop = false }: { desktop?: boolean }) {
         <span className={`absolute top-2 left-2 text-xs font-bold px-2 py-0.5 rounded text-white ${fixed ? "bg-accent" : "bg-primary"}`}>
           {fixed ? "Fixed" : "Stripped crank"}
         </span>
-        {hint && <p className="absolute bottom-2 inset-x-2 text-center text-sm font-semibold text-primary pointer-events-none">{hint}</p>}
+        {hint && <p className="absolute bottom-2 inset-x-2 text-center text-xs font-semibold text-primary pointer-events-none">{hint}</p>}
 
         {(stage === "broken" || stage === "shake") && (
-          <button onClick={fix} className="absolute left-1/2 -translate-x-1/2 top-[30%] h-11 px-5 inline-flex items-center gap-2 bg-accent hover:bg-accent-dark text-white font-bold rounded-full shadow-xl active:scale-95 transition-transform whitespace-nowrap">
+          <button onClick={fix} className="absolute left-1/2 -translate-x-1/2 top-[30%] h-10 px-4 text-sm inline-flex items-center gap-2 bg-accent hover:bg-accent-dark text-white font-bold rounded-full shadow-xl active:scale-95 transition-transform whitespace-nowrap">
             <Sparkles className="w-4 h-4 text-white" aria-hidden="true" />
             Fix your crank
           </button>
