@@ -3,6 +3,7 @@ import { HeroQuickFacts } from "@/components/services/HeroQuickFacts";
 import Link from "next/link";
 import Image from "next/image";
 import { ServiceTestimonials } from "@/components/shared/ServiceTestimonials";
+import { CrankNudge } from "@/components/shared/CrankNudge";
 import {
   XCircle,
   CheckCircle2,
@@ -898,6 +899,7 @@ export default function WindowCranksPage() {
       </section>
 
       <ServiceTestimonials service="cranks" />
+      <CrankNudge />
 
       {/* ── FAQ ── */}
       <section className="py-16 px-4 md:px-8 bg-white" aria-labelledby="faq-heading">

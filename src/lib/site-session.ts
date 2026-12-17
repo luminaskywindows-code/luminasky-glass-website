@@ -23,6 +23,8 @@ interface Session {
   form_sent: boolean;
   phone_click: boolean;
   whatsapp_click: boolean;
+  nudge_shown?: boolean;
+  nudge_clicked?: boolean;
 }
 
 let visibleSince: number | null = null;
@@ -109,15 +111,17 @@ function addTime(s: Session) {
   visibleSince = document.visibilityState === "visible" ? Date.now() : null;
 }
 
-/** Sends the visit as it stands now. The Hub keeps the latest copy of each visit. */
-export function sendSession() {
+/** Sends the visit as it stands now. The Hub keeps the latest copy of each visit.
+ * active = the visitor is still on the page (live pulse); false when they leave or hide the tab. */
+export function sendSession(active = false) {
   const s = load();
   if (!s || !s.path.length || skip()) return;
   addTime(s);
   s.last = Date.now();
   save(s);
-  const { last: _last, ...payload } = s;
+  const { last: _last, ...rest } = s;
   void _last;
+  const payload = { ...rest, active };
   try {
     const body = new Blob([JSON.stringify(payload)], { type: "application/json" });
     if (!navigator.sendBeacon?.("/api/track", body)) {
@@ -140,13 +144,22 @@ export function sessionPage(pathname: string) {
   visibleSince = document.visibilityState === "visible" ? Date.now() : null;
 }
 
-export function sessionMark(flag: "saw_contact" | "form_started" | "form_sent" | "phone_click" | "whatsapp_click", sendNow = false) {
+export function sessionMark(flag: "saw_contact" | "form_started" | "form_sent" | "phone_click" | "whatsapp_click" | "nudge_shown" | "nudge_clicked", sendNow = false) {
   const s = current();
   if (!s || s[flag]) return;
   s[flag] = true;
   s.last = Date.now();
   save(s);
   if (sendNow) sendSession();
+}
+
+/** Live pulse: while the page is open and visible, report every 20 seconds so the Hub can show who is on the site now. */
+export function startPulse(): () => void {
+  if (typeof window === "undefined") return () => {};
+  const beat = () => { if (document.visibilityState === "visible") sendSession(true); };
+  const first = setTimeout(beat, 3000);
+  const t = setInterval(beat, 20000);
+  return () => { clearTimeout(first); clearInterval(t); };
 }
 
 export function sessionVisibility() {

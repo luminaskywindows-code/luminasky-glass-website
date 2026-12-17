@@ -3,7 +3,7 @@
 import { useEffect } from "react";
 import { usePathname } from "next/navigation";
 import { flushTime, onVisibilityChange, recordPage } from "@/lib/visit-journey";
-import { sendSession, sessionMark, sessionPage, sessionVisibility } from "@/lib/site-session";
+import { sendSession, sessionMark, sessionPage, sessionVisibility, startPulse } from "@/lib/site-session";
 
 /**
  * Remembers which pages the visitor read (in their own browser), so a lead arrives in the Hub with that context,
@@ -42,11 +42,13 @@ export function JourneyTracker() {
       if (a.href.startsWith("tel:")) sessionMark("phone_click", true);
       else if (/wa\.me|whatsapp\.com/.test(a.href)) sessionMark("whatsapp_click", true);
     };
+    const stopPulse = startPulse();
     document.addEventListener("visibilitychange", onVis);
     window.addEventListener("pagehide", onHide);
     document.addEventListener("focusin", onFocus);
     document.addEventListener("click", onClick, true);
     return () => {
+      stopPulse();
       document.removeEventListener("visibilitychange", onVis);
       window.removeEventListener("pagehide", onHide);
       document.removeEventListener("focusin", onFocus);
