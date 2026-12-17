@@ -65,6 +65,33 @@ export function CrankPlay({ desktop = false }: { desktop?: boolean }) {
     try { window.gtag?.("event", "crank_fix", { event_label: "cranks" }); } catch { /* no analytics */ }
   }
 
+  // Phones: a touch that starts on the handle turns it and does not scroll the page. Touches anywhere else scroll as usual.
+  // (touch-action on SVG parts is ignored by some phone browsers, so this blocks the scroll directly.)
+  useEffect(() => {
+    const svg = svgRef.current;
+    if (!svg) return;
+    let onHandle = false;
+    const near = (t: Touch) => {
+      const r = svg.getBoundingClientRect();
+      const x = ((t.clientX - r.left) / r.width) * 320 - CX;
+      const y = ((t.clientY - r.top) / r.height) * 372 - CY;
+      return Math.hypot(x, y) < 78;
+    };
+    const start = (e: TouchEvent) => { onHandle = e.touches.length === 1 && near(e.touches[0]); if (onHandle) e.preventDefault(); };
+    const move = (e: TouchEvent) => { if (onHandle) e.preventDefault(); };
+    const end = () => { onHandle = false; };
+    svg.addEventListener("touchstart", start, { passive: false });
+    svg.addEventListener("touchmove", move, { passive: false });
+    svg.addEventListener("touchend", end);
+    svg.addEventListener("touchcancel", end);
+    return () => {
+      svg.removeEventListener("touchstart", start);
+      svg.removeEventListener("touchmove", move);
+      svg.removeEventListener("touchend", end);
+      svg.removeEventListener("touchcancel", end);
+    };
+  }, []);
+
   // After the fix: show it working (open the window a bit), then the first time take them to the form
   useEffect(() => {
     if (!fixed) return;
