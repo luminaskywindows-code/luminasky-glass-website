@@ -31,7 +31,7 @@ export function FogWipe({ before, after, alt }: { before: string; after: string;
   const showAfter = stage === "sparkle" || stage === "clear";
   return (
     <div className="ba-strip md:hidden mb-4">
-      <div className={`relative h-[200px] rounded-xl overflow-hidden border border-white/20 shadow-lg ${stage === "shake" ? "fw-shake" : ""}`}>
+      <div className={`relative aspect-[760/1007] rounded-xl overflow-hidden border border-white/20 shadow-lg ${stage === "shake" ? "fw-shake" : ""}`}>
         <Image src={before} alt={`${alt}, before`} fill sizes="100vw" className="object-cover" priority />
         <div className="absolute inset-0" style={{ opacity: showAfter ? 1 : 0, transition: "opacity 1000ms ease-in-out 150ms" }}>
           <Image src={after} alt={`${alt}, after`} fill sizes="100vw" className="object-cover" priority />
@@ -66,7 +66,6 @@ export function FogWipe({ before, after, alt }: { before: string; after: string;
           </button>
         )}
       </div>
-      <p className="text-blue-100 text-sm text-center tracking-wide mt-1.5">We replace only the foggy glass, not the window</p>
     </div>
   );
 }

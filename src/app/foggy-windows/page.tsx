@@ -319,7 +319,7 @@ export default function FoggyWindowsPage() {
               <h1 className="text-[1.75rem] md:text-5xl font-bold text-white mb-3 md:mb-6 leading-[1.2] md:leading-tight">
                 Foggy Window Repair in Toronto: Replace Only the Glass
               </h1>
-              <FogWipe before="/images/services/foggy-flip-before.webp" after="/images/services/foggy-flip-after.webp" alt="Foggy window glass replaced in Toronto" />
+              <FogWipe before="/images/services/foggy-window-full-before.webp" after="/images/services/foggy-window-full-after.webp" alt="Foggy window glass replaced in Toronto" />
               <MobileHeroQuote service="Foggy Glass Repair" />
               <p className="text-xl text-blue-100 leading-relaxed mb-5 max-w-2xl">
                 Glass specialists, not a handyman side gig. We replace the
