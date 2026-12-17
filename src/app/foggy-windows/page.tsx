@@ -331,6 +331,7 @@ export default function FoggyWindowsPage() {
                 </strong>
                 .
               </p>
+              <DesktopQuoteBar inline service="Foggy Glass Repair" title="Make your glass new again" />
               <HeroQuickFacts
                 price="Sealed glass units start at $300, installed. The $30 visit is credited back when you go ahead."
                 facts={[
@@ -385,8 +386,6 @@ export default function FoggyWindowsPage() {
           </div>
         </div>
       </section>
-
-      <DesktopQuoteBar service="Foggy Glass Repair" title="Make your glass new again" />
 
       {/* ── What Causes Foggy Windows ── */}
       <section

@@ -6,7 +6,7 @@ import { PHONE, PHONE_HREF } from "@/lib/constants";
 import { submitLead } from "@/lib/submit-lead";
 
 /** Desktop-only quote form strip, right under a service page hero. Same submit as the site's other forms. */
-export function DesktopQuoteBar({ service, title }: { service: string; title: string }) {
+export function DesktopQuoteBar({ service, title, inline = false }: { service: string; title: string; inline?: boolean }) {
   const [name, setName] = useState("");
   const [phone, setPhone] = useState("");
   const [note, setNote] = useState("");
@@ -31,9 +31,10 @@ export function DesktopQuoteBar({ service, title }: { service: string; title: st
   }
 
   const input = "px-4 py-3 border border-gray-300 rounded-md text-gray-900 focus:ring-2 focus:ring-accent focus:border-transparent";
+  const Wrap = inline ? "div" : "section";
   return (
-    <section className="hidden md:block bg-gray-50 border-b border-gray-200 px-8 py-10" aria-label="Get your quote">
-      <div id="desk-form" className="max-w-5xl mx-auto bg-white rounded-2xl shadow-lg border border-gray-100 p-6 scroll-mt-28">
+    <Wrap className={inline ? "hidden md:block mb-6" : "hidden md:block bg-gray-50 border-b border-gray-200 px-8 py-10"} aria-label="Get your quote">
+      <div id="desk-form" className={inline ? "bg-white rounded-xl shadow-lg p-5 scroll-mt-28" : "max-w-5xl mx-auto bg-white rounded-2xl shadow-lg border border-gray-100 p-6 scroll-mt-28"}>
         {done ? (
           <div className="flex items-center justify-center gap-3 py-4">
             <CheckCircle2 className="w-7 h-7 text-green-600" aria-hidden="true" />
@@ -41,8 +42,8 @@ export function DesktopQuoteBar({ service, title }: { service: string; title: st
           </div>
         ) : (
           <>
-            <p className="text-primary font-bold text-2xl text-center mb-5">{title}</p>
-            <form onSubmit={send} noValidate className="grid grid-cols-[1fr_1fr_1.4fr_auto] gap-3">
+            <p className={inline ? "text-primary font-bold text-xl mb-3" : "text-primary font-bold text-2xl text-center mb-5"}>{title}</p>
+            <form onSubmit={send} noValidate className={inline ? "grid grid-cols-2 gap-2.5 [&>input:nth-of-type(3)]:col-span-2 [&>button]:col-span-2" : "grid grid-cols-[1fr_1fr_1.4fr_auto] gap-3"}>
               <label className="sr-only" htmlFor="dq-name">Name</label>
               <input id="dq-name" name="name" autoComplete="name" value={name} onChange={(e) => setName(e.target.value)} placeholder="Name" className={input} />
               <label className="sr-only" htmlFor="dq-phone">Phone</label>
@@ -62,6 +63,6 @@ export function DesktopQuoteBar({ service, title }: { service: string; title: st
           </>
         )}
       </div>
-    </section>
+    </Wrap>
   );
 }
