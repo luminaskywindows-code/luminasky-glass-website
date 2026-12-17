@@ -1,7 +1,6 @@
 ﻿import type { Metadata } from "next";
 import { HeroQuickFacts } from "@/components/services/HeroQuickFacts";
 import { MobileHeroQuote } from "@/components/services/MobileHeroQuote";
-import { BeforeAfterStrip } from "@/components/services/BeforeAfterStrip";
 import Link from "next/link";
 import Image from "next/image";
 import { ServiceTestimonials } from "@/components/shared/ServiceTestimonials";
@@ -360,7 +359,6 @@ export default function WindowCranksPage() {
               <h1 className="text-[1.75rem] md:text-5xl font-bold text-white mb-3 md:mb-6 leading-[1.2] md:leading-tight">
                 Window Crank &amp; Hinge Repair in Toronto
               </h1>
-              <BeforeAfterStrip before="/images/services/crank-handle-before.webp" after="/images/services/crank-handle-after.webp" alt="Window crank repaired in Toronto" caption="Make your crank work like new" />
               <MobileHeroQuote service="Window Crank / Hardware Repair" warranty="1-year warranty on parts and labour" />
               <p className="text-xl text-blue-100 leading-relaxed mb-5">
                 When a crank spins, slips or won&apos;t pull the window shut, the
