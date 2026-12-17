@@ -1,6 +1,7 @@
 ﻿import type { Metadata } from "next";
 import { HeroQuickFacts } from "@/components/services/HeroQuickFacts";
 import { MobileHeroQuote } from "@/components/services/MobileHeroQuote";
+import { CrankPlay } from "@/components/services/CrankPlay";
 import Link from "next/link";
 import Image from "next/image";
 import { ServiceTestimonials } from "@/components/shared/ServiceTestimonials";
@@ -359,6 +360,7 @@ export default function WindowCranksPage() {
               <h1 className="text-[1.75rem] md:text-5xl font-bold text-white mb-3 md:mb-6 leading-[1.2] md:leading-tight">
                 Window Crank &amp; Hinge Repair in Toronto
               </h1>
+              <CrankPlay />
               <MobileHeroQuote service="Window Crank / Hardware Repair" warranty="1-year warranty on parts and labour" />
               <p className="text-xl text-blue-100 leading-relaxed mb-5">
                 When a crank spins, slips or won&apos;t pull the window shut, the
@@ -402,16 +404,7 @@ export default function WindowCranksPage() {
 
             {/* Hero image */}
             <div className="hidden lg:block">
-              <div className="relative rounded-2xl overflow-hidden shadow-2xl aspect-[4/3]">
-                <Image
-                  src="/images/services/window-crank-door.webp"
-                  alt="Old worn casement window crank operator next to the new replacement crank on a window sill"
-                  fill
-                  className="object-cover"
-                  sizes="50vw"
-                  priority
-                />
-              </div>
+              <CrankPlay desktop />
             </div>
           </div>
 
