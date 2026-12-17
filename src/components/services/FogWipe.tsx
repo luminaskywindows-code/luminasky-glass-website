@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 import Image from "next/image";
 import { Sparkles, RotateCcw } from "lucide-react";
 
@@ -19,12 +19,21 @@ const SPARKS = Array.from({ length: 34 }, (_, i) => {
 
 export function FogWipe({ before, after, alt }: { before: string; after: string; alt: string }) {
   const [stage, setStage] = useState<"fog" | "shake" | "sparkle" | "clear">("fog");
+  const scrolled = useRef(false);
 
   function fix() {
     if (stage !== "fog") return;
     setStage("shake");
     setTimeout(() => setStage("sparkle"), 450);
     setTimeout(() => setStage("clear"), 1700);
+    // First time only: after they see the clear glass for a few seconds, take them down to the quote form
+    let seen = scrolled.current;
+    try { seen = seen || sessionStorage.getItem("ls_fog_scrolled") === "1"; } catch { /* storage blocked */ }
+    if (!seen) {
+      scrolled.current = true;
+      try { sessionStorage.setItem("ls_fog_scrolled", "1"); } catch { /* storage blocked */ }
+      setTimeout(() => document.getElementById("mhq-form")?.scrollIntoView({ behavior: "smooth", block: "center" }), 5200);
+    }
     try { window.gtag?.("event", "fog_wipe", { event_label: "foggy-windows" }); } catch { /* no analytics */ }
   }
 

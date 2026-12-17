@@ -127,6 +127,7 @@
   .svc-hero > .ba-strip { order: 1; }
   .svc-hero > .mhq { order: 2; }
   section:has(.svc-hero) nav[aria-label="Breadcrumb"] { display: none; }
+  section:has(.svc-hero) { padding-top: 1.5rem; }
   .svc-hero > [class*="dcfce7"] { order: 19; align-self: flex-start; margin-top: 0.5rem; }
   .svc-hero > :has(a[href*="wa.me"]),
   .svc-hero > a[href*="wa.me"] { order: 20; }

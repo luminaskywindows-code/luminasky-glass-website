@@ -320,7 +320,7 @@ export default function FoggyWindowsPage() {
                 Foggy Window Repair in Toronto: Replace Only the Glass
               </h1>
               <FogWipe before="/images/services/foggy-window-full-before.webp" after="/images/services/foggy-window-full-after.webp" alt="Foggy window glass replaced in Toronto" />
-              <MobileHeroQuote service="Foggy Glass Repair" />
+              <MobileHeroQuote formTitle="Make your glass new again" service="Foggy Glass Repair" />
               <p className="text-xl text-blue-100 leading-relaxed mb-5 max-w-2xl">
                 Glass specialists, not a handyman side gig. We replace the
                 failed sealed unit only, not the whole window, at a fraction of

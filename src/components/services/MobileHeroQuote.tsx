@@ -15,11 +15,14 @@ export function MobileHeroQuote({
   warranty = "2 years parts and labour, up to 5 years on glass",
   service,
   emergency = false,
+  formTitle,
 }: {
   warranty?: string;
   service: string;
   /** Emergency page: red "Call Now" button. */
   emergency?: boolean;
+  /** Optional heading inside the form card, above the fields. */
+  formTitle?: string;
 }) {
   const [name, setName] = useState("");
   const [phone, setPhone] = useState("");
@@ -51,7 +54,8 @@ export function MobileHeroQuote({
         <p className="text-white font-semibold text-[1.05rem] leading-snug">{warranty}</p>
       </div>
 
-      <div className="bg-white rounded-xl shadow-lg p-4 mb-3">
+      <div id="mhq-form" className="bg-white rounded-xl shadow-lg p-4 mb-3 scroll-mt-24">
+        {formTitle && !done && <p className="text-primary font-bold text-lg text-center mb-3">{formTitle}</p>}
         {done ? (
           <div className="flex items-start gap-3 py-2">
             <CheckCircle2 className="w-6 h-6 text-green-600 shrink-0" aria-hidden="true" />
