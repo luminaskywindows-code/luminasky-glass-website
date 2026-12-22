@@ -212,6 +212,18 @@ export const PROJECTS: Project[] = [
     tags: [],
   },
   {
+    id: "woodbridge-glass-replacement-video",
+    title: "Woodbridge Glass Replacement",
+    category: "windows",
+    mediaType: "youtube-short",
+    youtubeId: "eEkE5wwXZnQ",
+    description:
+      "A broken window pane in a Woodbridge home. We removed the damaged glass, installed a new sealed unit in the same frame, and cleaned up. No new window needed.",
+    location: "Woodbridge",
+    serviceType: "Windows",
+    tags: ["Video", "Glass Replacement"],
+  },
+  {
     id: "front-door-glass-replacement-video",
     title: "Front Door Glass Replacement Walkthrough",
     category: "doors",

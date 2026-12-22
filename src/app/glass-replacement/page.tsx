@@ -6,6 +6,7 @@ import { CheckCircle2, Phone, ChevronRight, Wrench, MessageCircle, Camera } from
 import { CTABanner } from "@/components/shared/CTABanner";
 import { ServiceTestimonials } from "@/components/shared/ServiceTestimonials";
 import { PHONE_HREF } from "@/lib/constants";
+import InlineVideoPlayer from "@/components/video/InlineVideoPlayer";
 import {
   generateBreadcrumbSchema,
   generateServiceSchema,
@@ -196,6 +197,20 @@ export default function GlassReplacementPage() {
               { minPrice: 250, priceDescription: "Starting price: single-pane from $250, double-pane sealed unit from $300, before tax." }
             ),
             generateFAQSchema(FAQS),
+            {
+              "@type": "VideoObject",
+              "name": "Window Glass Replacement in Woodbridge",
+              "description": "LuminaSky replaces a broken window pane in a Woodbridge home, keeping the original frame.",
+              "thumbnailUrl": "https://img.youtube.com/vi/eEkE5wwXZnQ/maxresdefault.jpg",
+              "uploadDate": "2026-12-22T12:00:00-05:00",
+              "contentUrl": "https://youtube.com/shorts/eEkE5wwXZnQ",
+              "embedUrl": "https://www.youtube.com/embed/eEkE5wwXZnQ",
+              "publisher": {
+                "@type": "Organization",
+                "name": "LuminaSky Glass Services",
+                "url": "https://www.luminasky.com"
+              }
+            },
             generateHowToSchema({
               name: "How to Get Your Window Glass Replaced",
               description:
@@ -530,6 +545,28 @@ export default function GlassReplacementPage() {
                 </div>
               </div>
             ))}
+          </div>
+          <div className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-8 items-center max-w-4xl mx-auto">
+            <InlineVideoPlayer
+              videoId="eEkE5wwXZnQ"
+              title="Watch a window glass replacement in Woodbridge"
+              isShort={true}
+              className="w-full max-w-sm mx-auto"
+            />
+            <div>
+              <h3 className="text-2xl font-bold text-gray-900 mb-3">Broken window glass, Woodbridge</h3>
+              <p className="text-gray-600 leading-relaxed mb-4">
+                The pane was broken, the frame was fine. We took out the damaged glass, set a new sealed unit in the same frame and cleaned up before we left. Watch the job from start to finish.
+              </p>
+              <a
+                href="https://youtube.com/shorts/eEkE5wwXZnQ"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 text-sm text-primary font-semibold hover:underline"
+              >
+                Watch on YouTube
+              </a>
+            </div>
           </div>
           <p className="text-gray-600 leading-relaxed mt-10 max-w-3xl mx-auto text-center">
             We replace window glass across the Greater Toronto Area. For other window problems, see{" "}
