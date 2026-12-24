@@ -156,18 +156,18 @@ const BREADCRUMBS = [
 ];
 
 export const metadata: Metadata = {
-  title: "Skylight Repair Toronto: Glass, Leaks & Replacement",
+  title: "Skylight Repair & Replacement Toronto: Leaks, Glass, Domes",
   description:
-    "Skylight leaking or foggy? We find where the water gets in and replace the sealed glass inside your existing frame. Written price before any work.",
+    "Skylight leaking, foggy or past repair? We fix leaks, replace the glass, or replace the whole skylight or dome in the same opening. Written quote before any work.",
   alternates: { canonical: "/skylights" },
   openGraph: {
-    title: "Skylight Repair Toronto: Glass, Leaks & Replacement | LuminaSky",
+    title: "Skylight Repair & Replacement Toronto | LuminaSky",
     description:
-      "Skylight leaking or foggy? We find where the water gets in and replace the sealed glass inside your existing frame. Written price before any work.",
+      "Skylight leaking, foggy or past repair? We fix leaks, replace the glass, or replace the whole skylight or dome in the same opening. Written quote before any work.",
     url: "/skylights",
     images: [
       {
-        url: "/api/og?title=Skylight%20Repair%20Toronto&subtitle=Glass%20Replacement%20and%20Leak%20Repair",
+        url: "/api/og?title=Skylight%20Repair%20%26%20Replacement%20Toronto&subtitle=Leaks%2C%20Glass%20and%20Full%20Replacement",
         width: 1200,
         height: 630,
         alt: "LuminaSky Glass Services - Skylight Repair",
@@ -186,7 +186,7 @@ export default function SkylightsPage() {
           __html: JSON.stringify([
             generateBreadcrumbSchema(BREADCRUMBS),
             generateServiceSchema(
-              "Skylight Repair",
+              "Skylight Repair and Replacement",
               "/skylights",
               "Skylight leak repair, skylight glass replacement, flashing repair and full skylight replacement across Toronto and the GTA. All brands serviced."
             ),
@@ -239,12 +239,11 @@ export default function SkylightsPage() {
             </a>
 
             <h1 className="text-[1.75rem] md:text-5xl font-bold text-white mb-3 md:mb-4 leading-[1.2] md:leading-tight">
-              Skylight Repair in Toronto: Leaks, Glass, Flashing &amp; Seals
+              Skylight Repair &amp; Replacement in Toronto
             </h1>
             <MobileHeroQuote service="Skylight Repair" />
-            <p className="text-lg text-accent font-semibold mb-4">Fix Don&apos;t Replace</p>
             <p className="text-xl text-blue-100 leading-relaxed mb-8">
-              LuminaSky repairs all types of skylights across Toronto and the GTA, from active leaks and condensation to cracked glass and failed seals. In most cases we fix the problem without replacing the entire skylight, saving you a fraction of the cost of full replacement.
+              LuminaSky repairs and replaces skylights across Toronto and the GTA: leaks, foggy or cracked glass, failed seals, and old skylights or domes that are past repair. We fix what can be fixed, and when a skylight is too far gone we replace it in the same opening.
             </p>
 
             {/* Trust strip */}
@@ -287,6 +286,42 @@ export default function SkylightsPage() {
         </div>
       </section>
 
+      {/* More skylight jobs */}
+      <section className="py-16 px-4 md:px-8 bg-white" aria-labelledby="more-jobs-heading">
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center mb-10">
+            <span className="inline-block text-sm font-semibold uppercase tracking-widest text-accent mb-3">
+              Real Jobs
+            </span>
+            <h2 id="more-jobs-heading" className="text-3xl font-bold text-gray-900">
+              Skylights We Fixed and Replaced
+            </h2>
+            <p className="text-gray-500 mt-3 leading-relaxed max-w-2xl mx-auto">
+              Broken domes, cracked glass and clouded units, from our own jobs. Each photo shows the skylight before and after.
+            </p>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 items-start">
+            {[
+              { src: "/images/services/skylight-north-york-1.webp", w: 1792, h: 2400, title: "Broken dome, North York", text: "Two broken acrylic domes on a flat roof, both replaced with new units on the same curbs." },
+              { src: "/images/services/skylight-north-york-2.webp", w: 1792, h: 2400, title: "Shattered skylight, North York", text: "Broken skylight glass removed and replaced, flashing checked and resealed." },
+              { src: "/images/services/skylight-brampton.webp", w: 900, h: 1600, title: "Clouded skylight, Brampton", text: "A skylight that had turned milky and let in little light, replaced with a new clear unit." },
+            ].map((j) => (
+              <figure key={j.src} className="bg-white rounded-2xl overflow-hidden shadow-md border border-gray-100">
+                <Image src={j.src} alt={`${j.title}, skylight before and after`} width={j.w} height={j.h} className="w-full h-auto" sizes="(max-width: 768px) 100vw, 33vw" />
+                <figcaption className="p-5">
+                  <p className="font-bold text-gray-900 mb-1">{j.title}</p>
+                  <p className="text-gray-500 text-sm leading-relaxed">{j.text}</p>
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+          <p className="text-gray-600 leading-relaxed mt-10 text-center">
+            We repair skylights across the Greater Toronto Area.{" "}
+            <Link href="/areas-we-serve" className="text-primary font-semibold hover:underline">See the areas we serve &rarr;</Link>
+          </p>
+        </div>
+      </section>
+
       {/* Common Skylight Problems We Fix in Toronto */}
       <section className="py-16 px-4 md:px-8 bg-white" aria-labelledby="problems-heading">
         <div className="max-w-7xl mx-auto">
@@ -314,63 +349,94 @@ export default function SkylightsPage() {
         </div>
       </section>
 
-      {/* Skylight Leak Repair in Toronto */}
-      <section className="py-16 px-4 md:px-8 bg-gray-50" aria-labelledby="leak-heading">
+      {/* Skylight Repair */}
+      <section className="py-14 px-4 md:px-8 bg-gray-50" aria-labelledby="repair-heading">
         <div className="max-w-3xl mx-auto">
-          <h2 id="leak-heading" className="text-3xl font-bold text-gray-900 mb-6">
-            Skylight Leak Repair in Toronto
+          <h2 id="repair-heading" className="text-3xl font-bold text-gray-900 mb-4">
+            Skylight Repair
           </h2>
-          <div className="space-y-4 text-gray-600 leading-relaxed">
-            <p>
-              Toronto&apos;s climate is one of the hardest on skylights in Canada. Freeze-thaw cycles crack sealant, ice dams force water under flashing, and UV exposure degrades rubber gaskets over a few seasons. When a skylight starts leaking, the source is rarely obvious from inside. Water can travel along rafters and sheathing before dripping onto the ceiling, making the stain appear far from the actual entry point.
-            </p>
-            <p>
-              We inspect from both inside and outside to trace the leak to its source. Common causes include cracked or lifted flashing, dried-out perimeter sealant, a failed glass seal, and ice dam damage to the curb or membrane. Once we know where the water is getting in, we repair that specific point rather than applying sealant over the top, which is a temporary fix that traps moisture and makes the problem worse.
-            </p>
-            <p>
-              For active leaks during rain or snowmelt, we offer{" "}
-              <Link href="/emergency-glass-repair" className="text-primary font-semibold hover:underline">24/7 emergency response</Link>.
-              If a full repair cannot be completed the same day, we tarp the skylight to stop the water until we can return with the right materials.
-            </p>
-          </div>
+          <p className="text-gray-600 leading-relaxed">
+            Skylight leaking, cracked, foggy or hard to open? We look at it from inside and out, find the cause and fix what can be fixed. If it&apos;s too far gone, we&apos;ll tell you that and quote a new one. You get a written quote before any work starts.
+          </p>
+        </div>
+      </section>
+
+      {/* Skylight Leak Repair */}
+      <section className="py-14 px-4 md:px-8 bg-white" aria-labelledby="leak-heading">
+        <div className="max-w-3xl mx-auto">
+          <h2 id="leak-heading" className="text-3xl font-bold text-gray-900 mb-4">
+            Skylight Leak Repair
+          </h2>
+          <p className="text-gray-600 leading-relaxed">
+            Water stain near the skylight, or drips when it rains? It can be the glass, the seal around it or the flashing on the roof. We check all three and show you where the water gets in. If a new seal or a flashing repair will fix it, that&apos;s what we do.
+          </p>
         </div>
       </section>
 
       {/* Skylight Glass Replacement */}
-      <section className="py-16 px-4 md:px-8 bg-white" aria-labelledby="glass-heading">
+      <section className="py-14 px-4 md:px-8 bg-gray-50" aria-labelledby="glass-heading">
         <div className="max-w-3xl mx-auto">
-          <h2 id="glass-heading" className="text-3xl font-bold text-gray-900 mb-6">
+          <h2 id="glass-heading" className="text-3xl font-bold text-gray-900 mb-4">
             Skylight Glass Replacement
           </h2>
-          <div className="space-y-4 text-gray-600 leading-relaxed">
-            <p>
-              When the glass itself is the problem, whether fogged, cracked, or shattered, we replace the insulated glass unit (IGU) inside your existing skylight frame. This is the most common skylight repair we perform, and it costs a fraction of replacing the entire skylight.
-            </p>
-            <p>
-              Building code requires tempered safety glass in skylights. We measure the existing unit, order a new tempered sealed unit made to size, and install it once it arrives, typically 5-15 business days depending on glass type and dimensions. You can upgrade to low-E coated or argon-filled glass at the same time for better energy performance.
-            </p>
-            <p>
-              Sealed glass units come with 2 years parts and labour against seal failure, then up to 5 years on the glass unit itself. Hardware repairs come with 1 year on parts and labour.{" "}
-              <Link href="/glass-replacement" className="text-primary font-semibold hover:underline">Learn more about glass replacement &rarr;</Link>
-            </p>
-          </div>
+          <p className="text-gray-600 leading-relaxed">
+            Foggy between the panes, or cracked glass? If the frame is sound, we replace just the glass and keep the skylight. The new sealed unit is made to measure. It comes with 2 years on parts and labour, then up to 5 years on the glass.
+          </p>
         </div>
       </section>
 
-      {/* Why Skylights Fail in Toronto's Climate */}
-      <section className="py-16 px-4 md:px-8 bg-gray-50" aria-labelledby="climate-heading">
+      {/* Skylight Replacement */}
+      <section className="py-14 px-4 md:px-8 bg-white" aria-labelledby="replacement-heading">
         <div className="max-w-3xl mx-auto">
-          <h2 id="climate-heading" className="text-3xl font-bold text-gray-900 mb-6">
-            Why Skylights Fail in Toronto&apos;s Climate
+          <h2 id="replacement-heading" className="text-3xl font-bold text-gray-900 mb-4">
+            Skylight Replacement
           </h2>
-          <div className="space-y-4 text-gray-600 leading-relaxed">
-            <p>
-              Toronto sees over 40 freeze-thaw cycles per winter. Each cycle expands and contracts the sealant between the glass and the frame, and between the frame and the roof. After 15-20 years, most sealants crack and let moisture in.
-            </p>
-            <p>
-              UV exposure is the other factor. Skylights face the sky all day, so their gaskets and sealants degrade faster than those on vertical windows. Ice dams compound the problem: when warm air escapes through the roof and melts snow, the meltwater refreezes at the eave and backs up under flashing. Many of Toronto&apos;s skylights were installed in the 1990s and early 2000s. They are now entering the age where seal failure becomes common, making skylight glass replacement one of the most frequent repairs we do across the GTA.
-            </p>
+          <p className="text-gray-600 leading-relaxed">
+            Frame rotted, bent or past repair? We take out the old skylight and fit a new one in the same opening, then seal it so it&apos;s ready for rain and snow. We measure first and give you a written quote before anything is ordered.
+          </p>
+        </div>
+      </section>
+
+      {/* Dome Skylight Replacement */}
+      <section className="py-14 px-4 md:px-8 bg-gray-50" aria-labelledby="dome-heading">
+        <div className="max-w-3xl mx-auto">
+          <h2 id="dome-heading" className="text-3xl font-bold text-gray-900 mb-4">
+            Dome Skylight Replacement
+          </h2>
+          <p className="text-gray-600 leading-relaxed">
+            Old plastic dome cracked, cloudy or yellow? We take it off and fit a new dome in the same opening, or a glass skylight if you&apos;d like a clearer view. We measure first and give you a written quote before any work starts.
+          </p>
+        </div>
+      </section>
+
+      {/* Glass only or a new skylight */}
+      <section className="py-14 px-4 md:px-8 bg-white" aria-labelledby="glass-or-new-heading">
+        <div className="max-w-3xl mx-auto">
+          <h2 id="glass-or-new-heading" className="text-3xl font-bold text-gray-900 mb-6">
+            New Glass or a New Skylight?
+          </h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div className="bg-white rounded-xl border border-gray-100 p-6">
+              <h3 className="font-bold text-gray-900 mb-2">New glass is enough when</h3>
+              <ul className="space-y-2 text-gray-600 text-sm leading-relaxed list-disc pl-5">
+                <li>The frame is solid, with no rot or bending</li>
+                <li>Only the glass is foggy, cracked or broken</li>
+                <li>The leak comes from the glass seal, not the frame</li>
+              </ul>
+            </div>
+            <div className="bg-white rounded-xl border border-gray-100 p-6">
+              <h3 className="font-bold text-gray-900 mb-2">You need a new skylight when</h3>
+              <ul className="space-y-2 text-gray-600 text-sm leading-relaxed list-disc pl-5">
+                <li>The frame is rotted, bent or cracked</li>
+                <li>It keeps leaking after seal and flashing repairs</li>
+                <li>It&apos;s an old plastic dome that is cracked, cloudy or yellow</li>
+              </ul>
+            </div>
           </div>
+          <p className="text-gray-600 leading-relaxed mt-6">
+            We check the frame and the flashing at the visit and tell you which one you need.{" "}
+            <Link href="/glass-replacement" className="text-primary font-semibold hover:underline">Learn more about glass replacement &rarr;</Link>
+          </p>
         </div>
       </section>
 
@@ -484,8 +550,7 @@ export default function SkylightsPage() {
               <Link href="/window-repair-cost" className="text-primary font-semibold hover:underline">What affects repair cost &rarr;</Link>
             </p>
             <p className="text-sm italic text-gray-500 mt-4">
-              Pricing shown is a general estimate based on typical jobs across the GTA. Final pricing depends on size, access, frame condition, and other site-specific factors. For an exact written quote, call{" "}
-              <a href="tel:+14373448490" className="text-primary hover:underline">(437) 344-8490</a>.
+              Final pricing depends on size, access, frame condition, and other site-specific factors. You get an exact written quote at the visit.
             </p>
           </div>
         </div>
@@ -529,42 +594,6 @@ export default function SkylightsPage() {
               </div>
             ))}
           </div>
-        </div>
-      </section>
-
-      {/* More skylight jobs */}
-      <section className="py-16 px-4 md:px-8 bg-gray-50" aria-labelledby="more-jobs-heading">
-        <div className="max-w-6xl mx-auto">
-          <div className="text-center mb-10">
-            <span className="inline-block text-sm font-semibold uppercase tracking-widest text-accent mb-3">
-              Real Jobs
-            </span>
-            <h2 id="more-jobs-heading" className="text-3xl font-bold text-gray-900">
-              More Skylights We Fixed
-            </h2>
-            <p className="text-gray-500 mt-3 leading-relaxed max-w-2xl mx-auto">
-              Broken domes, cracked glass and clouded units, from our own jobs. Each photo shows the skylight before and after.
-            </p>
-          </div>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 items-start">
-            {[
-              { src: "/images/services/skylight-north-york-1.webp", w: 1792, h: 2400, title: "Broken dome, North York", text: "Two broken acrylic domes on a flat roof, both replaced with new units on the same curbs." },
-              { src: "/images/services/skylight-north-york-2.webp", w: 1792, h: 2400, title: "Shattered skylight, North York", text: "Broken skylight glass removed and replaced, flashing checked and resealed." },
-              { src: "/images/services/skylight-brampton.webp", w: 900, h: 1600, title: "Clouded skylight, Brampton", text: "A skylight that had turned milky and let in little light, replaced with a new clear unit." },
-            ].map((j) => (
-              <figure key={j.src} className="bg-white rounded-2xl overflow-hidden shadow-md border border-gray-100">
-                <Image src={j.src} alt={`${j.title}, skylight before and after`} width={j.w} height={j.h} className="w-full h-auto" sizes="(max-width: 768px) 100vw, 33vw" />
-                <figcaption className="p-5">
-                  <p className="font-bold text-gray-900 mb-1">{j.title}</p>
-                  <p className="text-gray-500 text-sm leading-relaxed">{j.text}</p>
-                </figcaption>
-              </figure>
-            ))}
-          </div>
-          <p className="text-gray-600 leading-relaxed mt-10 text-center">
-            We repair skylights across the Greater Toronto Area.{" "}
-            <Link href="/areas-we-serve" className="text-primary font-semibold hover:underline">See the areas we serve &rarr;</Link>
-          </p>
         </div>
       </section>
 
@@ -630,6 +659,7 @@ export default function SkylightsPage() {
       <CTABanner
         title="Get Your Skylight Fixed Before the Next Rain"
         subtitle="Send a photo for a quote, or call"
+        hidePhotoNote
       />
 
       {WINTER_READY_ENABLED && (
