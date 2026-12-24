@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { MobileHeroQuote } from "@/components/services/MobileHeroQuote";
+import { DesktopQuoteBar } from "@/components/services/DesktopQuoteBar";
 import Link from "next/link";
 import Image from "next/image";
 import { CheckCircle2, Phone, ChevronRight, Wrench, MessageCircle, DoorOpen, Lock, Building2, Zap, ShieldAlert, Hammer } from "lucide-react";
@@ -226,6 +227,7 @@ export default function DoorRepairPage() {
               <p className="text-xl text-blue-100 leading-relaxed mb-8">
                 <strong>Front doors, commercial doors and automatic doors.</strong> Doors that stick, sag, won&apos;t latch or won&apos;t lock, broken frames, closers and locks. We repair first and replace only when the door can&apos;t be saved, and you get a written price on the spot.
               </p>
+              <DesktopQuoteBar inline service="Door Repair" title="Tell us what the door is doing" />
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link
                   href="/contact"
