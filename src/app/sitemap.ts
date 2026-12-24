@@ -15,6 +15,7 @@ const SERVICE_DATES: Record<string, string> = {
   "/skylights": "2026-11-19",
   "/commercial-glass-repair": "2026-11-19",
   "/emergency-glass-repair": "2026-11-17",
+  "/door-repair": "2026-12-24",
 };
 
 const CITY_DATA_DATES: Record<string, string> = {

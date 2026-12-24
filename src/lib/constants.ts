@@ -159,6 +159,16 @@ export const SERVICES = [
       "Sliding patio door sticking or won’t lock? We replace rollers, fix tracks, adjust the panel and replace glass.",
     href: "/patio-door-repair",
   },
+  {
+    slug: "door-repair",
+    title: "Door Repair & Replacement",
+    shortTitle: "Door Repair",
+    icon: "door-open",
+    description:
+      "Doors that stick, sag or won’t lock, broken frames, locks and closers. Front, commercial and automatic doors.",
+    href: "/door-repair",
+    imageSrc: "/images/services/front-door-scarborough-after.webp",
+  },
 ];
 
 export const TESTIMONIALS = [
