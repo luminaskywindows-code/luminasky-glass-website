@@ -4,7 +4,7 @@
  * started the form, sent it, clicked to call or opened WhatsApp.
  * No names, no form contents. Our own visits are skipped: open any page once with ?internal=1.
  */
-import { getSourceData } from "@/lib/source-tracking";
+import { getSourceData, hasGoogleAdClick } from "@/lib/source-tracking";
 
 const KEY = "ls_session";
 const GAP_MS = 30 * 60 * 1000;
@@ -25,6 +25,10 @@ interface Session {
   whatsapp_click: boolean;
   nudge_shown?: boolean;
   nudge_clicked?: boolean;
+  /** the visitor scrolled, clicked, touched or typed at least once */
+  interacted?: boolean;
+  /** came from a Google ad click (gclid, gbraid or wbraid) */
+  ad_click?: boolean;
 }
 
 let visibleSince: number | null = null;
@@ -93,13 +97,15 @@ function current(): Session | null {
   const now = Date.now();
   const s = load();
   if (s && now - s.last < GAP_MS) return s;
+  let sd: ReturnType<typeof getSourceData> | null = null;
+  try { sd = getSourceData(); } catch { sd = null; }
   const fresh: Session = {
     session_id: id(),
     visitor_id: visitorId(),
     started_at: new Date(now).toISOString(),
     last: now,
     visit_no: (s?.visit_no || 0) + 1,
-    source: getSourceData().source || "Direct",
+    source: sd?.source || "Direct",
     device: window.matchMedia("(max-width: 768px)").matches ? "mobile" : "desktop",
     path: [],
     saw_contact: false,
@@ -107,6 +113,8 @@ function current(): Session | null {
     form_sent: false,
     phone_click: false,
     whatsapp_click: false,
+    interacted: false,
+    ad_click: sd ? hasGoogleAdClick(sd) : false,
   };
   save(fresh);
   return fresh;
@@ -130,7 +138,7 @@ export function sendSession(active = false) {
   save(s);
   const { last: _last, ...rest } = s;
   void _last;
-  const payload = { ...rest, active, internal: isInternal() };
+  const payload = { ...rest, interacted: !!rest.interacted, ad_click: !!rest.ad_click, active, internal: isInternal() };
   try {
     const body = new Blob([JSON.stringify(payload)], { type: "application/json" });
     if (!navigator.sendBeacon?.("/api/track", body)) {
@@ -160,6 +168,18 @@ export function sessionMark(flag: "saw_contact" | "form_started" | "form_sent" |
   s.last = Date.now();
   save(s);
   if (sendNow) sendSession();
+}
+
+/** First scroll, click, touch or key press of this visit. Saved now, sent with the next report. */
+export function sessionInteracted() {
+  try {
+    const s = current();
+    if (!s || s.interacted) return;
+    s.interacted = true;
+    save(s);
+  } catch {
+    /* never break the page */
+  }
 }
 
 /** Live pulse: while the page is open and visible, report every 20 seconds so the Hub can show who is on the site now. */

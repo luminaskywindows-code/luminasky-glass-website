@@ -3,7 +3,7 @@
 import { useEffect } from "react";
 import { usePathname } from "next/navigation";
 import { flushTime, onVisibilityChange, recordPage } from "@/lib/visit-journey";
-import { sendSession, sessionMark, sessionPage, sessionVisibility, startPulse } from "@/lib/site-session";
+import { sendSession, sessionInteracted, sessionMark, sessionPage, sessionVisibility, startPulse } from "@/lib/site-session";
 
 /**
  * Remembers which pages the visitor read (in their own browser), so a lead arrives in the Hub with that context,
@@ -42,6 +42,13 @@ export function JourneyTracker() {
       if (a.href.startsWith("tel:")) sessionMark("phone_click", true);
       else if (/wa\.me|whatsapp\.com/.test(a.href)) sessionMark("whatsapp_click", true);
     };
+    // first real interaction (scroll, click, touch, key): bots that only load the page never do this
+    const INTERACT = ["scroll", "pointerdown", "touchstart", "keydown"] as const;
+    const onInteract = () => {
+      sessionInteracted();
+      INTERACT.forEach((ev) => window.removeEventListener(ev, onInteract, true));
+    };
+    INTERACT.forEach((ev) => window.addEventListener(ev, onInteract, { capture: true, passive: true }));
     const stopPulse = startPulse();
     document.addEventListener("visibilitychange", onVis);
     window.addEventListener("pagehide", onHide);
@@ -49,6 +56,7 @@ export function JourneyTracker() {
     document.addEventListener("click", onClick, true);
     return () => {
       stopPulse();
+      INTERACT.forEach((ev) => window.removeEventListener(ev, onInteract, true));
       document.removeEventListener("visibilitychange", onVis);
       window.removeEventListener("pagehide", onHide);
       document.removeEventListener("focusin", onFocus);

@@ -24,6 +24,8 @@ export function sendLeadToHub(lead: HubLead): void {
       utm_campaign: sd.utm_campaign,
       utm_term: sd.utm_term,
       gclid: sd.gclid,
+      gbraid: sd.gbraid || "",
+      wbraid: sd.wbraid || "",
       referrer: sd.referrer,
       landing_page: sd.landing_page,
       first_visit_at: sd.first_visit_at,

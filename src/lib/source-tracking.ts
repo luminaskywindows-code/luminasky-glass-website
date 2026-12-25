@@ -8,6 +8,9 @@ export interface SourceData {
   utm_content: string;
   utm_term: string;
   gclid: string;
+  /** Google Ads click ids for iOS app and web-to-app traffic (sent instead of gclid) */
+  gbraid?: string;
+  wbraid?: string;
   fbclid: string;
   referrer: string;
   landing_page: string;
@@ -23,10 +26,15 @@ interface StoredSource {
   expires: number;
 }
 
-const isPaid = (d: SourceData) => !!(d.gclid || d.fbclid || /^(cpc|ppc|paid)/i.test(d.utm_medium));
+/** The visit came from a Google ad click (gclid, gbraid or wbraid). */
+export const hasGoogleAdClick = (d: Partial<SourceData>) => !!(d.gclid || d.gbraid || d.wbraid);
+const isPaid = (d: SourceData) => !!(hasGoogleAdClick(d) || d.fbclid || /^(cpc|ppc|paid)/i.test(d.utm_medium));
 
 function deriveSource(data: Omit<SourceData, "source">): string {
-  if (data.gclid) return data.utm_campaign ? `Google Ads / ${data.utm_campaign}` : "Google Ads";
+  if (hasGoogleAdClick(data)) return data.utm_campaign ? `Google Ads / ${data.utm_campaign}` : "Google Ads";
+  // a Google ad link tagged by hand (utm_source=google, utm_medium=cpc) without a click id is still Google Ads
+  if (/^google$/i.test(data.utm_source) && /^(cpc|ppc|paid)/i.test(data.utm_medium))
+    return data.utm_campaign ? `Google Ads / ${data.utm_campaign}` : "Google Ads";
   if (data.fbclid) return "Meta Paid";
 
   // Google Business Profile "Website" link carries ?utm_source=gbp, so those visitors see the main number
@@ -61,6 +69,8 @@ function captureCurrentVisit(): SourceData {
     utm_content: params.get("utm_content") || "",
     utm_term: params.get("utm_term") || "",
     gclid: params.get("gclid") || "",
+    gbraid: params.get("gbraid") || "",
+    wbraid: params.get("wbraid") || "",
     fbclid: params.get("fbclid") || "",
     referrer: document.referrer || "",
     landing_page: window.location.pathname,
