@@ -53,6 +53,7 @@ const SERVICES_GRID = [
     icon: Zap,
     title: "Automatic door repair",
     desc: "Sliding and swing automatic doors, sensors, operators and accessibility push buttons that stop working or open slowly.",
+    link: { href: "/automatic-door-repair", text: "More on automatic door repair" },
   },
   {
     icon: ShieldAlert,
@@ -301,13 +302,18 @@ export default function DoorRepairPage() {
             </p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            {SERVICES_GRID.map(({ icon: Icon, title, desc }) => (
+            {SERVICES_GRID.map(({ icon: Icon, title, desc, link }) => (
               <div key={title} className="bg-white rounded-xl p-6 border border-gray-100 hover:border-accent/30 hover:shadow-sm transition-all">
                 <div className="w-10 h-10 bg-accent/10 rounded-lg flex items-center justify-center mb-4">
                   <Icon className="w-5 h-5 text-accent" aria-hidden="true" />
                 </div>
                 <h3 className="font-bold text-gray-900 mb-2">{title}</h3>
                 <p className="text-gray-500 text-sm leading-relaxed">{desc}</p>
+                {link && (
+                  <Link href={link.href} className="inline-block mt-3 text-sm text-primary font-semibold hover:underline">
+                    {link.text} &rarr;
+                  </Link>
+                )}
               </div>
             ))}
           </div>
