@@ -169,6 +169,16 @@ export const SERVICES = [
     href: "/door-repair",
     imageSrc: "/images/services/front-door-scarborough-after.webp",
   },
+  {
+    slug: "automatic-door-repair",
+    title: "Automatic Door Repair",
+    shortTitle: "Automatic Doors",
+    icon: "door-open",
+    description:
+      "Sliding doors, swing doors and push button openers that are stuck, slow or not responding. For shops, clinics and buildings.",
+    href: "/automatic-door-repair",
+    imageSrc: "/images/services/automatic-sliding-door-illustration.webp",
+  },
 ];
 
 export const TESTIMONIALS = [

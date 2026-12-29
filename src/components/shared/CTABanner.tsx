@@ -7,12 +7,15 @@ interface CTABannerProps {
   subtitle?: string;
   /** Hide the "Quote based on photo: No charge" part of the fine print (other pages keep it) */
   hidePhotoNote?: boolean;
+  /** Hide the $30 visit fine print (other pages keep it) */
+  hideVisitFee?: boolean;
 }
 
 export function CTABanner({
   title = "Ready to Fix Your Windows or Doors?",
   subtitle = "Call now for a quote. We serve the entire Greater Toronto Area.",
   hidePhotoNote = false,
+  hideVisitFee = false,
 }: CTABannerProps) {
   return (
     <section className="bg-accent py-16 px-4 md:px-8">
@@ -37,12 +40,16 @@ export function CTABanner({
             Contact Us
           </Link>
         </div>
-        <p className="mt-3 text-blue-200 text-xs">
-          {hidePhotoNote ? <>Quote by visit: $30</> : <>Quote by visit: $30 &nbsp;|&nbsp; Quote based on photo: No charge</>}
-        </p>
-        <p className="text-[10px] text-blue-200/60 italic mt-0.5">
-          *The $30 visit fee is credited toward your final payment if you proceed with the work
-        </p>
+        {!hideVisitFee && (
+          <>
+            <p className="mt-3 text-blue-200 text-xs">
+              {hidePhotoNote ? <>Quote by visit: $30</> : <>Quote by visit: $30 &nbsp;|&nbsp; Quote based on photo: No charge</>}
+            </p>
+            <p className="text-[10px] text-blue-200/60 italic mt-0.5">
+              *The $30 visit fee is credited toward your final payment if you proceed with the work
+            </p>
+          </>
+        )}
         <p className="mt-4 text-blue-100 text-sm flex items-center justify-center gap-2">
           <Mail className="w-4 h-4 shrink-0" aria-hidden="true" />
           Or email us:{" "}
